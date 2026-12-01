@@ -38,7 +38,7 @@ this work to the Pantanal.
 - Gomes-Mello et al. 2021. [Frog community composition–environment relationships vary over time: are snapshot studies of metacommunity dynamics useful?](https://doi.org/10.1016/j.baae.2021.07.006) *Basic and Applied Ecology.*
 - Moroti et al. 2021. [The effects of morphology, phylogeny and prey availability on trophic resource partitioning in an anuran community](https://doi.org/10.1016/j.baae.2020.11.005). *Basic and Applied Ecology.*
 
-**People:** Daiene L. Hokama Sousa, Bruna M. P. Campos; alumni
+**People:** Bruna M. P. Campos; alumni
 Philip T. Soares ([thesis](https://repositorio.ufms.br/items/331b0fea-aed7-4e98-887d-1fd9c5723a59)),
 Gabriel Tirintan ([thesis](https://repositorio.ufms.br/items/9e926ff6-3165-4add-b8dd-9e30c3f9628f)) and Daniel Din Negri. See [People](people.qmd).
 

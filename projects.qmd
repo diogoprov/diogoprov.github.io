@@ -125,9 +125,7 @@ collaborator. Funded by **FUNDECT** (Termo de Outorga 95/2023) from
 
 DiverSons monitored frog vocalisations in the **Pantanal** and the **Cerrado**
 with passive acoustic recorders and **BirdNET custom classifiers** trained to
-recognise the calls of local species. Daiene L. Hokama Sousa's PhD applies
-ecoacoustics and CNN-based species recognition to Pantanal frog
-metacommunities using data from this project.
+recognise the calls of local species.
 
 The validation step — deciding whether a classifier's detections can be
 trusted — is handled by the lab's open R package
