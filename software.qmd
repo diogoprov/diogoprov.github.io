@@ -1,9 +1,44 @@
 ---
 title: "Software"
-description-meta: "Open-source tools from the Biodiversity Synthesis Lab: CoDa Stereo, sheepdog, crywolf, treeshapesim, comdynamite, lagprotest, R swirl lessons in Portuguese, amphiBR and ecodados."
+description-meta: "Open-source tools from the Biodiversity Synthesis Lab: amphiBR, CoDa Stereo, comdynamite, crywolf, ecodados, R swirl lessons in Portuguese, lagprotest, sheepdog and treeshapesim."
 subtitle: "Tools we build and maintain for the community"
 toc: true
 ---
+
+## amphiBR
+
+::: {.callout-tip icon=false appearance="minimal"}
+![amphiBR hex logo](assets/images/hex/amphibr.png){.hex-sticker}
+**The official list of Brazilian amphibians as an R dataset**
+
+[{{< fa solid book >}} Documentation](https://paulobarros.github.io/amphiBR/){.btn .btn-primary}
+[{{< fa brands github >}} GitHub repository](https://github.com/paulobarros/amphiBR){.btn .btn-outline-primary}
+
+*R package — GPL (≥ 3). Development version.*
+:::
+
+**amphiBR** packages the official List of Brazilian Amphibians published by
+the Brazilian Herpetological Society (Segalla et al. 2021,
+[Zenodo](https://zenodo.org/record/4716176)) as a single table — 1,188
+species — that loads with the package. Each species comes with its taxonomy,
+common name, threat category from the Brazilian Ministry of the Environment
+assessment (MMA 2022), endemism, and occurrence by state and by biome. It also
+flags which species have their tadpoles described, using data from the
+[Brazilian Tadpoles](https://diogoprov.github.io/Brazilian-Tadpoles-5.0/)
+database: external morphology, internal oral features and chondrocranium.
+
+The goal is to make it quick to build species lists for projects, fauna
+inventories and reports.
+
+```r
+# install.packages("devtools")
+devtools::install_github("paulobarros/amphiBR")
+library(amphiBR)
+segalla2021
+```
+
+Authors: Paulo Barros de Abreu Junior (maintainer), Maurício H. Vancine and
+Diogo B. Provete.
 
 ## CoDa Stereo
 
@@ -139,144 +174,6 @@ provided the copyright notice is kept.
 Bug reports, feature requests, and pull requests are very welcome on
 [GitHub Issues](https://github.com/diogoprov/CoDaStereo/issues).
 
-## sheepdog
-
-[]{#birdnet-validation-sampler}
-
-::: {.callout-tip icon=false appearance="minimal"}
-![sheepdog hex logo](assets/images/hex/sheepdog.png){.hex-sticker}
-**Sample, validate and calibrate BirdNET detections for passive acoustic monitoring**
-
-[{{< fa solid book >}} Documentation](https://provetelab.org/sheepdog/){.btn .btn-primary}
-[{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/sheepdog){.btn .btn-outline-primary}
-
-*R package — MIT License. Version 3.3.2,
-doi:[10.5281/zenodo.22696209](https://doi.org/10.5281/zenodo.22696209).*
-:::
-
-**sheepdog** checks whether the automated detections of a
-[BirdNET](https://github.com/birdnet-team/BirdNET-Analyzer) custom classifier
-are real — the step that decides whether a classifier's output means anything
-in a passive acoustic monitoring study. It works in three stages:
-
-1. **Validation data.** From the BirdNET selection tables, it builds clip sets
-   for manual review under an explicit sampling design — top-score clips,
-   random occasions (the observation-confirmation design of Chambert et al.
-   2015) or random recordings (the multiple-method design of Miller et al.
-   2011) — ready for the review tab of the BirdNET GUI. After the review, it
-   returns precision by confidence bin, suggested thresholds, confirmed
-   presence by night and the clips needed to retrain the classifier.
-2. **Calibration.** It converts confidence scores into probabilities of true
-   detection with hierarchical logistic models that let the score–probability
-   relationship vary among species and sites, compared by cross-validation,
-   and builds nightly detection histories.
-3. **Community matrices.** It turns the calibrated histories into
-   effort-standardised site × month matrices for multivariate ordinations.
-
-sheepdog is the companion of [**crywolf**](#crywolf): its clip manifest and
-validation tables are the input for occupancy models with false positives.
-The two packages are independent — sheepdog does not depend on crywolf.
-
-It was developed for the **DiverSons** project (FUNDECT), which monitored frog
-vocalisations in the Pantanal and Cerrado, but works with the output of any BirdNET custom
-classifier. Version 2.0.0 turns the earlier *BirdNET Validation Sampler*
-scripts into a package; the package still reads files written by the scripts
-(v1.2.0), so validated data remain usable.
-
-The methods are described in:
-
-> **Provete, D.B.**, Piatti, L., Sugai, L.S.M. (2026). sheepdog:
-> probability-based validation and Bayesian calibration of automated acoustic
-> detections for occupancy models. *Methods in Ecology and Evolution*
-> (*in review*).
-> [Preprint on EcoEvoRxiv](https://doi.org/10.32942/X2H99S).
-
-```r
-install.packages("sheepdog",
-                 repos = c("https://diogoprov.r-universe.dev", "https://cloud.r-project.org"))
-```
-
-Author: Diogo B. Provete, from the protocol design of Larissa S. M. Sugai and
-Liliana Piatti.
-
-## crywolf
-
-::: {.callout-tip icon=false appearance="minimal"}
-![crywolf hex logo](assets/images/hex/crywolf.png){.hex-sticker}
-**Bayesian false-positive occupancy models for data from automated detectors**
-
-[{{< fa solid book >}} Documentation](https://provetelab.org/crywolf/){.btn .btn-primary}
-[{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/crywolf){.btn .btn-outline-primary}
-
-*R package (models in Stan via cmdstanr) — GPL (≥ 3). Version 2.2.0,
-doi:[10.5281/zenodo.23385045](https://doi.org/10.5281/zenodo.23385045).*
-:::
-
-**crywolf** fits Bayesian single-season occupancy models that correct for the
-false positives produced by automated detectors, such as acoustic classifiers.
-It implements the multiple-methods *site-confirmation* design of Miller et al.
-(2011), in which a subset of detections is verified and treated as certain,
-with the false-positive rate either constant or varying with site covariates.
-
-Besides fitting the models, the package provides simulation tools and
-calibration checks — credible-interval coverage and guidance on how many
-detections need to be verified — so the design can be evaluated before going
-to the field. It pairs naturally with [**sheepdog**](#sheepdog) above:
-sheepdog produces the verified detections, crywolf uses them to correct the
-occupancy estimates.
-
-```r
-# also installs cmdstanr from the Stan r-universe
-install.packages("crywolf", repos = c("https://diogoprov.r-universe.dev",
-                                      "https://stan-dev.r-universe.dev",
-                                      getOption("repos")))
-cmdstanr::install_cmdstan()
-```
-
-To cite the package, use `citation("crywolf")`, together with the paper
-describing the model: Miller, D. A., et al. (2011) *Ecology* 92: 1422–1428,
-doi:[10.1890/10-1396.1](https://doi.org/10.1890/10-1396.1).
-
-Authors: Diogo B. Provete (maintainer), Liliana Piatti, Tessa Rhinehart and
-Larissa Sayuri Moreira Sugai.
-
-## treeshapesim
-
-::: {.callout-tip icon=false appearance="minimal"}
-![treeshapesim hex logo](assets/images/hex/treeshapesim.png){.hex-sticker}
-**Simulate trees with separately controlled imbalance and branching times**
-
-[{{< fa solid book >}} Documentation](https://provetelab.org/treeshapesim/){.btn .btn-primary}
-[{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/treeshapesim){.btn .btn-outline-primary}
-
-*R package — MIT License. Version 0.2.1,
-doi:[10.5281/zenodo.23647260](https://doi.org/10.5281/zenodo.23647260).*
-:::
-
-**treeshapesim** simulates rooted, binary, ultrametric trees in which
-topological imbalance and the distribution of branching times are set by
-separate parameters. The topology comes from Aldous' (1996) beta-splitting
-model: `beta = 0` gives Yule trees, lower values more imbalanced trees and
-higher values more balanced ones. The branching times come from a pure-birth
-process in which each of *k* lineages splits at rate *k*^*c*^: `c = 0` is
-Yule, `c < 0` slows diversification towards the present (negative gamma;
-Pybus & Harvey 2000) and `c > 0` speeds it up.
-
-Because the gamma statistic depends only on the internode intervals and the
-Colless index only on the topology, `beta` mainly moves the Colless index and
-`c` mainly moves gamma. This makes it possible to build grids of tree shapes
-in which the two properties vary independently, for instance to test how
-methods that use phylogenies respond to each.
-
-```r
-install.packages("treeshapesim",
-                 repos = c("https://diogoprov.r-universe.dev", "https://cloud.r-project.org"))
-library(treeshapesim)
-tr <- sim_tree_shape(100, beta = -1, c = -0.5)   # imbalanced, early splits
-```
-
-Author: Diogo B. Provete.
-
 ## comdynamite
 
 ::: {.callout-tip icon=false appearance="minimal"}
@@ -337,47 +234,84 @@ sim$abundance   # sites x species
 
 Author: Diogo B. Provete.
 
-## lagprotest
+## crywolf
 
 ::: {.callout-tip icon=false appearance="minimal"}
-![lagprotest hex logo](assets/images/hex/lagprotest.png){.hex-sticker}
-**Lagged Procrustean randomization test for multivariate time series**
+![crywolf hex logo](assets/images/hex/crywolf.png){.hex-sticker}
+**Bayesian false-positive occupancy models for data from automated detectors**
 
-[{{< fa solid book >}} Documentation](https://provetelab.org/lagprotest/){.btn .btn-primary}
-[{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/lagprotest){.btn .btn-outline-primary}
+[{{< fa solid book >}} Documentation](https://provetelab.org/crywolf/){.btn .btn-primary}
+[{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/crywolf){.btn .btn-outline-primary}
 
-*R package — MIT License. Version 0.6.0,
-doi:[10.5281/zenodo.23860109](https://doi.org/10.5281/zenodo.23860109).
-Under development.*
+*R package (models in Stan via cmdstanr) — GPL (≥ 3). Version 2.2.0,
+doi:[10.5281/zenodo.23385045](https://doi.org/10.5281/zenodo.23385045).*
 :::
 
-**lagprotest** extends the Procrustean randomization test (PROTEST) to
-ordered multivariate series. It scans the Procrustes concordance between two
-configurations across candidate temporal lags, tests each lag by permutation,
-and returns the lag profile, the lag of maximal concordance (minimum *m*²) and
-per-observation Procrustes residuals. Inputs can be matrices, data frames
-(rows = ordered time points) or `dist` objects.
+**crywolf** fits Bayesian single-season occupancy models that correct for the
+false positives produced by automated detectors, such as acoustic classifiers.
+It implements the multiple-methods *site-confirmation* design of Miller et al.
+(2011), in which a subset of detections is verified and treated as certain,
+with the false-positive rate either constant or varying with site covariates.
 
-Two permutation schemes are available. The default, `"cyclic"`, shifts the
-full series cyclically (optionally with its time reversal) before lagging,
-which keeps temporal autocorrelation under the null; it assumes the series
-spans complete cycles, such as 12 monthly samples of an annual cycle.
-`"free"` permutes rows within the overlapping window, as `vegan::protest()`
-does; because autocorrelated series violate exchangeability, its Type I error
-can be severely inflated. The global *p*-value (`fit$p.global`) accounts for
-scanning several lags and selecting the best one.
+Besides fitting the models, the package provides simulation tools and
+calibration checks — credible-interval coverage and guidance on how many
+detections need to be verified — so the design can be evaluated before going
+to the field. It pairs naturally with [**sheepdog**](#sheepdog) above:
+sheepdog produces the verified detections, crywolf uses them to correct the
+occupancy estimates.
 
 ```r
-install.packages("lagprotest",
-                 repos = c("https://diogoprov.r-universe.dev", "https://cloud.r-project.org"))
-library(lagprotest)
-sim <- simulate_lagged_series(n_times = 12, true_lag = 2, noise_sd = 0.5, seed = 1)
-fit <- lagged_protest(sim$X, sim$Y, lags = 0:4, seed = 1)
-plot(fit)   # m2 against lag, with the permutation null quantile
+# also installs cmdstanr from the Stan r-universe
+install.packages("crywolf", repos = c("https://diogoprov.r-universe.dev",
+                                      "https://stan-dev.r-universe.dev",
+                                      getOption("repos")))
+cmdstanr::install_cmdstan()
 ```
 
-The method and its calibration are described in a manuscript in preparation.
-Author: Diogo B. Provete.
+To cite the package, use `citation("crywolf")`, together with the paper
+describing the model: Miller, D. A., et al. (2011) *Ecology* 92: 1422–1428,
+doi:[10.1890/10-1396.1](https://doi.org/10.1890/10-1396.1).
+
+Authors: Diogo B. Provete (maintainer), Liliana Piatti, Tessa Rhinehart and
+Larissa Sayuri Moreira Sugai.
+
+## ecodados
+
+::: {.callout-tip icon=false appearance="minimal"}
+**Datasets and helper functions for *Análises Ecológicas no R***
+
+[{{< fa brands github >}} GitHub repository](https://github.com/paternogbc/ecodados){.btn .btn-primary} &nbsp;
+[{{< fa solid book >}} The book (free, in Portuguese)](https://analises-ecologicas.com){.btn .btn-outline-secondary}
+
+*R package — community-maintained.*
+:::
+
+**ecodados** is the companion R package to
+[*Análises Ecológicas no R*](https://analises-ecologicas.com) (da Silva,
+Gonçalves-Souza, Paterno, Provete & Vancine, 2022), a 640-page open textbook
+that teaches the full workflow of ecological data analysis in R — from data
+organisation and visualisation to multivariate analysis, spatial ecology and
+phylogenetic comparative methods.
+
+The package ships the datasets used across the book's chapters, so every
+example in the text can be reproduced with a single `library(ecodados)`
+instead of hunting for files. It is what makes the book runnable rather than
+merely readable.
+
+In 2026, *Análises Ecológicas no R* received the **SORTEE Commendation Award** from the
+Society for Open, Reliable, and Transparent Ecology and Evolutionary Biology, which
+recognises projects that promote open, transparent and reliable research practices in
+ecology and evolution.
+
+The book is freely available online and has become a standard reference for
+teaching ecological data analysis in Portuguese-speaking universities.
+
+::: {.callout-note}
+## Authors
+
+Gustavo B. Paterno, Diogo B. Provete, Fernando R. da Silva, Thiago
+Gonçalves-Souza and Maurício H. Vancine.
+:::
 
 ## Introdução à Linguagem R — swirl lessons
 
@@ -425,75 +359,141 @@ install_course_url("https://github.com/diogoprov/Introducao_a_Linguagem_R/zipbal
 swirl()
 ```
 
-## amphiBR
+## lagprotest
 
 ::: {.callout-tip icon=false appearance="minimal"}
-![amphiBR hex logo](assets/images/hex/amphibr.png){.hex-sticker}
-**The official list of Brazilian amphibians as an R dataset**
+![lagprotest hex logo](assets/images/hex/lagprotest.png){.hex-sticker}
+**Lagged Procrustean randomization test for multivariate time series**
 
-[{{< fa solid book >}} Documentation](https://paulobarros.github.io/amphiBR/){.btn .btn-primary}
-[{{< fa brands github >}} GitHub repository](https://github.com/paulobarros/amphiBR){.btn .btn-outline-primary}
+[{{< fa solid book >}} Documentation](https://provetelab.org/lagprotest/){.btn .btn-primary}
+[{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/lagprotest){.btn .btn-outline-primary}
 
-*R package — GPL (≥ 3). Development version.*
+*R package — MIT License. Version 0.6.0,
+doi:[10.5281/zenodo.23860109](https://doi.org/10.5281/zenodo.23860109).
+Under development.*
 :::
 
-**amphiBR** packages the official List of Brazilian Amphibians published by
-the Brazilian Herpetological Society (Segalla et al. 2021,
-[Zenodo](https://zenodo.org/record/4716176)) as a single table — 1,188
-species — that loads with the package. Each species comes with its taxonomy,
-common name, threat category from the Brazilian Ministry of the Environment
-assessment (MMA 2022), endemism, and occurrence by state and by biome. It also
-flags which species have their tadpoles described, using data from the
-[Brazilian Tadpoles](https://diogoprov.github.io/Brazilian-Tadpoles-5.0/)
-database: external morphology, internal oral features and chondrocranium.
+**lagprotest** extends the Procrustean randomization test (PROTEST) to
+ordered multivariate series. It scans the Procrustes concordance between two
+configurations across candidate temporal lags, tests each lag by permutation,
+and returns the lag profile, the lag of maximal concordance (minimum *m*²) and
+per-observation Procrustes residuals. Inputs can be matrices, data frames
+(rows = ordered time points) or `dist` objects.
 
-The goal is to make it quick to build species lists for projects, fauna
-inventories and reports.
+Two permutation schemes are available. The default, `"cyclic"`, shifts the
+full series cyclically (optionally with its time reversal) before lagging,
+which keeps temporal autocorrelation under the null; it assumes the series
+spans complete cycles, such as 12 monthly samples of an annual cycle.
+`"free"` permutes rows within the overlapping window, as `vegan::protest()`
+does; because autocorrelated series violate exchangeability, its Type I error
+can be severely inflated. The global *p*-value (`fit$p.global`) accounts for
+scanning several lags and selecting the best one.
 
 ```r
-# install.packages("devtools")
-devtools::install_github("paulobarros/amphiBR")
-library(amphiBR)
-segalla2021
+install.packages("lagprotest",
+                 repos = c("https://diogoprov.r-universe.dev", "https://cloud.r-project.org"))
+library(lagprotest)
+sim <- simulate_lagged_series(n_times = 12, true_lag = 2, noise_sd = 0.5, seed = 1)
+fit <- lagged_protest(sim$X, sim$Y, lags = 0:4, seed = 1)
+plot(fit)   # m2 against lag, with the permutation null quantile
 ```
 
-Authors: Paulo Barros de Abreu Junior (maintainer), Maurício H. Vancine and
-Diogo B. Provete.
+The method and its calibration are described in a manuscript in preparation.
+Author: Diogo B. Provete.
 
-## ecodados
+## sheepdog
+
+[]{#birdnet-validation-sampler}
 
 ::: {.callout-tip icon=false appearance="minimal"}
-**Datasets and helper functions for *Análises Ecológicas no R***
+![sheepdog hex logo](assets/images/hex/sheepdog.png){.hex-sticker}
+**Sample, validate and calibrate BirdNET detections for passive acoustic monitoring**
 
-[{{< fa brands github >}} GitHub repository](https://github.com/paternogbc/ecodados){.btn .btn-primary} &nbsp;
-[{{< fa solid book >}} The book (free, in Portuguese)](https://analises-ecologicas.com){.btn .btn-outline-secondary}
+[{{< fa solid book >}} Documentation](https://provetelab.org/sheepdog/){.btn .btn-primary}
+[{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/sheepdog){.btn .btn-outline-primary}
 
-*R package — community-maintained.*
+*R package — MIT License. Version 3.3.2,
+doi:[10.5281/zenodo.22696209](https://doi.org/10.5281/zenodo.22696209).*
 :::
 
-**ecodados** is the companion R package to
-[*Análises Ecológicas no R*](https://analises-ecologicas.com) (da Silva,
-Gonçalves-Souza, Paterno, Provete & Vancine, 2022), a 640-page open textbook
-that teaches the full workflow of ecological data analysis in R — from data
-organisation and visualisation to multivariate analysis, spatial ecology and
-phylogenetic comparative methods.
+**sheepdog** checks whether the automated detections of a
+[BirdNET](https://github.com/birdnet-team/BirdNET-Analyzer) custom classifier
+are real — the step that decides whether a classifier's output means anything
+in a passive acoustic monitoring study. It works in three stages:
 
-The package ships the datasets used across the book's chapters, so every
-example in the text can be reproduced with a single `library(ecodados)`
-instead of hunting for files. It is what makes the book runnable rather than
-merely readable.
+1. **Validation data.** From the BirdNET selection tables, it builds clip sets
+   for manual review under an explicit sampling design — top-score clips,
+   random occasions (the observation-confirmation design of Chambert et al.
+   2015) or random recordings (the multiple-method design of Miller et al.
+   2011) — ready for the review tab of the BirdNET GUI. After the review, it
+   returns precision by confidence bin, suggested thresholds, confirmed
+   presence by night and the clips needed to retrain the classifier.
+2. **Calibration.** It converts confidence scores into probabilities of true
+   detection with hierarchical logistic models that let the score–probability
+   relationship vary among species and sites, compared by cross-validation,
+   and builds nightly detection histories.
+3. **Community matrices.** It turns the calibrated histories into
+   effort-standardised site × month matrices for multivariate ordinations.
 
-In 2026, *Análises Ecológicas no R* received the **SORTEE Commendation Award** from the
-Society for Open, Reliable, and Transparent Ecology and Evolutionary Biology, which
-recognises projects that promote open, transparent and reliable research practices in
-ecology and evolution.
+sheepdog is the companion of [**crywolf**](#crywolf): its clip manifest and
+validation tables are the input for occupancy models with false positives.
+The two packages are independent — sheepdog does not depend on crywolf.
 
-The book is freely available online and has become a standard reference for
-teaching ecological data analysis in Portuguese-speaking universities.
+It was developed for the **DiverSons** project (FUNDECT), which monitored frog
+vocalisations in the Pantanal and Cerrado, but works with the output of any BirdNET custom
+classifier. Version 2.0.0 turns the earlier *BirdNET Validation Sampler*
+scripts into a package; the package still reads files written by the scripts
+(v1.2.0), so validated data remain usable.
 
-::: {.callout-note}
-## Authors
+The methods are described in:
 
-Gustavo B. Paterno, Diogo B. Provete, Fernando R. da Silva, Thiago
-Gonçalves-Souza and Maurício H. Vancine.
+> **Provete, D.B.**, Piatti, L., Sugai, L.S.M. (2026). sheepdog:
+> probability-based validation and Bayesian calibration of automated acoustic
+> detections for occupancy models. *Methods in Ecology and Evolution*
+> (*in review*).
+> [Preprint on EcoEvoRxiv](https://doi.org/10.32942/X2H99S).
+
+```r
+install.packages("sheepdog",
+                 repos = c("https://diogoprov.r-universe.dev", "https://cloud.r-project.org"))
+```
+
+Author: Diogo B. Provete, from the protocol design of Larissa S. M. Sugai and
+Liliana Piatti.
+
+## treeshapesim
+
+::: {.callout-tip icon=false appearance="minimal"}
+![treeshapesim hex logo](assets/images/hex/treeshapesim.png){.hex-sticker}
+**Simulate trees with separately controlled imbalance and branching times**
+
+[{{< fa solid book >}} Documentation](https://provetelab.org/treeshapesim/){.btn .btn-primary}
+[{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/treeshapesim){.btn .btn-outline-primary}
+
+*R package — MIT License. Version 0.2.1,
+doi:[10.5281/zenodo.23647260](https://doi.org/10.5281/zenodo.23647260).*
 :::
+
+**treeshapesim** simulates rooted, binary, ultrametric trees in which
+topological imbalance and the distribution of branching times are set by
+separate parameters. The topology comes from Aldous' (1996) beta-splitting
+model: `beta = 0` gives Yule trees, lower values more imbalanced trees and
+higher values more balanced ones. The branching times come from a pure-birth
+process in which each of *k* lineages splits at rate *k*^*c*^: `c = 0` is
+Yule, `c < 0` slows diversification towards the present (negative gamma;
+Pybus & Harvey 2000) and `c > 0` speeds it up.
+
+Because the gamma statistic depends only on the internode intervals and the
+Colless index only on the topology, `beta` mainly moves the Colless index and
+`c` mainly moves gamma. This makes it possible to build grids of tree shapes
+in which the two properties vary independently, for instance to test how
+methods that use phylogenies respond to each.
+
+```r
+install.packages("treeshapesim",
+                 repos = c("https://diogoprov.r-universe.dev", "https://cloud.r-project.org"))
+library(treeshapesim)
+tr <- sim_tree_shape(100, beta = -1, c = -0.5)   # imbalanced, early splits
+```
+
+Author: Diogo B. Provete.
