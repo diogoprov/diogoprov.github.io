@@ -59,8 +59,6 @@ honey biochemistry of stingless bees.</p>
 :::
 
 ::: {.person-card}
-<img src="assets/images/people/hokama.jpg" alt="Daiene Hokama Sousa"
-     onerror="this.style.display='none'">
 <p class="name">Daiene L. Hokama Sousa</p>
 <p class="role">PhD student · Ecologia e Conservação</p>
 <p class="topic">Ecoacoustics and CNN-based species recognition for Pantanal

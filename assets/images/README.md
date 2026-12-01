@@ -17,7 +17,6 @@ Square portraits, ideally ~400×400 px (will render as circles of 96–200 px).
 - `people/diogo.jpg`         — PI block on `people.qmd`
 - `people/severgnini.jpg`    — Marcos R. Severgnini
 - `people/andreazzi.jpg`     — Ana Paula Andreazzi
-- `people/hokama.jpg`        — Daiene L. Hokama Souza
 - `people/menezes.jpg`       — Leandro B. Menezes
 - `people/bruna.jpg`         — Bruna Maria
 - `people/iara.jpg`          — Iara Coimbra
