@@ -695,6 +695,12 @@ in_review:
     entries:
       - cv: articles
         cite: |-
+          [Severgnini, M.R.]{.underline}; Gonçalves, S.F.; Fernandes, C.E.; Bovo, R.P.;
+          Franco-Belussi, L.; **PROVETE, D.B.** 2026. Age-independent physiological
+          shifts, but no faster life history, in an urban Neotropical frog.
+          *Submitted to Urban Ecosystems.*
+      - cv: articles
+        cite: |-
           **PROVETE, D.B.** 2026. Branching times and dispersal, not tree imbalance,
           govern the performance of phylogenetic community–environment methods.
           *Submitted to Systematic Biology.*
@@ -739,12 +745,12 @@ in_review:
           climatic drivers of multiregional anuran beta diversity in South
           America. *Received major revisions in Austral Ecology.*
       - cv: articles
-        cv_note: "making amends with history at long last. *Received major revisions in Evolution.*"
+        cv_note: "making amends with history at long last. *Submitted to Journal of Systematics and Evolution.*"
         cite: |-
           Pacheco, G.; Torquato, F.; Caron, F.S.; (...) **PROVETE, D.B.** (...)
           Russo, C.A.M. 2026. The birth of the Brazilian Society for Evolutionary
-          Biology (SBBE) — making amends with history at long last. *Received major
-          revisions in Evolution.*
+          Biology (SBBE) — making amends with history at long last. *Submitted to
+          Journal of Systematics and Evolution.*
       - cv: articles
         cite: |-
           **PROVETE, D.B.**; [Severgnini, M.R.]{.underline}; Fernandes, C.E.; Franco-Belussi, L.
