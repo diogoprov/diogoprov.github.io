@@ -22,7 +22,7 @@ Disciplina **HISTÓRIA E FILOSOFIA DA CIÊNCIA** (200111373, 45 h) do
 [Programa de Pós-Graduação em Ecologia e
 Conservação](https://ppgec.ufms.br/) da UFMS. Aberta a alunos de
 qualquer linha de pesquisa do programa. Esta página reúne os
-**materiais públicos** das edições anteriores — lista de leituras e
+**materiais públicos** da edição de 2021/2 — lista de leituras e
 recursos online. Para informações sobre a próxima oferta,
 [entre em contato](mailto:diogo.provete@ufms.br).
 :::
@@ -112,9 +112,7 @@ resenha. O professor modera a discussão.
   fonte de referência usada em todas as aulas.
 - [Internet Encyclopedia of Philosophy](https://iep.utm.edu/) — alternativa.
 
-## Edições anteriores
+## Edição anterior {#edições-anteriores}
 
 - **2021/2** — UFMS, PPG em Ecologia e Conservação. Plano oficial
-  200111373 (45 h). Estrutura ligeiramente reorganizada (12 aulas).
-- **2019** — UFMS, PPG em Ecologia e Conservação. Primeira oferta,
-  15 encontros. **Materiais arquivados abaixo.**
+  200111373 (45 h). Única oferta até o momento.

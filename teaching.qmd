@@ -20,9 +20,9 @@ As disciplinas abaixo são ministradas na UFMS, em Campo Grande. Os materiais �
 | [Análise de dados univariados](#analise-de-dados-univariados) | Pós-graduação | PPG Biologia Animal | 45 h | 2026/2 |
 | [Ecologia urbana](#ecologia-urbana) | Graduação | Ciências Biológicas | 51 h | 2022/2 |
 | [História e Filosofia da Ciência](#hfc-graduacao) | Graduação | Ciências Biológicas | 51 h | 2021/2 |
+| [História e Filosofia da Ciência](#hfc-pos) | Pós-graduação | PPG Ecologia e Conservação | 45 h | 2021/2 |
 | [Ecologia de interações](#ecologia-de-interacoes) | Graduação | Ciências Biológicas | 51 h | 2019/1 |
 | [Comunidades de ambientes lênticos](#comunidades-lenticos) | Graduação | Ciências Biológicas | — | 2018 |
-| [História e Filosofia da Ciência](#hfc-pos) | Pós-graduação | PPG Ecologia e Conservação | 45 h | — |
 | [Métodos filogenéticos comparativos](#metodos-filogeneticos-comparativos) | Pós-graduação | PPG Biologia Animal | 45 h | — |
 
 ## Disciplinas em oferta {#em-oferta}
