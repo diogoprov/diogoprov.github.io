@@ -59,17 +59,6 @@ honey biochemistry of stingless bees.</p>
 :::
 
 ::: {.person-card}
-<p class="name">Daiene L. Hokama Sousa</p>
-<p class="role">PhD student · Ecologia e Conservação</p>
-<p class="topic">Ecoacoustics and CNN-based species recognition for Pantanal
-frog metacommunities.</p>
-<p class="card-links">
-<a href="http://lattes.cnpq.br/0761592864682149" title="Lattes CV"><i class="ai ai-lattes"></i></a>
-<a href="https://www.researchgate.net/profile/Daiene-Sousa" title="ResearchGate"><i class="ai ai-researchgate"></i></a>
-</p>
-:::
-
-::: {.person-card}
 <img src="assets/images/people/bruna.jpg" alt="Bruna M. P. Campos"
      onerror="this.style.display='none'">
 <p class="name">Bruna M. P. Campos</p>
