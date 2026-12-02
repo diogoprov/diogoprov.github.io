@@ -1,0 +1,15 @@
+---
+title: "Compositional data guide accepted in Physiological Reports"
+description: "A practical guide to analysing stereological and blood cell data as compositions."
+date: "2026-12-02"
+categories: [papers]
+---
+
+Our paper **"A practical guide to compositional data analysis in tissue
+stereology and blood cell profile"** (Provete, Severgnini, Fernandes &
+Franco-Belussi) has been accepted for publication in *Physiological Reports*.
+
+The paper accompanies [CoDa Stereo](../../software.qmd#coda-stereo), the lab's
+free Shiny app for compositional data analysis of stereological,
+histomorphometric and haematological data. The preprint is available on
+[Research Square](https://www.researchsquare.com/article/rs-9590298/v1).

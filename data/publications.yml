@@ -678,6 +678,13 @@ in_press:
     entries:
       - cv: articles
         cite: |-
+          **PROVETE, D.B.**; [Severgnini, M.R.]{.underline}; Fernandes, C.E.; Franco-Belussi, L.
+          2026. A practical guide to compositional data analysis in tissue stereology
+          and blood cell profile. *Accepted in Physiological Reports.*
+        links_raw: |-
+          <a href="https://www.researchsquare.com/article/rs-9590298/v1" title="Open-access preprint" aria-label="Open-access preprint"><i class="ai ai-open-access"></i></a>
+      - cv: articles
+        cite: |-
           **PROVETE, D.B.**; da Silva, F.R. 2026. Knowledge gaps on the larval
           morphology of free-swimming tadpoles from Brazil: a 14-year update.
           *Accepted in Biota Neotropica.* doi:10.1590/1676-0611-BN-2026-1945
@@ -751,13 +758,6 @@ in_review:
           Russo, C.A.M. 2026. The birth of the Brazilian Society for Evolutionary
           Biology (SBBE) — making amends with history at long last. *Submitted to
           Journal of Systematics and Evolution.*
-      - cv: articles
-        cite: |-
-          **PROVETE, D.B.**; [Severgnini, M.R.]{.underline}; Fernandes, C.E.; Franco-Belussi, L.
-          2026. A practical guide to compositional data analysis in tissue stereology
-          and blood cell profile. *Received minor revisions in Physiological Reports.*
-        links_raw: |-
-          <a href="https://www.researchsquare.com/article/rs-9590298/v1" title="Open-access preprint" aria-label="Open-access preprint"><i class="ai ai-open-access"></i></a>
       - cv: articles
         cite: |-
           Franco-Belussi, L.\*; Moraes, L.T.\*; de Oliveira, C.; Fernandes, C.E.;
