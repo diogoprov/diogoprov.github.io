@@ -294,8 +294,9 @@ pubs_cv(which = NULL, section = "books", numbered = FALSE)
 ### Registered software
 
 ::: {.cv-timeline}
-| **2026** | **CoDa Stereo: Compositional Data Analysis for Tissue Stereology.** Brazilian National Institute of Industrial Property (INPI), registration **BR512026003293-8**; filed 28 Apr 2026, granted 19 May 2026. Funded by FUNDECT, UFMS and CNPq. |
+| **2026** | **comdynamite: Linking Traits, Phylogenies and Biogeography in Metacommunities.** Brazilian National Institute of Industrial Property (INPI), registration **BR512026011396-2**. |
 |---|---|
+| **2026** | **CoDa Stereo: Compositional Data Analysis for Tissue Stereology.** Brazilian National Institute of Industrial Property (INPI), registration **BR512026003293-8**; filed 28 Apr 2026, granted 19 May 2026. Funded by FUNDECT, UFMS and CNPq. |
 :::
 
 ### Open-source software
