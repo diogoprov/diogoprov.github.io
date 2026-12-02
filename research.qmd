@@ -169,7 +169,8 @@ Openly available outputs include:
   apart.
 - [**comdynamite**](software.qmd#comdynamite) simulates metacommunity dynamics
   with a process-based model, adding phylogenetic signal in traits and
-  competition, and takes trees from treeshapesim as regional pools.
+  competition, and takes trees from treeshapesim as regional pools. It is
+  registered with INPI (**BR512026011396-2**).
 - [**lagprotest**](software.qmd#lagprotest) extends the Procrustean
   randomization test (PROTEST) to multivariate time series, finding the
   temporal lag at which two sets of variables are most concordant while
