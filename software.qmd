@@ -187,7 +187,8 @@ Bug reports, feature requests, and pull requests are very welcome on
 doi:[10.5281/zenodo.23993533](https://doi.org/10.5281/zenodo.23993533).*
 
 **Registered software:** Brazilian National Institute of Industrial Property
-(INPI), registration no. **BR512026011396-2**.
+(INPI), registration no. **BR512026011396-2** — filed 1 December 2026.
+Funded by FUNDECT and CAPES (Finance Code 001).
 :::
 
 **comdynamite** implements the process-based metacommunity model of
