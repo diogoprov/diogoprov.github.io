@@ -158,7 +158,7 @@ Openly available outputs include:
   proportions of a whole and therefore cannot be analysed with off-the-shelf
   parametric tools. It is registered with the Brazilian National Institute of
   Industrial Property (INPI, **BR512026003293-8**) and released under the MIT
-  licence, and accompanies a methodological paper currently in review.
+  licence, and accompanies a methodological paper accepted in *Physiological Reports*.
 - [**crywolf**](software.qmd#crywolf) fits Bayesian occupancy models that
   correct for the false positives of automated detectors, and its companion
   package [**sheepdog**](software.qmd#sheepdog) samples, validates and
