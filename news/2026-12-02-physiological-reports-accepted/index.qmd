@@ -7,7 +7,8 @@ categories: [papers]
 
 Our paper **"A practical guide to compositional data analysis in tissue
 stereology and blood cell profile"** (Provete, Severgnini, Fernandes &
-Franco-Belussi) has been accepted for publication in *Physiological Reports*.
+Franco-Belussi) has been accepted for publication in *Physiological Reports*
+(doi:[10.14814/phy2.71253](https://doi.org/10.14814/phy2.71253)).
 
 The paper accompanies [CoDa Stereo](../../software.qmd#coda-stereo), the lab's
 free Shiny app for compositional data analysis of stereological,
