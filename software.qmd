@@ -178,47 +178,63 @@ Bug reports, feature requests, and pull requests are very welcome on
 
 ::: {.callout-tip icon=false appearance="minimal"}
 ![comdynamite hex logo](assets/images/hex/comdynamite.png){.hex-sticker}
-**Process-based metacommunity simulations with phylogenetic structure**
+**Linking traits, phylogenies and biogeography in metacommunities**
 
 [{{< fa solid book >}} Documentation](https://provetelab.org/comdynamite/){.btn .btn-primary}
 [{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/comdynamite){.btn .btn-outline-primary}
 
-*R package — MIT License. Version 0.7.0,
-doi:[10.5281/zenodo.23993533](https://doi.org/10.5281/zenodo.23993533).*
+*R package — MIT License. Version 0.15.0 (December 2026), lifecycle
+experimental, doi:[10.5281/zenodo.23993533](https://doi.org/10.5281/zenodo.23993533).*
 
 **Registered software:** Brazilian National Institute of Industrial Property
 (INPI), registration no. **BR512026011396-2** — filed 1 December 2026.
 Funded by FUNDECT and CAPES (Finance Code 001).
 :::
 
-**comdynamite** implements the process-based metacommunity model of
-[Thompson et al. (2020)](https://doi.org/10.1111/ele.13568): density-independent
-growth set by the match between each species' environmental optimum and the
-local environment, Beverton–Holt competition, Poisson demographic stochasticity
-and dispersal among sites. It was written independently from the published
-equations; the original R implementation is
-[mcomsimr](https://github.com/plthompson/mcomsimr).
+**comdynamite** brings together methods that link traits, phylogenies,
+biogeography and metacommunities, both to analyse data and to simulate it.
+Because the simulations know the true process, the analysis functions can be
+tested on them before they are applied to field data.
 
-On top of that model, comdynamite adds:
+**Analyses.** The node regression of Leibold et al. (2010), with biogeographic
+events and restricted null models; the phylogenetic gradient analysis of
+Peres-Neto et al. (2012); and the phylogenetic community composition and beta
+diversity tests of Peres-Neto & Kembel (2015). Null models that keep the
+spatial structure of neighbouring sites (torus, rigid and patch permutations)
+are available for all of them.
 
-- **Phylogenetic structure.** Optima, niche breadths and maximum growth rates
-  can carry phylogenetic signal (Pagel's lambda) or evolve under single- or
-  multi-optimum Ornstein-Uhlenbeck processes, and competition can be stronger
-  between close relatives.
-- **Landscapes.** Sites can be spatially implicit, with uniform dispersal, or
-  an explicit grid (optionally a torus) with an exponential dispersal kernel
-  and a spatially autocorrelated environment. Restricted null models permute
-  sites on a torus while keeping its spatial structure.
-- **Change over time.** The environment can change during a run, and abundances
-  can be recorded at chosen steps.
-- **Rule-based assembly.** Communities can also be assembled without population
-  dynamics, as in [Kraft et al. (2007)](https://doi.org/10.1086/519400), by
-  limiting similarity, habitat filtering or neutral assembly.
+**Simulations.** The core is the process-based model of
+[Thompson et al. (2020)](https://doi.org/10.1111/ele.13568), written
+independently from the published equations (the original R implementation is
+[mcomsimr](https://github.com/plthompson/mcomsimr)). Processes are switched on
+as options rather than built into one model:
 
-The phylogeny is an input: the tree is fixed and traits are placed on it. Tree
-shape and phylogenetic signal can therefore be set independently, which is what
-simulation studies of methods need. [**treeshapesim**](#treeshapesim) produces
-trees with controlled imbalance and branching times to use as regional pools.
+- **Phylogenetic structure.** Optima, niche breadths and growth rates can carry
+  phylogenetic signal or evolve under Ornstein-Uhlenbeck regimes, and
+  competition can be structured by relatedness.
+- **Landscapes and time.** Spatially implicit landscapes, grids with dispersal
+  kernels, and dendritic river networks; environments that change through
+  pulses, seasonal cycles or space–time fields; disturbance, lottery
+  recruitment and dormancy.
+- **Evolution and speciation.** Populations can carry the genetic means of one
+  or more traits that evolve by selection and drift under quantitative
+  genetics, with a *G* matrix per species, and lineages can split inside the
+  metacommunity, so one run gives communities, trait distributions and the
+  true phylogeny. An individual-based engine follows each individual.
+- **Food webs** (experimental). Consumers and resources, with attack rates
+  that can evolve.
+- **Rule-based assembly** without population dynamics, as in
+  [Kraft et al. (2007)](https://doi.org/10.1086/519400).
+
+**Inference.** Approximate Bayesian computation with random forests fits the
+simulation models to observed data, with sequential sampling and
+recalibration of credible intervals.
+
+The documentation includes articles that try to reproduce published studies,
+including Urban & De Meester (2009), Leibold et al. (2019) and Livingston et
+al. (2017), and a map of which settings approximate each published model.
+[**treeshapesim**](#treeshapesim) produces trees with controlled imbalance and
+branching times to use as regional pools.
 
 ```r
 install.packages("comdynamite", repos = c("https://diogoprov.r-universe.dev",
@@ -247,22 +263,33 @@ Author: Diogo B. Provete.
 [{{< fa solid book >}} Documentation](https://provetelab.org/crywolf/){.btn .btn-primary}
 [{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/crywolf){.btn .btn-outline-primary}
 
-*R package (models in Stan via cmdstanr) — GPL (≥ 3). Version 2.2.0,
+*R package (models in Stan via cmdstanr) — GPL (≥ 3). Version 2.5.0
+(November 2026), lifecycle stable, submitted to CRAN.
 doi:[10.5281/zenodo.23385045](https://doi.org/10.5281/zenodo.23385045).*
 :::
 
-**crywolf** fits Bayesian single-season occupancy models that correct for the
-false positives produced by automated detectors, such as acoustic classifiers.
-It implements the multiple-methods *site-confirmation* design of Miller et al.
+**crywolf** fits Bayesian occupancy models that correct for the false
+positives produced by automated detectors, such as acoustic classifiers. It
+implements the multiple-methods *site-confirmation* design of Miller et al.
 (2011), in which a subset of detections is verified and treated as certain,
-with the false-positive rate either constant or varying with site covariates.
+and the *observation-confirmation* design of Chambert et al. (2015). Three
+models are available — single-season, dynamic (multi-season, with
+colonisation and extinction) and multispecies, with species-level effects
+drawn from community distributions — together with a Royle–Nichols model, in
+which detection depends on local abundance. The false-positive rate can be
+constant or depend on site covariates, and the true-detection process accepts
+observation covariates and a recorder random effect.
 
-Besides fitting the models, the package provides simulation tools and
-calibration checks — credible-interval coverage and guidance on how many
-detections need to be verified — so the design can be evaluated before going
-to the field. It pairs naturally with [**sheepdog**](#sheepdog) above:
-sheepdog produces the verified detections, crywolf uses them to correct the
-occupancy estimates.
+Besides fitting the models, the package simulates data under homogeneous,
+unstructured and structured false-positive regimes and runs simulation-based
+calibration checks, so the design — including how many detections need to be
+verified — can be evaluated before going to the field. Experimental functions
+size a directed review round in sheepdog by the uncertainty of each site's
+occupancy state, and draw the corrected occupancy state of every species at
+every site from a multispecies fit, for use in joint species distribution
+models. It pairs naturally with [**sheepdog**](#sheepdog) above:
+sheepdog produces the verified detections, and crywolf reads its review files
+directly to correct the occupancy estimates.
 
 ```r
 # also installs cmdstanr from the Stan r-universe
@@ -276,8 +303,8 @@ To cite the package, use `citation("crywolf")`, together with the paper
 describing the model: Miller, D. A., et al. (2011) *Ecology* 92: 1422–1428,
 doi:[10.1890/10-1396.1](https://doi.org/10.1890/10-1396.1).
 
-Authors: Diogo B. Provete (maintainer), Liliana Piatti, Tessa Rhinehart and
-Larissa Sayuri Moreira Sugai.
+Authors: Diogo B. Provete (maintainer), Liliana Piatti and Larissa Sayuri
+Moreira Sugai.
 
 ## ecodados
 
@@ -326,7 +353,7 @@ Gonçalves-Souza and Maurício H. Vancine.
 [{{< fa solid chalkboard-user >}} The course](https://provetelab.org/intro-r/){.btn .btn-outline-secondary} &nbsp;
 [{{< fa solid tag >}} DOI 10.5281/zenodo.22782697](https://doi.org/10.5281/zenodo.22782697){.btn .btn-outline-secondary}
 
-*swirl course, five lessons — CC BY 4.0 · archived on Zenodo.*
+*swirl course, ten lessons (v2.3.0, October 2026) — CC BY 4.0 · archived on Zenodo.*
 :::
 
 A course for [swirl](https://swirlstats.com), the R package that turns the
@@ -338,9 +365,11 @@ Models** course (13 lessons) and three lessons of **R Programming**, and
 contributed them as pull requests to the community project
 [swirl-Br](https://github.com/paternogbc/cursos_swirl-Br).
 
-The lessons follow the graduate course *Introdução à Linguagem R*
-(PPGEC/UFMS) and use the same real, published dataset as the practical
-classes: thermal tolerance of Atlantic Forest frogs along two elevational
+The first five lessons follow the graduate course *Introdução à Linguagem R*
+(PPGEC/UFMS); the other five were written for the undergraduate course
+[*Bioestatística*](https://provetelab.org/bioestatistica/) (Biological
+Sciences/UFMS) and start from scratch, without any of the graduate lessons.
+All use the same real, published dataset as the practical classes: thermal tolerance of Atlantic Forest frogs along two elevational
 gradients ([Bovo et al. 2023](https://doi.org/10.1093/iob/obad009)).
 
 | Lesson | Class | Topics |
@@ -350,6 +379,11 @@ gradients ([Bovo et al. 2023](https://doi.org/10.1093/iob/obad009)).
 | **Manuseio de Dados com dplyr** | 04 | the pipe (`\|>` and `%>%`), `rename()`, `select()`, `mutate()`, `filter()`, `group_by()` + `summarise()`, `count()` |
 | **Modelos Lineares** | 06 | the PPDAC cycle: sampling design, exploration, `lm()`, diagnostics with `plot()` and `performance`, interpretation with `anova()` and `broom` |
 | **Rudimentos de Programação** | 07 | writing functions, default arguments, scope, `if`/`ifelse`/`for`, functional programming with `purrr::map`, one model per species with `split()` + `map()` and `broom` |
+| **Primeiros Passos em Bioestatística** | Bioest. 03–04 | objects and vectors; mean, median and mode; sums of squares, variance, standard deviation, quantiles and coefficient of variation by hand; histograms, boxplots and contingency tables |
+| **Distribuições de Probabilidade** | Bioest. 05 | the `d`/`p`/`q`/`r` functions; binomial detection over repeated visits; Poisson; the normal distribution and Q–Q plots |
+| **Inferência por Simulação** | Bioest. 05–07 | sampling distributions with `replicate()`, the central limit theorem, standard error, coverage of confidence intervals, permutation p-values compared with `t.test()` |
+| **Testes como Modelos Lineares** | Bioest. 08–11 | the mean, correlation, t-test, ANOVA and chi-square test written as `lm()` or `glm()` |
+| **Amostragem e Delineamento** | Bioest. 02 | simple random, stratified and systematic sampling; confounding; randomisation of treatments; pseudoreplication |
 
 Answers are checked by their result, not by how they are written, so both
 pipes, `summarise()` or `summarize()`, and arguments in any order are
@@ -372,26 +406,26 @@ swirl()
 [{{< fa solid book >}} Documentation](https://provetelab.org/lagprotest/){.btn .btn-primary}
 [{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/lagprotest){.btn .btn-outline-primary}
 
-*R package — MIT License. Version 0.6.0,
-doi:[10.5281/zenodo.23860109](https://doi.org/10.5281/zenodo.23860109).
-Under development.*
+*R package — MIT License. Version 0.9.1 (November 2026), lifecycle stable,
+prepared for CRAN. doi:[10.5281/zenodo.23860109](https://doi.org/10.5281/zenodo.23860109).*
 :::
 
 **lagprotest** extends the Procrustean randomization test (PROTEST) to
 ordered multivariate series. It scans the Procrustes concordance between two
-configurations across candidate temporal lags, tests each lag by permutation,
-and returns the lag profile, the lag of maximal concordance (minimum *m*²) and
+configurations across candidate temporal lags, tests the scan against a null
+distribution, and returns the lag profile, the lag of maximal concordance (minimum *m*²) and
 per-observation Procrustes residuals. Inputs can be matrices, data frames
 (rows = ordered time points) or `dist` objects.
 
-Two permutation schemes are available. The default, `"cyclic"`, shifts the
-full series cyclically (optionally with its time reversal) before lagging,
-which keeps temporal autocorrelation under the null; it assumes the series
-spans complete cycles, such as 12 monthly samples of an annual cycle.
-`"free"` permutes rows within the overlapping window, as `vegan::protest()`
-does; because autocorrelated series violate exchangeability, its Type I error
-can be severely inflated. The global *p*-value (`fit$p.global`) accounts for
-scanning several lags and selecting the best one.
+Three null models are available. The default uses phase-randomized
+surrogates, which keep the autocorrelation of each series. Cyclic shifts of
+the full series also keep it, but assume the series spans complete cycles,
+such as 12 monthly samples of an annual cycle. Free permutation of rows, as in
+`vegan::protest()`, is kept for comparison; because autocorrelated series
+violate exchangeability, its Type I error can be severely inflated. A global
+max-statistic *p*-value (`fit$p.global`) accounts for scanning several lags
+and selecting the best one, and the fit also reports continuous effect
+measures.
 
 ```r
 install.packages("lagprotest",
@@ -416,8 +450,8 @@ Author: Diogo B. Provete.
 [{{< fa solid book >}} Documentation](https://provetelab.org/sheepdog/){.btn .btn-primary}
 [{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/sheepdog){.btn .btn-outline-primary}
 
-*R package — MIT License. Version 3.3.2,
-doi:[10.5281/zenodo.22696209](https://doi.org/10.5281/zenodo.22696209).*
+*R package — MIT License. Version 3.4.1 (November 2026), lifecycle stable,
+submitted to CRAN. doi:[10.5281/zenodo.22696209](https://doi.org/10.5281/zenodo.22696209).*
 :::
 
 **sheepdog** checks whether the automated detections of a
@@ -425,7 +459,8 @@ doi:[10.5281/zenodo.22696209](https://doi.org/10.5281/zenodo.22696209).*
 are real — the step that decides whether a classifier's output means anything
 in a passive acoustic monitoring study. It works in three stages:
 
-1. **Validation data.** From the BirdNET selection tables, it builds clip sets
+1. **Validation data.** From the BirdNET selection tables (or a pamDP data
+   package, the format of pamflow), it builds clip sets
    for manual review under an explicit sampling design — top-score clips,
    random occasions (the observation-confirmation design of Chambert et al.
    2015) or random recordings (the multiple-method design of Miller et al.
@@ -462,8 +497,8 @@ install.packages("sheepdog",
                  repos = c("https://diogoprov.r-universe.dev", "https://cloud.r-project.org"))
 ```
 
-Author: Diogo B. Provete, from the protocol design of Larissa S. M. Sugai and
-Liliana Piatti.
+Authors: Diogo B. Provete (maintainer), Larissa S. M. Sugai and Liliana
+Piatti, who designed the validation protocol.
 
 ## treeshapesim
 
@@ -474,8 +509,8 @@ Liliana Piatti.
 [{{< fa solid book >}} Documentation](https://provetelab.org/treeshapesim/){.btn .btn-primary}
 [{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/treeshapesim){.btn .btn-outline-primary}
 
-*R package — MIT License. Version 0.2.1,
-doi:[10.5281/zenodo.23647260](https://doi.org/10.5281/zenodo.23647260).*
+*R package — MIT License. Version 0.3.0 (November 2026), lifecycle
+experimental, doi:[10.5281/zenodo.23647260](https://doi.org/10.5281/zenodo.23647260).*
 :::
 
 **treeshapesim** simulates rooted, binary, ultrametric trees in which
@@ -492,6 +527,14 @@ Colless index only on the topology, `beta` mainly moves the Colless index and
 `c` mainly moves gamma. This makes it possible to build grids of tree shapes
 in which the two properties vary independently, for instance to test how
 methods that use phylogenies respond to each.
+
+Since version 0.3.0, the split rate can be any function of the number of
+lineages (for instance, logistic slowdown), and trees can be sampled
+incompletely. `fit_shape()` estimates `beta` and `c` from an empirical tree,
+with a parametric bootstrap and a correction for incomplete sampling, and
+`extinct_tips()` removes tips at random, in clusters on the tree or according
+to a trait. Trees from treeshapesim can be used as regional pools in
+[**comdynamite**](#comdynamite).
 
 ```r
 install.packages("treeshapesim",
