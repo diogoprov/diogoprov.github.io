@@ -54,9 +54,9 @@ phenotypic evolution with dispersal and niche selection.
 [comdynamite](software.qmd#comdynamite) provides a simulation framework for
 these questions: process-based metacommunity dynamics in which species'
 environmental optima and niche breadths can carry phylogenetic structure. The
-manuscript describing it, *comdynamite: an R package to simulate
-eco-evolutionary metacommunity dynamics under evolutionary quantitative
-genetic models*, is under review in the *Journal of Biogeography* (see
+manuscript describing it, *comdynamite: an R package to simulate and infer
+eco-evolutionary metacommunity dynamics, from populations to biogeographic
+regions*, is under review in the *Journal of Biogeography* (see
 [Publications](publications.qmd)).
 
 ## Completed projects
