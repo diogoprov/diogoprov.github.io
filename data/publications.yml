@@ -15,6 +15,14 @@ peer_reviewed:
   - year: "2026"
     entries:
       - cv: articles
+        doi: "10.1590/1676-0611-BN-2026-1945"
+        cite: |-
+          **PROVETE, D.B.**; da Silva, F.R. 2026. Knowledge gaps on the larval
+          morphology of free-swimming tadpoles from Brazil: a 14-year update.
+          *Biota Neotropica* 26:e20261945.
+        links_raw: |-
+          <a href="https://www.scielo.br/j/bn/a/BswpJ7bbTccrP3byhHM6dSF/?lang=en&format=pdf" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+      - cv: articles
         doi: "10.1093/beheco/arag138"
         cite: |-
           **PROVETE, D.B.**; Citadini, J.M.; Gomes, F.R. 2026. Predator stimulus and
@@ -683,11 +691,6 @@ in_press:
           and blood cell profile. *Accepted in Physiological Reports.* doi:10.14814/phy2.71253
         links_raw: |-
           <a href="https://www.researchsquare.com/article/rs-9590298/v1" title="Open-access preprint" aria-label="Open-access preprint"><i class="ai ai-open-access"></i></a>
-      - cv: articles
-        cite: |-
-          **PROVETE, D.B.**; da Silva, F.R. 2026. Knowledge gaps on the larval
-          morphology of free-swimming tadpoles from Brazil: a 14-year update.
-          *Accepted in Biota Neotropica.* doi:10.1590/1676-0611-BN-2026-1945
       - cv: articles
         cite: |-
           Piatti, L.; [de Sousa, D.L.H.]{.underline}; Oliveira, B.S.; de Melo, A.V.;
