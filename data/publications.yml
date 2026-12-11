@@ -708,9 +708,9 @@ in_review:
           *Submitted to Urban Ecosystems.*
       - cv: articles
         cite: |-
-          **PROVETE, D.B.** 2026. Branching times and dispersal, not tree imbalance,
-          govern the performance of phylogenetic community–environment methods.
-          *Submitted to Systematic Biology.*
+          **PROVETE, D.B.** 2026. The diversification history of species pools shapes
+          what phylogenetic tests can detect about metacommunity assembly.
+          *Submitted to Global Ecology and Biogeography.*
         links_raw: |-
           <a href="https://doi.org/10.32942/X2XD6D" title="Preprint on EcoEvoRxiv" aria-label="Preprint on EcoEvoRxiv"><i class="ai ai-open-access"></i></a>
       - cv: articles
@@ -722,9 +722,9 @@ in_review:
           <a href="https://doi.org/10.32942/X2H99S" title="Preprint on EcoEvoRxiv" aria-label="Preprint on EcoEvoRxiv"><i class="ai ai-open-access"></i></a>
       - cv: articles
         cite: |-
-          **PROVETE, D.B.** 2026. comdynamite: an R package to simulate
-          eco-evolutionary metacommunity dynamics under evolutionary quantitative
-          genetic models. *Submitted to Journal of Biogeography.*
+          **PROVETE, D.B.** 2026. comdynamite: an R package to simulate and infer
+          eco-evolutionary metacommunity dynamics, from populations to biogeographic
+          regions. *Submitted to Journal of Biogeography.*
       - cv: articles
         cite: |-
           **PROVETE, D.B.**; [Duarte, I.C.D.]{.underline}; Sugai, L.S.M.; Piatti, L.
