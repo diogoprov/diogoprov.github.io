@@ -705,6 +705,11 @@ in_review:
     entries:
       - cv: articles
         cite: |-
+          **PROVETE, D.B.**; Rhinehart, T.; Piatti, L.; Sugai, L.S.M. 2026. Verifying
+          more is not enough when false positives strongly track the environmental
+          gradient in occupancy models. *Submitted to Methods in Ecology and Evolution.*
+      - cv: articles
+        cite: |-
           [Severgnini, M.R.]{.underline}; Gonçalves, S.F.; Fernandes, C.E.; Bovo, R.P.;
           Franco-Belussi, L.; **PROVETE, D.B.** 2026. Age-independent physiological
           shifts, but no faster life history, in an urban Neotropical frog.
@@ -800,11 +805,6 @@ in_preparation:
           Antonelli, A.\* Climatic rarity shapes Atlantic Forest frog assemblages
           through range size rather than physiological tolerance. *To be submitted to
           Global Ecology and Biogeography.* ^\*joint\ senior\ authors^
-      - cv: articles
-        cite: |-
-          **PROVETE, D.B.**; Rhinehart, T.; Piatti, L.; Sugai, L.S.M. Verifying more
-          is not enough when false positives track the environmental gradient in
-          occupancy models. *To be submitted to Methods in Ecology and Evolution.*
       - cv: articles
         cite: |-
           **PROVETE, D.B.**; Cuellar-Gempeler, C.; Leavitt, J.; Langenheder, S.;
