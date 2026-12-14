@@ -735,6 +735,8 @@ in_review:
           **PROVETE, D.B.** 2026. comdynamite: an R package to simulate and infer
           eco-evolutionary metacommunity dynamics, from populations to biogeographic
           regions. *Submitted to Journal of Biogeography.*
+        links_raw: |-
+          <a href="https://doi.org/10.32942/X2PH68" title="Preprint on EcoEvoRxiv" aria-label="Preprint on EcoEvoRxiv"><i class="ai ai-open-access"></i></a>
       - cv: articles
         cite: |-
           **PROVETE, D.B.**; [Duarte, I.C.D.]{.underline}; Sugai, L.S.M.; Piatti, L.
