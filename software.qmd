@@ -252,6 +252,13 @@ sim <- simulate_metacommunity(
 sim$abundance   # sites x species
 ```
 
+The package is described in:
+
+> **Provete, D.B.** (2026). comdynamite: an R package to simulate and infer
+> eco-evolutionary metacommunity dynamics, from populations to biogeographic
+> regions. *Journal of Biogeography* (*in review*).
+> [Preprint on EcoEvoRxiv](https://doi.org/10.32942/X2PH68).
+
 Author: Diogo B. Provete.
 
 ## crywolf
