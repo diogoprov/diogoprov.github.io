@@ -411,10 +411,12 @@ swirl()
 **Lagged Procrustean randomization test for multivariate time series**
 
 [{{< fa solid book >}} Documentation](https://provetelab.org/lagprotest/){.btn .btn-primary}
+[{{< fa brands r-project >}} CRAN](https://CRAN.R-project.org/package=lagprotest){.btn .btn-outline-primary}
 [{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/lagprotest){.btn .btn-outline-primary}
 
-*R package — MIT License. Version 0.9.1 (November 2026), lifecycle stable,
-prepared for CRAN. doi:[10.5281/zenodo.23860109](https://doi.org/10.5281/zenodo.23860109).*
+*R package — MIT License. Version 0.9.1, lifecycle stable, on CRAN since
+15 December 2026. doi:[10.32614/CRAN.package.lagprotest](https://doi.org/10.32614/CRAN.package.lagprotest)
+(CRAN), [10.5281/zenodo.23860109](https://doi.org/10.5281/zenodo.23860109) (Zenodo).*
 :::
 
 **lagprotest** extends the Procrustean randomization test (PROTEST) to
@@ -435,8 +437,7 @@ and selecting the best one, and the fit also reports continuous effect
 measures.
 
 ```r
-install.packages("lagprotest",
-                 repos = c("https://diogoprov.r-universe.dev", "https://cloud.r-project.org"))
+install.packages("lagprotest")
 library(lagprotest)
 sim <- simulate_lagged_series(n_times = 12, true_lag = 2, noise_sd = 0.5, seed = 1)
 fit <- lagged_protest(sim$X, sim$Y, lags = 0:4, seed = 1)
