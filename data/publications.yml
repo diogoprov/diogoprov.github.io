@@ -22,7 +22,8 @@ peer_reviewed:
           ecological inference in passive acoustic monitoring of a Neotropical
           nightjar. *Journal of Avian Biology* 2026(6):e03737.
         links_raw: |-
-          <a href="https://ecoevorxiv.org/repository/view/13229/" title="Open-access preprint" aria-label="Open-access preprint"><i class="ai ai-open-access"></i></a>
+          <a href="https://ecoevorxiv.org/repository/view/13229/" title="Open-access preprint" aria-label="Open-access preprint"><i class="ai ai-open-access"></i></a> · &nbsp;
+          <a href="https://doi.org/10.5281/zenodo.20402319" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         doi: "10.1590/1676-0611-BN-2026-1945"
         cite: |-
@@ -39,7 +40,8 @@ peer_reviewed:
           *Behavioral Ecology* arag138.
         links_raw: |-
           <a href="https://doi.org/10.1093/beheco/arag138" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://www.biorxiv.org/content/10.64898/2026.05.26.728007v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a>
+          <a href="https://www.biorxiv.org/content/10.64898/2026.05.26.728007v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a> · &nbsp;
+          <a href="https://doi.org/10.5281/zenodo.20293713" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         doi: "10.1093/evolut/qpag138"
         cite: |-
@@ -73,7 +75,9 @@ peer_reviewed:
           **PROVETE, D.B.** 2025. The tadpole of *Chiasmocleis altomontana* (Anura:
           Microhylidae). *PeerJ* 13:e19220.
         links_raw: |-
-          <a href="https://peerj.com/articles/19220/" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://peerj.com/articles/19220/" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.26084521" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a> · &nbsp;
+          <a href="https://doi.org/10.7934/P5511" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="ai ai-open-data"></i></a>
       - cv: articles
         doi: "10.1080/01650521.2025.2543354"
         cite: |-
@@ -81,7 +85,8 @@ peer_reviewed:
           of biotic integrity for predicting terrestrial frog species diversity in a
           tropical forest. *Studies on Neotropical Fauna and Environment* 61(1):36–45.
         links_raw: |-
-          <a href="https://doi.org/10.1080/01650521.2025.2543354" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://doi.org/10.1080/01650521.2025.2543354" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.30190222" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         cite: |-
           Soares, H.K.L.; Barboza, R.R.D.; Feijó, A.; **PROVETE, D.B.**; Alves, R.R.N.
@@ -96,7 +101,8 @@ peer_reviewed:
           Temporal dynamics of species richness and composition in a peri-urban
           tropical frog community in central Brazil. *Ecology and Evolution* 14(11):e70628.
         links_raw: |-
-          <a href="https://doi.org/10.1002/ece3.70628" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://doi.org/10.1002/ece3.70628" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.24470161" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: editorials
         doi: "10.1111/jbi.14965"
         cite: |-
@@ -104,8 +110,7 @@ peer_reviewed:
           **PROVETE, D.B.** 2024. The same, but different: introducing a new chapter
           at *Journal of Biogeography*. *Journal of Biogeography* 51(10):1825–1826.
         links_raw: |-
-          <a href="https://doi.org/10.1111/jbi.14965" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.1111/jbi.14965" title="DOI: 10.1111/jbi.14965" aria-label="DOI"><i class="ai ai-doi"></i> 10.1111/jbi.14965</a>
+          <a href="https://doi.org/10.1111/jbi.14965" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
       - cv: editorials
         doi: "10.1002/bes2.2180"
         cite: |-
@@ -123,7 +128,8 @@ peer_reviewed:
           interacts with diversification rate in determining species richness and trait diversity of tetrapods in a global hotspot. *Journal of
           Biogeography* 51(12):2484–2497.
         links_raw: |-
-          <a href="https://doi.org/10.1111/jbi.15001" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://doi.org/10.1111/jbi.15001" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.19735552" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         doi: "10.1111/jbi.14859"
         cite: |-
@@ -131,14 +137,16 @@ peer_reviewed:
           **PROVETE, D.B.** 2024. Zoogeographical regions in the Atlantic Forest:
           patterns and potential drivers. *Journal of Biogeography* 51(10):1852–1863.
         links_raw: |-
-          <a href="https://doi.org/10.1111/jbi.14859" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://doi.org/10.1111/jbi.14859" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.24878637" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         cite: |-
           Franco-Belussi, L.; de Oliveira Júnior, J.G.; Goldberg, J.; de Oliveira, C.; Fernandes, C.E.; **PROVETE, D.B.** 2024. Multiple morphophysiological
           responses of a tropical frog to urbanization conform to the pace-of-life
           syndrome. *Conservation Physiology* 12(1):coad106.
         links_raw: |-
-          <a href="https://doi.org/10.1093/conphys/coad106" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://doi.org/10.1093/conphys/coad106" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.23563686" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
   - year: "2023"
     entries:
       - cv: articles
@@ -163,8 +171,7 @@ peer_reviewed:
           (...) Zizka, A. 2023. Shifts to open access with high article processing
           charges hinder research equity and careers. *Journal of Biogeography* 50(9):1485–1489.
         links_raw: |-
-          <a href="https://doi.org/10.1111/jbi.14697" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.1111/jbi.14697" title="DOI: 10.1111/jbi.14697" aria-label="DOI"><i class="ai ai-doi"></i> 10.1111/jbi.14697</a>
+          <a href="https://doi.org/10.1111/jbi.14697" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
       - cv: articles
         doi: "10.1007/s10914-023-09667-3"
         cite: |-
@@ -217,7 +224,8 @@ peer_reviewed:
           composition and agrochemicals on frog communities amid sugarcane-dominated
           agroecosystems. *Ecological Applications* 33(2):e2781. ^\*equal\ contributions^
         links_raw: |-
-          <a href="https://esajournals.onlinelibrary.wiley.com/doi/10.1002/eap.2781" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://esajournals.onlinelibrary.wiley.com/doi/10.1002/eap.2781" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.16575308" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         doi: "10.1002/ecy.3716"
         cite: |-
@@ -257,14 +265,15 @@ peer_reviewed:
           phylogenetic perspective on blood cell composition in Anura. *Current
           Zoology* 68(3):361–369. ^\*equal\ contributions^
         links_raw: |-
-          <a href="https://academic.oup.com/cz/advance-article/doi/10.1093/cz/zoab059/6326800" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://academic.oup.com/cz/advance-article/doi/10.1093/cz/zoab059/6326800" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.14794032" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         doi: "10.1670/20-010"
         cite: |-
           **PROVETE, D.B.**; Garey, M.V.; Picheli, K.O.; Mello, C.M.; Gonçalves, D.S.;
           Conte, C.E.; Rossa-Feres, D.C. 2021. The tadpoles and advertisement call of *Trachycephalus imitatrix* and *T. dibernardoi* (Anura: Hylidae). *Journal of Herpetology* 55(3).
         links_raw: |-
-          <a href="https://morphobank.org/index.php/Projects/ProjectOverview/project_id/2445" title="MorphoBank images" aria-label="MorphoBank images"><i class="fa-solid fa-database"></i></a> · &nbsp;
+          <a href="https://morphobank.org/index.php/Projects/ProjectOverview/project_id/2445" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="ai ai-open-data"></i></a> · &nbsp;
           <a href="https://doi.org/10.1670/20-010" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
       - cv: articles
         doi: "10.1080/00222933.2020.1840641"
@@ -309,7 +318,8 @@ peer_reviewed:
           Rossa-Feres, D.C.; da Silva, F.R. 2021. Differential speciation rates, colonization time and niche conservatism affect community assembly across adjacent biogeographical
           regions. *Journal of Biogeography* 48(9):2211–2225.
         links_raw: |-
-          <a href="https://doi.org/10.1111/jbi.14145" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://doi.org/10.1111/jbi.14145" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.5061/dryad.sf7m0cg65" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         cite: |-
           Valente-Neto, F.; Roque, F.O.; Pauliquevis, C.F.; de Oliveira, A.K.M.;
@@ -338,7 +348,8 @@ peer_reviewed:
           Alves, R.R.N.; Borges, A.K.M.; Barboza, R.R.D.; Souto, W.M.S.;
           Gonçalves-Souza, T.; **PROVETE, D.B.**; Albuquerque, U.P. 2020. A global analysis of ecological and evolutionary drivers of the use of wild mammals in traditional medicine. *Mammal Review* 51(2):293–306.
         links_raw: |-
-          <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/mam.12233" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/mam.12233" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.12397757" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         doi: "10.7717/peerj.9751"
         cite: |-
@@ -355,7 +366,8 @@ peer_reviewed:
           Rossa-Feres, D.C. 2020. The larva and advertisement call of *Bokermannohyla
           ahenea* (Anura: Hylidae). *South American Journal of Herpetology* 17(1):1–16.
         links_raw: |-
-          <a href="https://doi.org/10.2994/SAJH-D-18-00006.1" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://doi.org/10.2994/SAJH-D-18-00006.1" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.7934/P2441" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="ai ai-open-data"></i></a>
       - cv: articles
         doi: "10.1007/s40823-020-00049-6"
         cite: |-
@@ -369,14 +381,16 @@ peer_reviewed:
         cite: |-
           Tonini, J.F.R.\*; **PROVETE, D.B.\***; Maciel, N.M.; Morais, A.R.; Goutte, S.; Toledo, L.F.; Pyron, R.A. 2020. Allometric escape from acoustic constraints is rare for frog calls. *Ecology and Evolution* 10(8):3686–3695. ^\*equal\ contributions^
         links_raw: |-
-          <a href="https://onlinelibrary.wiley.com/doi/10.1002/ece3.6155" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://onlinelibrary.wiley.com/doi/10.1002/ece3.6155" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.5061/dryad.98sf7m0dz" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         doi: "10.1002/ece3.6217"
         cite: |-
           Ceron, K.; Santana, D.J.; Lucas, E.M.; Zocche, J.J.; **PROVETE, D.B.** 2020.
           Climatic variables influence the temporal dynamics of an anuran metacommunity in a nonstationary way. *Ecology and Evolution* 10(11):4630–4639.
         links_raw: |-
-          <a href="https://onlinelibrary.wiley.com/doi/10.1002/ece3.6217" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://onlinelibrary.wiley.com/doi/10.1002/ece3.6217" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.8175254" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
   - year: "2019"
     entries:
       - cv: articles
@@ -386,15 +400,15 @@ peer_reviewed:
           *Crossodactylus caramaschii* (Anura: Hylodidae). *Journal of Herpetology*
           53(4):263–271.
         links_raw: |-
-          <a href="https://journalofherpetology.com/doi/abs/10.1670/18-155" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://journalofherpetology.com/doi/abs/10.1670/18-155" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.7934/P3256" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="ai ai-open-data"></i></a>
       - cv: articles
         cite: |-
           Tomas, W.M.; **PROVETE, D.B.** et al. 2019. Sustainability agenda for the
           Pantanal wetland: perspectives on a collaborative interface for science,
           policy, and decision-making. *Tropical Conservation Science* 12:1940082919872634.
         links_raw: |-
-          <a href="https://doi.org/10.1177/1940082919872634" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.1177/1940082919872634" title="DOI: 10.1177/1940082919872634" aria-label="DOI"><i class="ai ai-doi"></i> 10.1177/1940082919872634</a>
+          <a href="https://doi.org/10.1177/1940082919872634" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
   - year: "2018"
     entries:
       - cv: articles
@@ -404,7 +418,8 @@ peer_reviewed:
           co-occurrence. *Biological Journal of the Linnean Society* 125(2):292–301.
           ^\*equal\ contributions^
         links_raw: |-
-          <a href="https://academic.oup.com/biolinnean/article-abstract/125/2/292/5090348" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://academic.oup.com/biolinnean/article-abstract/125/2/292/5090348" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.6948233" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
   - year: "2017"
     entries:
       - cv: articles
@@ -446,7 +461,7 @@ peer_reviewed:
           Tadpole of *Proceratophrys mantiqueira* (Anura: Odontophrynidae), with a description of its internal oral features. *Copeia* 105(1):46–52.
         links_raw: |-
           <a href="https://doi.org/10.1643/ch-16-509" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="http://morphobank.org/permalink/?P1176" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="fa-solid fa-database"></i></a>
+          <a href="http://morphobank.org/permalink/?P1176" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="ai ai-open-data"></i></a>
       - cv: articles
         cv_note: "*Winner of the 2017 \"Prof. Sergio de Almeida Rodrigues\" Award (Cebimar/USP)*"
         cite: |-
@@ -533,7 +548,7 @@ peer_reviewed:
           Anura), with emphasis on internal oral morphology and comparisons with *P. cururu* and *P. moratoi*. *Herpetologica* 69(2):163–174.
         links_raw: |-
           <a href="https://doi.org/10.1655/herpetologica-d-12-00075" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="http://morphobank.org/permalink/?P778" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="fa-solid fa-database"></i></a>
+          <a href="http://morphobank.org/permalink/?P778" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="ai ai-open-data"></i></a>
       - cv: articles
         cite: |-
           Villalobos, F.; Dobrovolski, R.; **PROVETE, D.B.**; Gouveia, S.F. 2013. Is rich and rare the common share? Describing biodiversity patterns to inform conservation practices for South American anurans. *PLoS One*
@@ -548,7 +563,7 @@ peer_reviewed:
           Moresco, R.M.; Martins, I.A.; Almeida, S.C.; Oliveira, C. 2012. Phylogenetic signal and variation of visceral pigmentation in eight anuran families. *Zoologica Scripta* 41(6):547–556.
         links_raw: |-
           <a href="https://doi.org/10.1111/j.1463-6409.2012.00559.x" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="http://morphobank.org/permalink/?F701" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="fa-solid fa-database"></i></a>
+          <a href="http://morphobank.org/permalink/?F701" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="ai ai-open-data"></i></a>
       - cv: articles
         cite: |-
           Gomes, F.B.R.; **PROVETE, D.B.**; Martins, I.A. 2012. Description of the tadpole of *Hylodes magalhaesi* (Bokermann, 1964) (Anura: Hylodidae). *Journal of Herpetology* 46(4):614–619.
@@ -569,7 +584,7 @@ peer_reviewed:
           *Best Student Paper in Herpetology 2012, Copeia.*
         links_raw: |-
           <a href="https://doi.org/10.1643/ch-10-142" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="http://morphobank.org/permalink/?F544" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="fa-solid fa-database"></i></a>
+          <a href="http://morphobank.org/permalink/?F544" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="ai ai-open-data"></i></a>
       - cv: articles
         cite: |-
           **PROVETE, D.B.**; Garey, M.V.; Silva, F.R.; Jordani, M.X. 2012. Knowledge
@@ -593,7 +608,7 @@ peer_reviewed:
           *Herpetologica* 67(3):258–270.
         links_raw: |-
           <a href="https://doi.org/10.1655/herpetologica-d-11-00004.1" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="http://morphobank.org/permalink/?F725" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="fa-solid fa-database"></i></a>
+          <a href="http://morphobank.org/permalink/?F725" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="ai ai-open-data"></i></a>
       - cv: articles
         doi: "10.1590/S1676-06032011000200036"
         cite: |-
@@ -611,7 +626,7 @@ peer_reviewed:
           do Jordão, Serra da Mantiqueira, Southeastern Brazil. *Zootaxa* 2327:65–68.
         links_raw: |-
           <a href="https://doi.org/10.11646/zootaxa.2327.1.5" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="http://morphobank.org/permalink/?F726" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="fa-solid fa-database"></i></a>
+          <a href="http://morphobank.org/permalink/?F726" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="ai ai-open-data"></i></a>
 
 books:
   - year: null
@@ -653,7 +668,7 @@ book_chapters:
           uncovering bias using a systematic literature review. In: Angeoletto, F. (Ed.)
           *Ecology of Tropical Cities,* pp. 265–290. Springer.
         links_raw: |-
-          <a href="https://doi.org/10.1007/978-3-031-70867-1" title="DOI: 10.1007/978-3-031-70867-1" aria-label="DOI"><i class="ai ai-doi"></i> 10.1007/978-3-031-70867-1</a>
+          <a href="https://doi.org/10.1007/978-3-031-70867-1" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
   - year: "2020"
     entries:
       - cv: articles
@@ -694,12 +709,14 @@ in_press:
   - year: null
     entries:
       - cv: articles
+        doi: "10.14814/phy2.71253"
         cite: |-
           **PROVETE, D.B.**; [Severgnini, M.R.]{.underline}; Fernandes, C.E.; Franco-Belussi, L.
           2026. A practical guide to compositional data analysis in tissue stereology
-          and blood cell profile. *Accepted in Physiological Reports.* doi:10.14814/phy2.71253
+          and blood cell profile. *Accepted in Physiological Reports.*
         links_raw: |-
-          <a href="https://www.researchsquare.com/article/rs-9590298/v1" title="Open-access preprint" aria-label="Open-access preprint"><i class="ai ai-open-access"></i></a>
+          <a href="https://www.researchsquare.com/article/rs-9590298/v1" title="Open-access preprint" aria-label="Open-access preprint"><i class="ai ai-open-access"></i></a> · &nbsp;
+          <a href="https://doi.org/10.5281/zenodo.19928374" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
 
 in_review:
   - year: null
@@ -873,4 +890,4 @@ in_preparation:
           (Anura: Hylidae). *To be submitted to Zootaxa.*
         links_raw: |-
           <a href="https://www.authorea.com/users/176533/articles/348652-description-of-larval-internal-oral-features-of-four-boana-species-anura-hylidae" title="Open-access preprint" aria-label="Open-access preprint"><i class="ai ai-open-access"></i></a> · &nbsp;
-          <a href="http://morphobank.org/permalink/?P3365" title="Images" aria-label="Images"><i class="fa-solid fa-images"></i></a>
+          <a href="http://morphobank.org/permalink/?P3365" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="ai ai-open-data"></i></a>

@@ -46,7 +46,7 @@ if (updated != "not recorded") {
 
 ::: {.callout-note appearance="minimal"}
 <u>Underline</u> = supervised student.
-Icons: <i class="fa-solid fa-file-pdf"></i> PDF · <i class="ai ai-biorxiv"></i> bioRxiv preprint · <i class="ai ai-open-access"></i> other open-access preprint · <i class="ai ai-open-data"></i> open data · <i class="ai ai-doi"></i> DOI · <i class="fa-solid fa-database"></i> data repository · <i class="fa-solid fa-file-powerpoint"></i> slides · <i class="fa-solid fa-image"></i> poster · <i class="fa-solid fa-file-lines"></i> abstract · <i class="fa-solid fa-flask"></i> protocol.
+Icons: <i class="fa-solid fa-file-pdf"></i> PDF · <i class="ai ai-biorxiv"></i> bioRxiv preprint · <i class="ai ai-open-access"></i> other open-access preprint · <i class="ai ai-open-data"></i> data repository ·<i class="fa-solid fa-file-powerpoint"></i> slides · <i class="fa-solid fa-image"></i> poster · <i class="fa-solid fa-file-lines"></i> abstract · <i class="fa-solid fa-flask"></i> protocol.
 :::
 
 ## Peer-reviewed articles {.pub-list}
@@ -153,20 +153,20 @@ Brasília]. *Honorable mention — Best oral presentation.* &nbsp;
 [Bonin, L.]{.underline}; Soares, P.; Eriksson, A.; **PROVETE, D.B.** 2019. Evolution of
 echolocation in bats (Chiroptera). *F1000Research* 8:1201.
 [Poster, X Congresso Brasileiro de Mastozoologia]. *Best poster presentation.* &nbsp;
-<a href="https://doi.org/10.7490/f1000research.1117133.1" title="DOI: 10.7490/f1000research.1117133.1" aria-label="DOI"><i class="ai ai-doi"></i> 10.7490/f1000research.1117133.1</a>
+<a href="https://doi.org/10.7490/f1000research.1117133.1" title="Poster" aria-label="Poster"><i class="fa-solid fa-image"></i></a>
 
 Martins, B.O.; **PROVETE, D.B.**; Franco-Belussi, L.; Fernandes, C.E.S.
 2019. Evolution of red cell shape in a continental radiation of fishes.
 *F1000Research* 8:1700.
 [Poster, IX Jornada da Biologia, in Portuguese].
 *Best poster presentation.* &nbsp;
-<a href="https://doi.org/10.7490/f1000research.1117527.1" title="DOI: 10.7490/f1000research.1117527.1" aria-label="DOI"><i class="ai ai-doi"></i> 10.7490/f1000research.1117527.1</a>
+<a href="https://doi.org/10.7490/f1000research.1117527.1" title="Poster" aria-label="Poster"><i class="fa-solid fa-image"></i></a>
 
 [Severgnini, M.R.]{.underline}; Souza, V. dos S.; Santana, D.; **PROVETE, D.B.** 2019.
 The tempo and mode of Neotropical tadpoles body shape evolution.
 *F1000Research* 8:1181.
 [Poster, IX Congresso Brasileiro de Herpetologia]. &nbsp;
-<a href="https://doi.org/10.7490/f1000research.1117116.1" title="DOI: 10.7490/f1000research.1117116.1" aria-label="DOI"><i class="ai ai-doi"></i> 10.7490/f1000research.1117116.1</a>
+<a href="https://doi.org/10.7490/f1000research.1117116.1" title="Poster" aria-label="Poster"><i class="fa-solid fa-image"></i></a>
 
 Duarte, R.G.; Almeida, W.; **PROVETE, D.B.**; Avila, R.; Teles, D.A.;
 Ribeiro, S. 2019. Da lama ao caos: qual a influência dos lixões na relação

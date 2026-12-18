@@ -42,9 +42,15 @@ pubs_list <- function(section, toc = FALSE) {
     }
     for (e in g$entries) {
       s <- e$cite
-      if (!is.null(e$links_raw)) s <- paste0(s, " &nbsp;\n", e$links_raw)
-      if (!is.null(e$doi) && !grepl(e$doi, s, fixed = TRUE))
-        s <- paste0(s, " [doi:", e$doi, "](https://doi.org/", e$doi, ")")
+      links <- e$links_raw
+      # The page shows no DOI text: the PDF icon is the link to the article.
+      # An entry with a DOI but no PDF icon gets one that links the DOI.
+      if (!is.null(e$doi) && !grepl("fa-file-pdf", paste(links, ""), fixed = TRUE)) {
+        pdf <- paste0('<a href="https://doi.org/', e$doi,
+                      '" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>')
+        links <- if (is.null(links)) pdf else paste0(pdf, " · &nbsp;\n", links)
+      }
+      if (!is.null(links)) s <- paste0(s, " &nbsp;\n", links)
       if (!is.null(e$note)) s <- paste0(s, "\n\n", e$note)
       out <- c(out, s)
     }
