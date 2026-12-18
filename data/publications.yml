@@ -811,7 +811,7 @@ in_review:
           in a tropical treefrog. *Submitted to Current Zoology.*
           ^\*equal\ contributions^
         links_raw: |-
-          <a href="https://www.biorxiv.org/content/10.64898/2026.07.26.740824v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a>
+          <a href="https://www.biorxiv.org/content/10.64898/2026.07.26.740824v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a> · &nbsp;<a href="https://doi.org/10.5281/zenodo.20301879" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         cite: |-
           **PROVETE, D.B.**; Ganci, C.C.; Ortega, Z. 2026. Behavioural
