@@ -25,6 +25,9 @@ policy comes from the publisher's own page; the deck closes with its own AI
 use declaration.
 
 Companion hands-on workshop: [*IA na revisão de literatura*](teaching.qmd#ia-revisao-literatura).
+For what the CAPES and CNPq ordinances on AI mean for students, faculty,
+programme coordinators and reviewers, see the guide
+[*IA na pós-graduação*](https://provetelab.org/ia-pos-graduacao/) (in Portuguese).
 
 [{{< fa solid display >}} Open the slides](https://provetelab.org/ia-escrita-cientifica/){.btn .btn-outline-primary}
 &nbsp;
