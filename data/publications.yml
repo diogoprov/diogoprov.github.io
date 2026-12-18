@@ -723,6 +723,11 @@ in_review:
     entries:
       - cv: articles
         cite: |-
+          **PROVETE, D.B.**; Pegorini, R.J.; Menin, M.; Rossa-Feres, D.C.; Garey, M.V.
+          2026. Deep, shaded, and vegetated ponds favour tall-finned tadpoles in an
+          Amazonian metacommunity. *Submitted to Freshwater Biology.*
+      - cv: articles
+        cite: |-
           **PROVETE, D.B.**; Rhinehart, T.; Piatti, L.; Sugai, L.S.M. 2026. Verifying
           more is not enough when false positives strongly track the environmental
           gradient in occupancy models. *Submitted to Remote Sensing in Ecology and
@@ -834,11 +839,6 @@ in_preparation:
           Fukumori, K.; Livingston, G.; Leibold, M.A. Resource, prey, and disturbance
           structure bacterial metacommunities in protist microcosm landscapes. *To be
           submitted to FEMS Microbiology Ecology.*
-      - cv: articles
-        cite: |-
-          **PROVETE, D.B.**; Pegorini, R.J.; Menin, M.; Rossa-Feres, D.C.; Garey, M.V. Deep,
-          shaded, and vegetated ponds favour tall-finned tadpoles in an Amazonian
-          metacommunity. *To be submitted to Freshwater Biology.*
       - cv: articles
         cite: |-
           [Moroti, M.T.]{.underline}; Moura, M.; Pires, M.M.; **PROVETE, D.B.** Divergent pathways
