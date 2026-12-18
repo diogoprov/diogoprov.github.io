@@ -31,7 +31,8 @@ peer_reviewed:
           morphology of free-swimming tadpoles from Brazil: a 14-year update.
           *Biota Neotropica* 26:e20261945.
         links_raw: |-
-          <a href="https://www.scielo.br/j/bn/a/BswpJ7bbTccrP3byhHM6dSF/?lang=en&format=pdf" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://www.scielo.br/j/bn/a/BswpJ7bbTccrP3byhHM6dSF/?lang=en&format=pdf" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.5281/zenodo.22885422" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         doi: "10.1093/beheco/arag138"
         cite: |-
@@ -59,7 +60,8 @@ peer_reviewed:
           **PROVETE, D.B.** 2026. Environmental and geomorphological drivers of frog
           diversity on islands worldwide. *Ecography* 2026:e07818.
         links_raw: |-
-          <a href="https://nsojournals.onlinelibrary.wiley.com/doi/epdf/10.1002/ecog.07818" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://nsojournals.onlinelibrary.wiley.com/doi/epdf/10.1002/ecog.07818" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.22968344" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
   - year: "2025"
     entries:
       - cv: articles
@@ -211,7 +213,8 @@ peer_reviewed:
           mountains respond to climate variation. *Integrative Organismal Biology*
           5(1):obad009.
         links_raw: |-
-          <a href="https://academic.oup.com/iob/advance-article/doi/10.1093/iob/obad009/7084019" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://academic.oup.com/iob/advance-article/doi/10.1093/iob/obad009/7084019" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://github.com/rpbovo/22_physiology_altitude_IOB" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
   - year: "2022"
     entries:
       - cv: articles
@@ -255,7 +258,8 @@ peer_reviewed:
           Gomes-Mello, F.; **PROVETE, D.B.**; Heino, J.; da Silva, F.R. 2021. Frog community composition–environment relationships vary over time: are snapshot
           studies of metacommunity dynamics useful? *Basic and Applied Ecology* 56:85–96.
         links_raw: |-
-          <a href="https://doi.org/10.1016/j.baae.2021.07.006" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://doi.org/10.1016/j.baae.2021.07.006" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.14152883" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         doi: "10.1093/cz/zoab059"
         cite: |-
@@ -436,7 +440,8 @@ peer_reviewed:
           composition of amphibians and reptiles? *South American Journal of
           Herpetology* 12(2):99–106.
         links_raw: |-
-          <a href="https://doi.org/10.2994/SAJH-D-16-00051.1" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://doi.org/10.2994/SAJH-D-16-00051.1" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.4551613" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         cite: |-
           Fanali, L.Z.; Valverde, B.S.L.; Franco-Belussi, L.; **PROVETE, D.B.**;
@@ -726,6 +731,8 @@ in_review:
           **PROVETE, D.B.**; Pegorini, R.J.; Menin, M.; Rossa-Feres, D.C.; Garey, M.V.
           2026. Deep, shaded, and vegetated ponds favour tall-finned tadpoles in an
           Amazonian metacommunity. *Submitted to Freshwater Biology.*
+        links_raw: |-
+          <a href="https://doi.org/10.5281/zenodo.24662991" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         cite: |-
           **PROVETE, D.B.**; Rhinehart, T.; Piatti, L.; Sugai, L.S.M. 2026. Verifying
@@ -733,7 +740,8 @@ in_review:
           gradient in occupancy models. *Submitted to Remote Sensing in Ecology and
           Conservation.*
         links_raw: |-
-          <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773427v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a>
+          <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773427v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a> · &nbsp;
+          <a href="https://doi.org/10.5281/zenodo.23379099" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
       - cv: articles
         cite: |-
           [Severgnini, M.R.]{.underline}; Gonçalves, S.F.; Fernandes, C.E.; Bovo, R.P.;
