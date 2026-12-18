@@ -306,7 +306,7 @@ pubs_cv(which = NULL, section = "books", numbered = FALSE)
 
 **PROVETE, D. B.**; Piatti, L.; Rhinehart, T.; Sugai, L. S. M. 2026. *crywolf* — R package for Bayesian false-positive occupancy models for data from automated detectors. GPL (≥ 3). [Website](https://provetelab.org/crywolf/) · [Source](https://github.com/diogoprov/crywolf)
 
-**PROVETE, D. B.** 2026. *sheepdog* — R package to sample, validate and calibrate BirdNET detections for passive acoustic monitoring. v2.0.0. MIT License. doi:[10.5281/zenodo.22696210](https://doi.org/10.5281/zenodo.22696210) · [Website](https://provetelab.org/sheepdog/) · [Source](https://github.com/diogoprov/sheepdog)
+**PROVETE, D. B.**; Sugai, L. S. M.; Piatti, L. 2026. *sheepdog* — R package to sample, validate and calibrate BirdNET detections for passive acoustic monitoring. v3.4.1. MIT License. doi:[10.32614/CRAN.package.sheepdog](https://doi.org/10.32614/CRAN.package.sheepdog) · [CRAN](https://CRAN.R-project.org/package=sheepdog) · [Website](https://provetelab.org/sheepdog/) · [Source](https://github.com/diogoprov/sheepdog)
 
 Paterno, G. B.; **PROVETE, D. B.**; da Silva, F. R.; Gonçalves-Souza, T.; Vancine, M. H. 2022. *ecodados* — R package with the datasets and helper functions of the book *Análises Ecológicas no R*. [Source](https://github.com/paternogbc/ecodados)
 

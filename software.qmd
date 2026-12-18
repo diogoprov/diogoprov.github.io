@@ -456,10 +456,12 @@ Author: Diogo B. Provete.
 **Sample, validate and calibrate BirdNET detections for passive acoustic monitoring**
 
 [{{< fa solid book >}} Documentation](https://provetelab.org/sheepdog/){.btn .btn-primary}
+[{{< fa brands r-project >}} CRAN](https://CRAN.R-project.org/package=sheepdog){.btn .btn-outline-primary}
 [{{< fa brands github >}} GitHub repository](https://github.com/diogoprov/sheepdog){.btn .btn-outline-primary}
 
-*R package — MIT License. Version 3.4.1 (November 2026), lifecycle stable,
-submitted to CRAN. doi:[10.5281/zenodo.22696209](https://doi.org/10.5281/zenodo.22696209).*
+*R package — MIT License. Version 3.4.1, lifecycle stable, on CRAN since
+14 December 2026. doi:[10.32614/CRAN.package.sheepdog](https://doi.org/10.32614/CRAN.package.sheepdog)
+(CRAN), [10.5281/zenodo.22696209](https://doi.org/10.5281/zenodo.22696209) (Zenodo).*
 :::
 
 **sheepdog** checks whether the automated detections of a
@@ -501,8 +503,7 @@ The methods are described in:
 > [Preprint on EcoEvoRxiv](https://doi.org/10.32942/X2H99S).
 
 ```r
-install.packages("sheepdog",
-                 repos = c("https://diogoprov.r-universe.dev", "https://cloud.r-project.org"))
+install.packages("sheepdog")
 ```
 
 Authors: Diogo B. Provete (maintainer), Larissa S. M. Sugai and Liliana
