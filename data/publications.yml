@@ -819,7 +819,7 @@ in_review:
           integrity allows movement. *Received major revisions in
           Naturwissenschaften.*
         links_raw: |-
-          <a href="https://www.biorxiv.org/content/10.1101/2020.06.11.146613v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a>
+          <a href="https://www.biorxiv.org/content/10.1101/2020.06.11.146613v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a> · &nbsp;<a href="https://doi.org/10.5281/zenodo.20723426" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
 
 in_preparation:
   - year: null
