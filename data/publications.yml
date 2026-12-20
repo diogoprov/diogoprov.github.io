@@ -214,7 +214,7 @@ peer_reviewed:
           5(1):obad009.
         links_raw: |-
           <a href="https://academic.oup.com/iob/advance-article/doi/10.1093/iob/obad009/7084019" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://github.com/rpbovo/22_physiology_altitude_IOB" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://github.com/rpbovo/22_physiology_altitude_IOB" title="Data on GitHub" aria-label="Data on GitHub"><i class="fa-brands fa-github"></i></a>
   - year: "2022"
     entries:
       - cv: articles

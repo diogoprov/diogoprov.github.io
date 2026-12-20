@@ -105,6 +105,7 @@ life-history traits along urban gradients.</p>
 <p class="card-links">
 <a href="http://lattes.cnpq.br/6261003504491115" title="Lattes CV"><i class="ai ai-lattes"></i></a>
 <a href="https://scholar.google.com/citations?user=h2xqpwIAAAAJ" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+<a href="https://orcid.org/0000-0002-0719-0703" title="ORCID"><i class="ai ai-orcid"></i></a>
 <a href="https://www.researchgate.net/profile/Marcos-Severgnini" title="ResearchGate"><i class="ai ai-researchgate"></i></a>
 <a href="https://repositorio.ufms.br/items/0b4456c4-caed-4040-9062-83cf7a624d07" title="PhD thesis"><i class="fa-solid fa-graduation-cap"></i></a>
 </p>
@@ -120,6 +121,7 @@ along urban gradients.</p>
 <p class="now">Now: PhD student at UFG</p>
 <p class="card-links">
 <a href="http://lattes.cnpq.br/1991879172038018" title="Lattes CV"><i class="ai ai-lattes"></i></a>
+<a href="https://orcid.org/0009-0008-2937-6403" title="ORCID"><i class="ai ai-orcid"></i></a>
 <a href="https://repositorio.ufms.br/items/3ad63e40-b85e-4771-a918-1444203f45f4" title="Master's dissertation"><i class="fa-solid fa-graduation-cap"></i></a>
 </p>
 :::
@@ -135,6 +137,7 @@ in the Brazilian Atlantic Forest.</p>
 <p class="card-links">
 <a href="http://lattes.cnpq.br/3037868379750378" title="Lattes CV"><i class="ai ai-lattes"></i></a>
 <a href="https://scholar.google.com/citations?user=-_jC1e0AAAAJ" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+<a href="https://orcid.org/0000-0002-2645-9130" title="ORCID"><i class="ai ai-orcid"></i></a>
 <a href="https://www.researchgate.net/profile/Matheus-Moroti" title="ResearchGate"><i class="ai ai-researchgate"></i></a>
 <a href="https://mmoroti.github.io/research/" title="Website"><i class="fa-solid fa-globe"></i></a>
 <a href="https://repositorio.ufms.br/items/15db41ce-720b-4a9c-aec8-b151dafca2e9" title="PhD thesis"><i class="fa-solid fa-graduation-cap"></i></a>
