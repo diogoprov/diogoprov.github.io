@@ -304,7 +304,7 @@ peer_reviewed:
           *Journal of Evolutionary Biology* 34(3):537–548.
         links_raw: |-
           <a href="https://doi.org/10.6084/m9.figshare.12044325.v1" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a> · &nbsp;
-          <a href="https://protocols.io/view/staining-of-fish-red-blood-cells-bd9yi97w.html" title="Protocol" aria-label="Protocol"><i class="fa-solid fa-flask"></i></a> · &nbsp;
+          <a href="https://protocols.io/view/staining-of-fish-red-blood-cells-bd9yi97w.html" title="Protocol on protocols.io" aria-label="Protocol on protocols.io"><i class="ai ai-protocols"></i></a> · &nbsp;
           <a href="https://doi.org/10.1111/jeb.13757" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
       - cv: editorials
         doi: "10.1002/bes2.1883"
@@ -361,7 +361,7 @@ peer_reviewed:
           Santos, L.R.S. 2020. Idiosyncratic liver pigment alterations of five frog species in response to contrasting land use patterns in the Brazilian Cerrado. *PeerJ*
           8:e9751.
         links_raw: |-
-          <a href="http://dx.doi.org/10.17632/bcsm7v629y.3" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a> · &nbsp;
+          <a href="http://dx.doi.org/10.17632/bcsm7v629y.3" title="Data on Mendeley Data" aria-label="Data on Mendeley Data"><i class="ai ai-mendeley"></i></a> · &nbsp;
           <a href="https://peerj.com/articles/9751/" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
       - cv: articles
         doi: "10.2994/SAJH-D-18-00006.1"
