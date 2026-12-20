@@ -33,6 +33,8 @@ September 2017.
 [<i class="ai ai-academia"></i> Academic Tree](https://academictree.org/evolution/tree.php?pid=688023)
 [<i class="ai ai-google-scholar"></i> Scholar](https://scholar.google.com.br/citations?user=qDwcLvIAAAAJ)
 [<i class="ai ai-orcid"></i> ORCID](https://orcid.org/0000-0002-0097-0651)
+[<i class="ai ai-scopus"></i> Scopus](https://www.scopus.com/authid/detail.uri?authorId=36142276300)
+[<i class="ai ai-clarivate"></i> Web of Science](https://www.webofscience.com/wos/author/record/B-3704-2008)
 [<i class="ai ai-researchgate"></i> ResearchGate](https://www.researchgate.net/profile/Diogo-Provete)
 [{{< fa brands github >}} GitHub](https://github.com/diogoprov)
 [{{< fa solid leaf >}} iNaturalist](https://www.inaturalist.org/people/1169)
