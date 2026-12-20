@@ -46,7 +46,7 @@ if (updated != "not recorded") {
 
 ::: {.callout-note appearance="minimal"}
 <u>Underline</u> = supervised student.
-Icons: <i class="fa-solid fa-file-pdf"></i> PDF · <i class="ai ai-biorxiv"></i> bioRxiv preprint · <i class="ai ai-open-access"></i> other open-access preprint · <i class="ai ai-zenodo"></i> data on Zenodo · <i class="ai ai-figshare"></i> data on figshare · <i class="ai ai-dryad"></i> data on Dryad · <i class="ai ai-open-data"></i> other data repository · <i class="fa-solid fa-file-powerpoint"></i> slides · <i class="fa-solid fa-image"></i> poster · <i class="fa-solid fa-file-lines"></i> abstract · <i class="ai ai-protocols"></i> protocol.
+Icons: <i class="fa-solid fa-file-pdf"></i> PDF · <i class="ai ai-biorxiv"></i> bioRxiv preprint · <i class="ai ai-open-access"></i> other open-access preprint · <i class="ai ai-zenodo"></i> data on Zenodo · <i class="ai ai-figshare"></i> data on figshare · <i class="ai ai-dryad"></i> data on Dryad · <i class="ai ai-mendeley"></i> data on Mendeley Data · <i class="ai ai-open-data"></i> other data repository · <i class="fa-solid fa-file-powerpoint"></i> slides · <i class="fa-solid fa-image"></i> poster · <i class="fa-solid fa-file-lines"></i> abstract · <i class="ai ai-protocols"></i> protocol.
 :::
 
 ## Peer-reviewed articles {.pub-list}
