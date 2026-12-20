@@ -102,6 +102,15 @@ pubs_list("in_preparation")
 
 ## Conference abstracts
 
+### 2025 {.unlisted}
+
+[Severgnini, M.R.]{.underline}; Franco-Belussi, L.; Gonçalves, S.F.; Fernandes, C.E.S.;
+Bovo, R.P.; **PROVETE, D.B.** 2025. How the Pace-of-Life Syndrome across multiple
+morphophysiological and behavioral traits in a tropical frog is affected by urban
+environments.
+[Poster, 110th Annual Meeting of the ESA, Baltimore, MD, USA]. &nbsp;
+<a href="https://doi.org/10.6084/m9.figshare.29785295" title="Poster" aria-label="Poster"><i class="fa-solid fa-image"></i></a>
+
 ### 2024 {.unlisted}
 
 [Menezes, L.B.C.]{.underline}; [Severgnini, M.R.]{.underline}; **PROVETE, D.B.** 2024.
@@ -153,7 +162,8 @@ Influência do ambiente sobre a forma de corpo em girinos do gênero
 *Melanophryniscus* (Anura: Bufonidae).
 [Poster, I Simpósio Brasileiro de Morfologia Comparada de Vertebrados,
 Brasília]. *Honorable mention — Best poster.* &nbsp;
-<a href="https://proceedings.science/simorf-2021/papers/influencia-do-ambiente-sobre-a-forma-de-corpo-em-girinos-do-genero-melanophryniscus--anura--bufonidae-" title="Abstract" aria-label="Abstract"><i class="fa-solid fa-file-lines"></i></a>
+<a href="https://proceedings.science/simorf-2021/papers/influencia-do-ambiente-sobre-a-forma-de-corpo-em-girinos-do-genero-melanophryniscus--anura--bufonidae-" title="Abstract" aria-label="Abstract"><i class="fa-solid fa-file-lines"></i></a> · &nbsp;
+<a href="https://doi.org/10.6084/m9.figshare.13863566" title="Poster" aria-label="Poster"><i class="fa-solid fa-image"></i></a>
 
 Martins, B.O.; Franco-Belussi, L.; Fernandes, C.E.; **PROVETE, D.B.** 2021.
 Evolução do formato de células vermelhas sanguíneas numa radiação
@@ -161,7 +171,6 @@ continental de peixes.
 [Oral, I Simpósio Brasileiro de Morfologia Comparada de Vertebrados,
 Brasília]. *Honorable mention — Best oral presentation.* &nbsp;
 <a href="https://proceedings.science/simorf-2021/papers/evolucao-do-formato-de-celulas-vermelhas-sanguineas-numa-radiacao-continental-de-peixes" title="Abstract" aria-label="Abstract"><i class="fa-solid fa-file-lines"></i></a> · &nbsp;
-<a href="https://f1000research.com/posters/8-1700" title="Poster" aria-label="Poster"><i class="fa-solid fa-image"></i></a> · &nbsp;
 <a href="talks/2021-simorf-red-blood-cell-shape.pdf" title="Slides" aria-label="Slides"><i class="fa-solid fa-file-pdf"></i></a>
 
 ### 2019 {.unlisted}
