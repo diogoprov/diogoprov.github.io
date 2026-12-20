@@ -23,7 +23,7 @@ peer_reviewed:
           nightjar. *Journal of Avian Biology* 2026(6):e03737.
         links_raw: |-
           <a href="https://ecoevorxiv.org/repository/view/13229/" title="Open-access preprint" aria-label="Open-access preprint"><i class="ai ai-open-access"></i></a> · &nbsp;
-          <a href="https://doi.org/10.5281/zenodo.20402319" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.5281/zenodo.20402319" title="Data on Zenodo" aria-label="Data on Zenodo"><i class="ai ai-zenodo"></i></a>
       - cv: articles
         doi: "10.1590/1676-0611-BN-2026-1945"
         cite: |-
@@ -32,7 +32,7 @@ peer_reviewed:
           *Biota Neotropica* 26:e20261945.
         links_raw: |-
           <a href="https://www.scielo.br/j/bn/a/BswpJ7bbTccrP3byhHM6dSF/?lang=en&format=pdf" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.5281/zenodo.22885422" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.5281/zenodo.22885422" title="Data on Zenodo" aria-label="Data on Zenodo"><i class="ai ai-zenodo"></i></a>
       - cv: articles
         doi: "10.1093/beheco/arag138"
         cite: |-
@@ -42,7 +42,7 @@ peer_reviewed:
         links_raw: |-
           <a href="https://doi.org/10.1093/beheco/arag138" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
           <a href="https://www.biorxiv.org/content/10.64898/2026.05.26.728007v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a> · &nbsp;
-          <a href="https://doi.org/10.5281/zenodo.20293713" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.5281/zenodo.20293713" title="Data on Zenodo" aria-label="Data on Zenodo"><i class="ai ai-zenodo"></i></a>
       - cv: articles
         doi: "10.1093/evolut/qpag138"
         cite: |-
@@ -52,7 +52,7 @@ peer_reviewed:
         links_raw: |-
           <a href="https://doi.org/10.1093/evolut/qpag138" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
           <a href="https://www.biorxiv.org/content/10.1101/2025.10.06.680801v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a> · &nbsp;
-          <a href="https://figshare.com/articles/journal_contribution/Data_and_analysis_for_The_impact_of_climate_and_habitat_on_body_shape_and_size_evolution_in_charontid_whip_spiders/32436555" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://figshare.com/articles/journal_contribution/Data_and_analysis_for_The_impact_of_climate_and_habitat_on_body_shape_and_size_evolution_in_charontid_whip_spiders/32436555" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
       - cv: articles
         doi: "10.1002/ecog.07818"
         cite: |-
@@ -61,7 +61,7 @@ peer_reviewed:
           diversity on islands worldwide. *Ecography* 2026:e07818.
         links_raw: |-
           <a href="https://nsojournals.onlinelibrary.wiley.com/doi/epdf/10.1002/ecog.07818" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.22968344" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.6084/m9.figshare.22968344" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
   - year: "2025"
     entries:
       - cv: articles
@@ -78,7 +78,7 @@ peer_reviewed:
           Microhylidae). *PeerJ* 13:e19220.
         links_raw: |-
           <a href="https://peerj.com/articles/19220/" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.26084521" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.26084521" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a> · &nbsp;
           <a href="https://doi.org/10.7934/P5511" title="MorphoBank repository" aria-label="MorphoBank repository"><i class="ai ai-open-data"></i></a>
       - cv: articles
         doi: "10.1080/01650521.2025.2543354"
@@ -88,7 +88,7 @@ peer_reviewed:
           tropical forest. *Studies on Neotropical Fauna and Environment* 61(1):36–45.
         links_raw: |-
           <a href="https://doi.org/10.1080/01650521.2025.2543354" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.30190222" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.6084/m9.figshare.30190222" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
       - cv: articles
         cite: |-
           Soares, H.K.L.; Barboza, R.R.D.; Feijó, A.; **PROVETE, D.B.**; Alves, R.R.N.
@@ -104,7 +104,7 @@ peer_reviewed:
           tropical frog community in central Brazil. *Ecology and Evolution* 14(11):e70628.
         links_raw: |-
           <a href="https://doi.org/10.1002/ece3.70628" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.24470161" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.6084/m9.figshare.24470161" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
       - cv: editorials
         doi: "10.1111/jbi.14965"
         cite: |-
@@ -131,7 +131,7 @@ peer_reviewed:
           Biogeography* 51(12):2484–2497.
         links_raw: |-
           <a href="https://doi.org/10.1111/jbi.15001" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.19735552" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.6084/m9.figshare.19735552" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
       - cv: articles
         doi: "10.1111/jbi.14859"
         cite: |-
@@ -140,7 +140,7 @@ peer_reviewed:
           patterns and potential drivers. *Journal of Biogeography* 51(10):1852–1863.
         links_raw: |-
           <a href="https://doi.org/10.1111/jbi.14859" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.24878637" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.6084/m9.figshare.24878637" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
       - cv: articles
         cite: |-
           Franco-Belussi, L.; de Oliveira Júnior, J.G.; Goldberg, J.; de Oliveira, C.; Fernandes, C.E.; **PROVETE, D.B.** 2024. Multiple morphophysiological
@@ -148,7 +148,7 @@ peer_reviewed:
           syndrome. *Conservation Physiology* 12(1):coad106.
         links_raw: |-
           <a href="https://doi.org/10.1093/conphys/coad106" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.23563686" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.6084/m9.figshare.23563686" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
   - year: "2023"
     entries:
       - cv: articles
@@ -228,7 +228,7 @@ peer_reviewed:
           agroecosystems. *Ecological Applications* 33(2):e2781. ^\*equal\ contributions^
         links_raw: |-
           <a href="https://esajournals.onlinelibrary.wiley.com/doi/10.1002/eap.2781" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.16575308" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.6084/m9.figshare.16575308" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
       - cv: articles
         doi: "10.1002/ecy.3716"
         cite: |-
@@ -259,7 +259,7 @@ peer_reviewed:
           studies of metacommunity dynamics useful? *Basic and Applied Ecology* 56:85–96.
         links_raw: |-
           <a href="https://doi.org/10.1016/j.baae.2021.07.006" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.14152883" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.6084/m9.figshare.14152883" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
       - cv: articles
         doi: "10.1093/cz/zoab059"
         cite: |-
@@ -270,7 +270,7 @@ peer_reviewed:
           Zoology* 68(3):361–369. ^\*equal\ contributions^
         links_raw: |-
           <a href="https://academic.oup.com/cz/advance-article/doi/10.1093/cz/zoab059/6326800" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.14794032" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.6084/m9.figshare.14794032" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
       - cv: articles
         doi: "10.1670/20-010"
         cite: |-
@@ -285,7 +285,7 @@ peer_reviewed:
           Oliveira, C.N.; Campos, I.H.M.P.; **PROVETE, D.B.**; Guarnieri, M.C.; Ribeiro, S.C. 2021. Defensive behaviour and tail autotomy in *Coleodactylus meridionalis*
           (Squamata: Sphaerodactylidae). *Journal of Natural History* 54(33–34):2209–2218.
         links_raw: |-
-          <a href="https://figshare.com/articles/dataset/Data_and_description_of_analysis_of_the_paper_Defensive_behavior_and_caudal_autotomy_rate_in_Coleodactylus_meridionalis_Squamata_Sphaerodactylidae_/5592412" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a> · &nbsp;
+          <a href="https://figshare.com/articles/dataset/Data_and_description_of_analysis_of_the_paper_Defensive_behavior_and_caudal_autotomy_rate_in_Coleodactylus_meridionalis_Squamata_Sphaerodactylidae_/5592412" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a> · &nbsp;
           <a href="https://doi.org/10.1080/00222933.2020.1840641" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
       - cv: articles
         cv_note: "*\\*joint senior authors*"
@@ -294,7 +294,7 @@ peer_reviewed:
           2021. The effects of morphology, phylogeny and prey availability on trophic resource partitioning in an anuran community. *Basic and Applied Ecology*
           50:181–191.
         links_raw: |-
-          <a href="https://doi.org/10.6084/m9.figshare.12331073.v2" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.12331073.v2" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a> · &nbsp;
           <a href="https://www.sciencedirect.com/science/article/pii/S1439179120301213" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
       - cv: articles
         doi: "10.1111/jeb.13757"
@@ -303,7 +303,7 @@ peer_reviewed:
           **PROVETE, D.B.** 2021. The evolution of red blood cell shape in fishes.
           *Journal of Evolutionary Biology* 34(3):537–548.
         links_raw: |-
-          <a href="https://doi.org/10.6084/m9.figshare.12044325.v1" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a> · &nbsp;
+          <a href="https://doi.org/10.6084/m9.figshare.12044325.v1" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a> · &nbsp;
           <a href="https://protocols.io/view/staining-of-fish-red-blood-cells-bd9yi97w.html" title="Protocol" aria-label="Protocol"><i class="fa-solid fa-flask"></i></a> · &nbsp;
           <a href="https://doi.org/10.1111/jeb.13757" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
       - cv: editorials
@@ -323,7 +323,7 @@ peer_reviewed:
           regions. *Journal of Biogeography* 48(9):2211–2225.
         links_raw: |-
           <a href="https://doi.org/10.1111/jbi.14145" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.5061/dryad.sf7m0cg65" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.5061/dryad.sf7m0cg65" title="Data on Dryad" aria-label="Data on Dryad"><i class="ai ai-dryad"></i></a>
       - cv: articles
         cite: |-
           Valente-Neto, F.; Roque, F.O.; Pauliquevis, C.F.; de Oliveira, A.K.M.;
@@ -353,7 +353,7 @@ peer_reviewed:
           Gonçalves-Souza, T.; **PROVETE, D.B.**; Albuquerque, U.P. 2020. A global analysis of ecological and evolutionary drivers of the use of wild mammals in traditional medicine. *Mammal Review* 51(2):293–306.
         links_raw: |-
           <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/mam.12233" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.12397757" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.6084/m9.figshare.12397757" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
       - cv: articles
         doi: "10.7717/peerj.9751"
         cite: |-
@@ -386,7 +386,7 @@ peer_reviewed:
           Tonini, J.F.R.\*; **PROVETE, D.B.\***; Maciel, N.M.; Morais, A.R.; Goutte, S.; Toledo, L.F.; Pyron, R.A. 2020. Allometric escape from acoustic constraints is rare for frog calls. *Ecology and Evolution* 10(8):3686–3695. ^\*equal\ contributions^
         links_raw: |-
           <a href="https://onlinelibrary.wiley.com/doi/10.1002/ece3.6155" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.5061/dryad.98sf7m0dz" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.5061/dryad.98sf7m0dz" title="Data on Dryad" aria-label="Data on Dryad"><i class="ai ai-dryad"></i></a>
       - cv: articles
         doi: "10.1002/ece3.6217"
         cite: |-
@@ -394,7 +394,7 @@ peer_reviewed:
           Climatic variables influence the temporal dynamics of an anuran metacommunity in a nonstationary way. *Ecology and Evolution* 10(11):4630–4639.
         links_raw: |-
           <a href="https://onlinelibrary.wiley.com/doi/10.1002/ece3.6217" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.8175254" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.6084/m9.figshare.8175254" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
   - year: "2019"
     entries:
       - cv: articles
@@ -423,7 +423,7 @@ peer_reviewed:
           ^\*equal\ contributions^
         links_raw: |-
           <a href="https://academic.oup.com/biolinnean/article-abstract/125/2/292/5090348" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.6948233" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.6084/m9.figshare.6948233" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
   - year: "2017"
     entries:
       - cv: articles
@@ -432,7 +432,7 @@ peer_reviewed:
           lineages. *Ecology and Evolution* 7(22):9222–9233. ^\*equal\ contributions^
         links_raw: |-
           <a href="http://onlinelibrary.wiley.com/doi/10.1002/ece3.3438/full" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.4707187.v1" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.6084/m9.figshare.4707187.v1" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
       - cv: articles
         cite: |-
           Silva, F.R.; **PROVETE, D.B.**; Gerassi, L.; Bovo, R.P. 2017. What do data
@@ -441,7 +441,7 @@ peer_reviewed:
           Herpetology* 12(2):99–106.
         links_raw: |-
           <a href="https://doi.org/10.2994/SAJH-D-16-00051.1" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://doi.org/10.6084/m9.figshare.4551613" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.6084/m9.figshare.4551613" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
       - cv: articles
         cite: |-
           Fanali, L.Z.; Valverde, B.S.L.; Franco-Belussi, L.; **PROVETE, D.B.**;
@@ -449,7 +449,7 @@ peer_reviewed:
           albopunctatus* (Anura: Hylidae) to benzo[α]pyrene. *Amphibia-Reptilia* 38(2):175–185.
         links_raw: |-
           <a href="http://booksandjournals.brillonline.com/content/journals/10.1163/15685381-00003101" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="https://figshare.com/articles/Response_of_digestive_organs_of_Hypsiboas_albopunctatus_Anura_Hylidae_to_benzo_pyrene/4620736" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://figshare.com/articles/Response_of_digestive_organs_of_Hypsiboas_albopunctatus_Anura_Hylidae_to_benzo_pyrene/4620736" title="Data on figshare" aria-label="Data on figshare"><i class="ai ai-figshare"></i></a>
       - cv: articles
         featured: true
         cv_note: "*Featured in F1000 Prime*"
@@ -458,7 +458,7 @@ peer_reviewed:
           spatial distribution in microbial landscapes. *Journal of Animal Ecology* 86(3):501–510. ^\*equal\ contributions^
         links_raw: |-
           <a href="https://doi.org/10.1111/1365-2656.12639" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
-          <a href="http://datadryad.org/resource/doi:10.5061/dryad.79hb8" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a> ·
+          <a href="http://datadryad.org/resource/doi:10.5061/dryad.79hb8" title="Data on Dryad" aria-label="Data on Dryad"><i class="ai ai-dryad"></i></a> ·
           [F1000 Prime Recommended](https://f1000.com/prime/727255550)
       - cv: articles
         cite: |-
@@ -721,7 +721,7 @@ in_press:
           and blood cell profile. *Accepted in Physiological Reports.*
         links_raw: |-
           <a href="https://www.researchsquare.com/article/rs-9590298/v1" title="Open-access preprint" aria-label="Open-access preprint"><i class="ai ai-open-access"></i></a> · &nbsp;
-          <a href="https://doi.org/10.5281/zenodo.19928374" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.5281/zenodo.19928374" title="Data on Zenodo" aria-label="Data on Zenodo"><i class="ai ai-zenodo"></i></a>
 
 in_review:
   - year: null
@@ -732,7 +732,7 @@ in_review:
           2026. Deep, shaded, and vegetated ponds favour tall-finned tadpoles in an
           Amazonian metacommunity. *Submitted to Freshwater Biology.*
         links_raw: |-
-          <a href="https://doi.org/10.5281/zenodo.24662991" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.5281/zenodo.24662991" title="Data on Zenodo" aria-label="Data on Zenodo"><i class="ai ai-zenodo"></i></a>
       - cv: articles
         cite: |-
           **PROVETE, D.B.**; Rhinehart, T.; Piatti, L.; Sugai, L.S.M. 2026. Verifying
@@ -741,7 +741,7 @@ in_review:
           Conservation.*
         links_raw: |-
           <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773427v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a> · &nbsp;
-          <a href="https://doi.org/10.5281/zenodo.23379099" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.5281/zenodo.23379099" title="Data on Zenodo" aria-label="Data on Zenodo"><i class="ai ai-zenodo"></i></a>
       - cv: articles
         cite: |-
           [Severgnini, M.R.]{.underline}; Gonçalves, S.F.; Fernandes, C.E.; Bovo, R.P.;
@@ -749,7 +749,7 @@ in_review:
           shifts, but no faster life history, in an urban Neotropical frog.
           *Submitted to Urban Ecosystems.*
         links_raw: |-
-          <a href="https://doi.org/10.5281/zenodo.24294392" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://doi.org/10.5281/zenodo.24294392" title="Data on Zenodo" aria-label="Data on Zenodo"><i class="ai ai-zenodo"></i></a>
       - cv: articles
         cite: |-
           **PROVETE, D.B.** 2026. The diversification history of species pools shapes
@@ -811,7 +811,7 @@ in_review:
           in a tropical treefrog. *Submitted to Current Zoology.*
           ^\*equal\ contributions^
         links_raw: |-
-          <a href="https://www.biorxiv.org/content/10.64898/2026.07.26.740824v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a> · &nbsp;<a href="https://doi.org/10.5281/zenodo.20301879" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://www.biorxiv.org/content/10.64898/2026.07.26.740824v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a> · &nbsp;<a href="https://doi.org/10.5281/zenodo.20301879" title="Data on Zenodo" aria-label="Data on Zenodo"><i class="ai ai-zenodo"></i></a>
       - cv: articles
         cite: |-
           **PROVETE, D.B.**; Ganci, C.C.; Ortega, Z. 2026. Conditional behavioural
@@ -819,7 +819,7 @@ in_review:
           movement occurs, immobility at the cold extreme. *Received major revisions
           in Naturwissenschaften.*
         links_raw: |-
-          <a href="https://www.biorxiv.org/content/10.1101/2020.06.11.146613v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a> · &nbsp;<a href="https://doi.org/10.5281/zenodo.20723426" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="https://www.biorxiv.org/content/10.1101/2020.06.11.146613v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a> · &nbsp;<a href="https://doi.org/10.5281/zenodo.20723426" title="Data on Zenodo" aria-label="Data on Zenodo"><i class="ai ai-zenodo"></i></a>
 
 in_preparation:
   - year: null
@@ -830,7 +830,7 @@ in_preparation:
           the mean, tracks urban habitat change in a tropical treefrog. *To be
           submitted to Ecology.*
         links_raw: |-
-          <a href="http://www.biorxiv.org/content/10.1101/2024.11.28.625871v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a> · &nbsp;<a href="https://doi.org/10.5061/dryad.3xsj3txp2" title="Data" aria-label="Data"><i class="ai ai-open-data"></i></a>
+          <a href="http://www.biorxiv.org/content/10.1101/2024.11.28.625871v1" title="Preprint on bioRxiv" aria-label="Preprint on bioRxiv"><i class="ai ai-biorxiv"></i></a> · &nbsp;<a href="https://doi.org/10.5061/dryad.3xsj3txp2" title="Data on Dryad" aria-label="Data on Dryad"><i class="ai ai-dryad"></i></a>
       - cv: articles
         cite: |-
           **PROVETE, D.B.\***; Gonçalves, V.; Costa-Pereira, R.; Santana, D.J.;
