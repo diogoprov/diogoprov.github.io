@@ -53,6 +53,14 @@ excellence — favoring quality over quantity in everything we do.
 <p class="field-caption">Sampling tadpoles in highland grassland ponds, Serra da Bocaina (2008).</p>
 :::
 ::: {.field-photo}
+![](assets/images/field/serra-do-japi-2008.jpg){fig-alt="Diogo, in a white hat and backpack, standing beside a forest waterfall at night with Prof. Michel V. Garey"}
+<p class="field-caption">With Prof. Michel V. Garey, Serra do Japi, São Paulo (2008).</p>
+:::
+::: {.field-photo}
+![](assets/images/field/marambaia-2008.jpg){fig-alt="Diogo standing with arms outstretched on coastal boulders, with a forested hill and beach behind"}
+<p class="field-caption">Ilha da Marambaia, Rio de Janeiro (2008).</p>
+:::
+::: {.field-photo}
 ![](assets/images/field/pantanal-2018.jpg){fig-alt="Diogo standing in a pond in the Pantanal holding a long-handled dip net"}
 <p class="field-caption">Dip-netting tadpoles in a Pantanal pond, Miranda (2018).</p>
 :::
