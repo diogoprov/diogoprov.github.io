@@ -102,6 +102,20 @@ pubs_list("in_preparation")
 
 ## Conference abstracts
 
+### 2024 {.unlisted}
+
+[Menezes, L.B.C.]{.underline}; [Severgnini, M.R.]{.underline}; **PROVETE, D.B.** 2024.
+Effects of urbanization on intra- and interspecific variability of frog
+metacommunities in two tropical cities.
+[Poster, Congresso Brasileiro de Biologia Evolutiva (SBBE 2024), Curitiba, Brazil]. &nbsp;
+<a href="https://doi.org/10.6084/m9.figshare.27924846" title="Poster" aria-label="Poster"><i class="fa-solid fa-image"></i></a>
+
+[de Sousa, D.L.H.]{.underline}; Garey, M.V.; Rossa-Feres, D.C.; Souza, F.L.; **PROVETE, D.B.** 2024.
+Phenotype-environment interactions in a Tropical tadpole metacommunity shows
+pervasive effect of habitat structural complexity.
+[Poster, 109th Annual Meeting of the ESA, Long Beach, CA, USA]. &nbsp;
+<a href="https://doi.org/10.6084/m9.figshare.26647570" title="Poster" aria-label="Poster"><i class="fa-solid fa-image"></i></a>
+
 ### 2023 {.unlisted}
 
 [Severgnini, M.R.]{.underline}; **PROVETE, D.B.** 2023. It's about time: the effects of
