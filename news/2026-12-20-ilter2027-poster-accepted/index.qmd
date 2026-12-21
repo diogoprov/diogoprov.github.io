@@ -1,0 +1,41 @@
+---
+title: "Poster accepted at the ILTER 2027 Open Science Meeting"
+description: "Temporal beta diversity of pond-breeding frogs in Campo Grande across an extreme El Niño season."
+date: "2026-12-20"
+categories: [talks]
+---
+
+Our abstract **"Temporal beta diversity of pond-breeding frogs in a Neotropical
+city across an extreme hot and dry El Niño season"** (Provete, Ganci,
+Severgnini, Menezes & Almeida-Gomes) has been accepted as a poster at the
+ILTER 4th Open Science Meeting 2027, in Session 19, *Ecology for cities*.
+
+The results are preliminary. The [poster website](https://provetelab.org/ilter2027-urban-ponds/)
+summarises the analysis, and the poster is available as a
+[PDF](https://provetelab.org/ilter2027-urban-ponds/manuscript/poster/poster_ilter2027.pdf).
+Code and data are on [GitHub](https://github.com/diogoprov/ilter2027-urban-ponds).
+
+**Abstract.** Urban ponds can sustain diverse anuran communities, but whether
+their composition changes over time is rarely known for tropical cities. Here,
+we compared anuran composition in urban and peri-urban ponds of Campo Grande,
+central Brazil, sampled in three breeding seasons by independent surveys: a
+weak El Niño (2018-19), a La Niña (2021-22), and a strong El Niño (2023-24).
+The last season was the hottest and driest of the 1991–2020 record. We
+quantified temporal change per pond, contrasted it with a within-season
+baseline built from repeated visits, standardized diversity by sample
+coverage, partitioned changes in spatial beta diversity into extinction and
+colonization components, and modelled pond-level change against urban cover
+and pond characteristics. Composition changed beyond the within-season
+baseline only between the first two seasons, whereas later change remained
+within that baseline. Species richness per pond increased even at equal
+coverage, mostly through colonization by widespread species, but
+coverage-based beta diversity did not change. Homogenization was concentrated
+in less urbanized ponds, and neither urban cover nor any pond characteristic
+explained temporal change. Interestingly, the extreme 2023-24 season did not
+produce the largest compositional change. Likewise, in an independent monthly
+series from a nearby peri-urban site (2014–2017), species fluctuated
+independently once seasonality was removed, even during the strong 2015-16 El
+Niño. However, season, observer, and protocol are confounded, so we cannot
+attribute change to climate. Thus, urban pond communities seem to be resilient
+to a single extreme season, and within-season baselines are needed before
+interpreting temporal turnover in long-term monitoring.
