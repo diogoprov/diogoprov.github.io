@@ -102,6 +102,16 @@ pubs_list("in_preparation")
 
 ## Conference abstracts
 
+### 2027 {.unlisted}
+
+**PROVETE, D.B.**; Ganci, C.C.; [Severgnini, M.R.]{.underline}; [Menezes, L.B.C.]{.underline};
+Almeida-Gomes, M. 2027. Temporal beta diversity of pond-breeding frogs in a
+Neotropical city across an extreme hot and dry El Niño season.
+[Poster, ILTER 4th Open Science Meeting 2027, Session 19: Ecology for cities]. &nbsp;
+<a href="https://provetelab.org/ilter2027-urban-ponds/manuscript/poster/poster_ilter2027.pdf" title="Poster" aria-label="Poster"><i class="fa-solid fa-image"></i></a> · &nbsp;
+<a href="https://provetelab.org/ilter2027-urban-ponds/" title="Poster website" aria-label="Poster website"><i class="fa-solid fa-globe"></i></a> · &nbsp;
+<a href="https://github.com/diogoprov/ilter2027-urban-ponds" title="Code and data on GitHub" aria-label="Code and data on GitHub"><i class="fa-brands fa-github"></i></a>
+
 ### 2025 {.unlisted}
 
 [Severgnini, M.R.]{.underline}; Franco-Belussi, L.; Gonçalves, S.F.; Fernandes, C.E.S.;
