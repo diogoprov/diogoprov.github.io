@@ -1,0 +1,21 @@
+---
+title: "Preprint on Amazonian tadpole metacommunities out on bioRxiv"
+description: "Pond depth, canopy cover and vegetation filter tadpole body shape in an Amazonian metacommunity."
+date: "2026-12-21"
+categories: [papers]
+---
+
+The preprint of our paper **"Deep, shaded, and vegetated ponds favour
+tall-finned tadpoles in an Amazonian metacommunity"** (Provete, Pegorini,
+Menin, Rossa-Feres & Garey) is now available on
+[bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.18.775302v1). The
+manuscript has been submitted to *Freshwater Biology*.
+
+We analysed 11 tadpole species in 28 *terra firme* forest ponds with a
+trait-based joint species distribution model that includes pond connectivity.
+Species that were more abundant in deeper ponds tended to have taller ventral
+fins and lower, narrower caudal musculature. Body shape also modulated species
+responses to canopy cover, marginal vegetation and pond connectivity.
+
+[Read the preprint](https://www.biorxiv.org/content/10.64898/2026.12.18.775302v1) ·
+[data](https://doi.org/10.5281/zenodo.24662991)
