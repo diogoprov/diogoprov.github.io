@@ -178,7 +178,8 @@ body:has(.cv-page) header#title-block-header { display: none !important; }
   border-left: 1px solid var(--cv-content-rule); /* subtle visual gutter */
 }
 
-.cv-headline {
+/* h1 only: Quarto copies the heading class to the section, i.e. .cv-content. */
+h1.cv-headline {
   font-size: 2.2rem;
   font-weight: 700;
   letter-spacing: -.015em;
@@ -230,7 +231,7 @@ body:has(.cv-page) header#title-block-header { display: none !important; }
 }
 .cv-last-updated {
   font-size: .82rem;
-  color: var(--cv-sidebar-muted, #6c757d);
+  color: #5c6772;
   background: #f7f3ea;
   padding: .3rem .6rem;
   border-radius: 999px;
@@ -271,7 +272,7 @@ body:has(.cv-page) header#title-block-header { display: none !important; }
 }
 .cv-metric-label small {
   display: block;
-  color: var(--cv-sidebar-muted, #888);
+  color: #5c6772;
   font-size: .68rem;
   margin-top: .15rem;
   letter-spacing: .02em;
@@ -280,7 +281,7 @@ body:has(.cv-page) header#title-block-header { display: none !important; }
   grid-column: 1 / -1;
   margin: .35rem 0 0;
   font-size: .76rem;
-  color: var(--cv-sidebar-muted, #888);
+  color: #5c6772;
   border-top: 1px dashed var(--cv-content-rule);
   padding-top: .55rem;
   text-align: center;
@@ -457,7 +458,7 @@ body:has(.cv-page) header#title-block-header { display: none !important; }
   border-left-color: var(--cv-content-rule);
 }
 [data-bs-theme="dark"] .cv-content h2,
-[data-bs-theme="dark"] .cv-headline {
+[data-bs-theme="dark"] h1.cv-headline {
   color: var(--cv-content-strong);
   border-bottom-color: var(--cv-content-accent);
 }
@@ -542,7 +543,7 @@ body:has(.cv-page) header#title-block-header { display: none !important; }
     padding: 1.4rem 1.5rem 1.5rem 1.7rem;
     border-left: 1px solid #e3dccd;
   }
-  .cv-headline { font-size: 1.55rem; margin-bottom: .15rem; }
+  h1.cv-headline { font-size: 1.55rem; margin-bottom: .15rem; }
   .cv-tagline { font-size: .85rem; padding-bottom: .6rem; margin-bottom: 1rem; }
   .cv-content h2 {
     font-size: 1rem;
@@ -595,7 +596,7 @@ body:has(.cv-page) header#title-block-header { display: none !important; }
     border-left: none;
     border-top: 1px solid var(--cv-content-rule);
   }
-  .cv-headline { font-size: 1.7rem; }
+  h1.cv-headline { font-size: 1.7rem; }
   .cv-timeline th:first-child,
   .cv-timeline td:first-child { width: 110px; padding-right: .7rem; font-size: .85rem; }
   .cv-timeline th, .cv-timeline td { font-size: .88rem; padding: .55rem .4rem .55rem 0; }

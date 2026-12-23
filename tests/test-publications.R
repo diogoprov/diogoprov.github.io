@@ -29,6 +29,11 @@ stopifnot(length(gregexpr('::: {.cv-pub-featured}', articles, fixed = TRUE)[[1]]
           !grepl("^", articles, fixed = TRUE))
 stopifnot(is.null(.first_doi(list(links_raw =
   '<a href="https://doi.org/10.1234/dataset" title="Data">Data</a>'))))
+# View names in publisher URLs are not part of the DOI.
+for (view in c("full", "abstract"))
+  stopifnot(identical(.first_doi(list(links_raw = paste0(
+    '<a href="https://example.org/doi/10.1234/paper.1/', view, '" title="PDF">PDF</a>'))),
+    "10.1234/paper.1"))
 
 # A newly added entry reaches both views without editing either document.
 test_env <- new.env(parent = globalenv())
