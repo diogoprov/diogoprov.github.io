@@ -51,7 +51,8 @@ pubs_list <- function(section, toc = FALSE) {
         links <- if (is.null(links)) pdf else paste0(pdf, " · &nbsp;\n", links)
       }
       if (!is.null(links)) s <- paste0(s, " &nbsp;\n", links)
-      if (!is.null(e$note)) s <- paste0(s, "\n\n", e$note)
+      # The class lets the search on the page keep a note with its entry.
+      if (!is.null(e$note)) s <- paste0(s, "\n\n::: {.pub-note}\n", e$note, "\n:::")
       out <- c(out, s)
     }
   }
