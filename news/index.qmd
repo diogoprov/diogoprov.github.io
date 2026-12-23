@@ -1,6 +1,10 @@
 ---
 title: "Lab news"
-description-meta: "News from the Biodiversity Synthesis Lab: new members, grants, papers and talks."
+description-meta: &description "News from the Biodiversity Synthesis Lab: new members, grants, papers and talks."
+open-graph:
+  description: *description
+twitter-card:
+  description: *description
 listing:
   contents: "*/index.qmd"            # only post folders, not this index
   sort: "date desc"

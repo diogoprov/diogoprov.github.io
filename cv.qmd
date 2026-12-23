@@ -1,6 +1,11 @@
 ---
 title: "Curriculum Vitae"
-description-meta: "Curriculum vitae of Diogo B. Provete, Assistant Professor at the Institute of Biosciences, Federal University of Mato Grosso do Sul (UFMS)."
+description-meta: &description "Curriculum vitae of Diogo B. Provete, Assistant Professor at the Institute of Biosciences, Federal University of Mato Grosso do Sul (UFMS)."
+open-graph:
+  description: *description
+twitter-card:
+  description: *description
+image: assets/images/social/cv.png
 pagetitle: "CV — Diogo B. Provete"
 toc: false
 page-layout: full
