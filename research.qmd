@@ -1,6 +1,11 @@
 ---
 title: "Research"
-description-meta: "Research lines of the Biodiversity Synthesis Lab (UFMS): metacommunity ecology, eco-evolutionary dynamics, phenotypic evolution of Neotropical species, tadpole morphology, and quantitative methods."
+description-meta: &description "Research lines of the Biodiversity Synthesis Lab (UFMS): metacommunity ecology, eco-evolutionary dynamics, phenotypic evolution of Neotropical species, tadpole morphology, and quantitative methods."
+open-graph:
+  description: *description
+twitter-card:
+  description: *description
+image: assets/images/social/research.png
 subtitle: "Causes and consequences of species diversity, from ponds to continents"
 toc: true
 ---

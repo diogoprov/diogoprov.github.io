@@ -1,6 +1,11 @@
 ---
 title: "Software"
-description-meta: "Open-source tools from the Biodiversity Synthesis Lab: amphiBR, CoDa Stereo, comdynamite, crywolf, ecodados, R swirl lessons in Portuguese, lagprotest, sheepdog and treeshapesim."
+description-meta: &description "Open-source tools from the Biodiversity Synthesis Lab: amphiBR, CoDa Stereo, comdynamite, crywolf, ecodados, R swirl lessons in Portuguese, lagprotest, sheepdog and treeshapesim."
+open-graph:
+  description: *description
+twitter-card:
+  description: *description
+image: assets/images/social/software.png
 subtitle: "Tools we build and maintain for the community"
 toc: true
 ---

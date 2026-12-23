@@ -1,7 +1,12 @@
 ---
 title: "Ensino"
 lang: pt-BR
-description-meta: "Disciplinas de graduação e pós-graduação ministradas por Diogo B. Provete na UFMS — bioestatística, R, análises multidimensionais, modelos lineares generalizados, métodos filogenéticos comparativos, filosofia da ciência — com materiais abertos."
+description-meta: &description "Disciplinas de graduação e pós-graduação ministradas por Diogo B. Provete na UFMS — bioestatística, R, análises multidimensionais, modelos lineares generalizados, métodos filogenéticos comparativos, filosofia da ciência — com materiais abertos."
+open-graph:
+  description: *description
+twitter-card:
+  description: *description
+image: assets/images/social/ensino.png
 toc: true
 ---
 

@@ -3,3 +3,5 @@ lang: pt-BR
 # Previous/next lesson links on the course pages.
 filters:
   - lesson-nav.lua
+# Image shown when a page is shared; courses with their own card override it.
+image: ../assets/images/social/ensino.png

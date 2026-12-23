@@ -1,6 +1,11 @@
 ---
 title: "People"
-description-meta: "Principal investigator, current students and alumni of the Biodiversity Synthesis Lab at the Federal University of Mato Grosso do Sul (UFMS)."
+description-meta: &description "Principal investigator, current students and alumni of the Biodiversity Synthesis Lab at the Federal University of Mato Grosso do Sul (UFMS)."
+open-graph:
+  description: *description
+twitter-card:
+  description: *description
+image: assets/images/social/people.png
 toc: true
 ---
 

@@ -1,6 +1,11 @@
 ---
 title: "Publications"
-description-meta: "Peer-reviewed articles, books, book chapters, manuscripts in review and conference abstracts by Diogo B. Provete and the Biodiversity Synthesis Lab."
+description-meta: &description "Peer-reviewed articles, books, book chapters, manuscripts in review and conference abstracts by Diogo B. Provete and the Biodiversity Synthesis Lab."
+open-graph:
+  description: *description
+twitter-card:
+  description: *description
+image: assets/images/social/publications.png
 toc: true
 toc-depth: 3
 include-after-body: assets/scripts/pub-filter.html

@@ -1,6 +1,11 @@
 ---
 title: "Projects"
-description-meta: "Funded research projects of the Biodiversity Synthesis Lab: phenotypic evolution and metacommunity theory (FUNDECT/CNPq), eco-evolutionary dynamics of urban biodiversity (CNPq), acoustic monitoring of frogs (DiverSons, FUNDECT), and a Humboldt sabbatical at iDiv."
+description-meta: &description "Funded research projects of the Biodiversity Synthesis Lab: phenotypic evolution and metacommunity theory (FUNDECT/CNPq), eco-evolutionary dynamics of urban biodiversity (CNPq), acoustic monitoring of frogs (DiverSons, FUNDECT), and a Humboldt sabbatical at iDiv."
+open-graph:
+  description: *description
+twitter-card:
+  description: *description
+image: assets/images/social/projects.png
 toc: true
 ---
 

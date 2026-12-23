@@ -1,7 +1,12 @@
 ---
 title: ""
 pagetitle: "Biodiversity Synthesis Lab — Diogo B. Provete"
-description-meta: "Lab of Diogo B. Provete at UFMS — community ecology, eco-evolutionary dynamics, freshwater metacommunities."
+description-meta: &description "Lab of Diogo B. Provete at UFMS — community ecology, eco-evolutionary dynamics, freshwater metacommunities."
+open-graph:
+  description: *description
+twitter-card:
+  description: *description
+image: assets/images/social/lab.png
 toc: false
 page-layout: full
 listing:
