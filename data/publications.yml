@@ -780,7 +780,8 @@ in_review:
           2026. Colonisation-driven convergence of frog assemblages after a wildfire
           in the Brazilian Pantanal. *Submitted to Fire Ecology.*
         links_raw: |-
-          <a href="https://doi.org/10.32942/X2XH6F" title="Preprint on EcoEvoRxiv" aria-label="Preprint on EcoEvoRxiv"><i class="ai ai-open-access"></i></a>
+          <a href="https://doi.org/10.32942/X2XH6F" title="Preprint on EcoEvoRxiv" aria-label="Preprint on EcoEvoRxiv"><i class="ai ai-open-access"></i></a> · &nbsp;
+          <a href="https://doi.org/10.5281/zenodo.24355040" title="Data on Zenodo" aria-label="Data on Zenodo"><i class="ai ai-zenodo"></i></a>
       - cv: articles
         cite: |-
           Bates, A.E.; Greentree, W.L.; Clark, L.; Dingwall, J.; Herrington, C.;
