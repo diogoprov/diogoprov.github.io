@@ -1,0 +1,63 @@
+<script>
+// Search box and year filter of publications.qmd. Without JavaScript the
+// controls stay hidden and the page shows the full list.
+(function () {
+  const box = document.getElementById("pub-filter");
+  if (!box) return;
+  const q = document.getElementById("pub-q");
+  const year = document.getElementById("pub-year");
+  const clear = document.getElementById("pub-clear");
+  const status = document.getElementById("pub-status");
+
+  // Ignore case and accents: "goncalves" finds "Gonçalves".
+  const plain = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase().replace(/\s+/g, " ");
+
+  const sections = [...document.querySelectorAll("main section.level2")];
+  const entries = [];
+  for (const section of sections) {
+    for (const p of section.querySelectorAll("p")) {
+      if (p.closest(".pub-note")) continue;
+      const nodes = [p];
+      for (let n = p.nextElementSibling; n && n.matches(".pub-note"); n = n.nextElementSibling)
+        nodes.push(n);
+      const text = nodes.map(n => n.textContent).join(" ");
+      // Year of the heading, or else the first "2026." in the citation.
+      const heading = p.closest("section.level3")?.querySelector("h3")?.textContent || "";
+      const found = heading.match(/(?:19|20)\d{2}/) || text.match(/\b(?:19|20)\d{2}(?=\.)/);
+      entries.push({ nodes, text: plain(text), year: found ? found[0] : "" });
+    }
+  }
+
+  for (const y of [...new Set(entries.map(e => e.year).filter(Boolean))].sort().reverse())
+    year.add(new Option(y, y));
+
+  // Hide the year groups and sections left empty, and their contents links.
+  const groups = sections.flatMap(s => [...s.querySelectorAll("section.level3"), s]);
+  function apply() {
+    const words = plain(q.value).split(" ").filter(Boolean);
+    const active = words.length > 0 || year.value !== "";
+    let shown = 0;
+    for (const e of entries) {
+      const ok = (!year.value || e.year === year.value) && words.every(w => e.text.includes(w));
+      e.nodes.forEach(n => { n.hidden = !ok; });
+      if (ok) shown++;
+    }
+    for (const g of groups) {
+      g.hidden = active && !g.querySelector("p:not([hidden]):not(.pub-note p)");
+      const link = document.getElementById("toc-" + g.id);
+      if (link) link.parentElement.hidden = g.hidden;
+    }
+    clear.hidden = !active;
+    status.textContent = !active ? "" :
+      shown ? `Showing ${shown} of ${entries.length} entries` : "No publications found.";
+  }
+
+  q.addEventListener("input", apply);
+  year.addEventListener("change", apply);
+  clear.addEventListener("click", () => { q.value = ""; year.value = ""; apply(); q.focus(); });
+  box.hidden = false;
+  window.addEventListener("pageshow", apply);   // browsers may restore the fields
+  apply();
+})();
+</script>

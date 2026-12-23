@@ -3,6 +3,7 @@ title: "Publications"
 description-meta: "Peer-reviewed articles, books, book chapters, manuscripts in review and conference abstracts by Diogo B. Provete and the Biodiversity Synthesis Lab."
 toc: true
 toc-depth: 3
+include-after-body: assets/scripts/pub-filter.html
 ---
 
 ```{r metrics}
@@ -48,6 +49,19 @@ if (updated != "not recorded") {
 <u>Underline</u> = supervised student.
 Icons: <i class="fa-solid fa-file-pdf"></i> PDF · <i class="ai ai-biorxiv"></i> bioRxiv preprint · <i class="ai ai-open-access"></i> other open-access preprint · <i class="ai ai-zenodo"></i> data on Zenodo · <i class="ai ai-figshare"></i> data on figshare · <i class="ai ai-dryad"></i> data on Dryad · <i class="ai ai-mendeley"></i> data on Mendeley Data · <i class="fa-brands fa-github"></i> data on GitHub · <i class="ai ai-open-data"></i> other data repository · <i class="fa-solid fa-file-powerpoint"></i> slides · <i class="fa-solid fa-image"></i> poster · <i class="fa-solid fa-file-lines"></i> abstract · <i class="ai ai-protocols"></i> protocol.
 :::
+
+```{=html}
+<div class="pub-filter" id="pub-filter" role="search" aria-label="Publications" hidden>
+  <label class="pub-filter-text">Search
+    <input type="search" id="pub-q" placeholder="Title, author, journal…" autocomplete="off">
+  </label>
+  <label>Year
+    <select id="pub-year"><option value="">All years</option></select>
+  </label>
+  <button type="button" id="pub-clear" hidden>Clear</button>
+  <p id="pub-status" role="status"></p>
+</div>
+```
 
 ## Peer-reviewed articles {.pub-list}
 

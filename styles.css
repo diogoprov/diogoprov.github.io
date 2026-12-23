@@ -525,3 +525,36 @@ blockquote {
   main.content .cv-timeline td:nth-child(2),
   main.content .cv-timeline th:nth-child(2) { overflow-wrap: anywhere; }
 }
+
+/* --- Publications: search and year filter --- */
+.pub-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: .75rem;
+  margin: 1.5rem 0 .5rem;
+}
+.pub-filter[hidden] { display: none; }
+.pub-filter label { font-size: .85rem; font-weight: 600; }
+.pub-filter-text { flex: 1 1 14rem; }
+.pub-filter input,
+.pub-filter select,
+.pub-filter button {
+  display: block;
+  width: 100%;
+  height: 2.6rem;
+  padding: 0 .7rem;
+  font-size: 1rem;         /* below 16px, iOS zooms in on focus */
+  font-weight: 400;
+  color: inherit;
+  background: var(--bsl-bg-card);
+  border: 1px solid #8a8577;
+  border-radius: 6px;
+}
+.pub-filter button { width: auto; }
+.pub-filter button[hidden] { display: none; }
+.pub-filter :is(input, select, button):focus-visible {
+  outline: 2px solid var(--bsl-accent);
+  outline-offset: 1px;
+}
+.pub-filter p { flex-basis: 100%; min-height: 1.5em; margin: 0; font-size: .9rem; }
