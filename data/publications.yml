@@ -235,7 +235,8 @@ peer_reviewed:
           Ceron, K.; **PROVETE, D.B.**; Pires, M.M.; Araújo, A.C.; Blüthgen, N.;
           Santana, D.J. 2022. Differences in prey availability across space and time lead to interaction rewiring and reshape a predator–prey metaweb. *Ecology* 103(8):e3716.
         links_raw: |-
-          <a href="https://doi.org/10.1002/ecy.3716" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a>
+          <a href="https://doi.org/10.1002/ecy.3716" title="PDF" aria-label="PDF"><i class="fa-solid fa-file-pdf"></i></a> · &nbsp;
+          <a href="https://doi.org/10.5281/zenodo.6122474" title="Data on Zenodo" aria-label="Data on Zenodo"><i class="ai ai-zenodo"></i></a>
       - cv: editorials
         doi: "10.1002/ece3.9215"
         cite: |-
