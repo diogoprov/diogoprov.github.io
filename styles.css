@@ -558,3 +558,26 @@ blockquote {
   outline-offset: 1px;
 }
 .pub-filter p { flex-basis: 100%; min-height: 1.5em; margin: 0; font-size: .9rem; }
+
+/* --- Lessons: previous/next links --- */
+.lesson-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin: 1.5rem 0;
+}
+.lesson-nav a {
+  flex: 1 1 15rem;
+  max-width: calc(50% - .375rem);
+  padding: .7rem 1rem;
+  background: var(--bsl-bg-card);
+  border: 1px solid var(--bsl-border);
+  border-radius: 8px;
+  text-decoration: none;
+}
+.lesson-nav a:hover { border-color: var(--bsl-accent); }
+.lesson-nav .lesson-next { margin-left: auto; text-align: right; }
+.lesson-nav-label { display: block; font-size: .85rem; color: #5c6772; }
+@media (max-width: 575px) {
+  .lesson-nav a { max-width: none; }
+}

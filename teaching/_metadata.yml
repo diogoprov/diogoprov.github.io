@@ -1,2 +1,5 @@
 # All course materials in this directory are written in Brazilian Portuguese.
 lang: pt-BR
+# Previous/next lesson links on the course pages.
+filters:
+  - lesson-nav.lua
