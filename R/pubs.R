@@ -78,7 +78,9 @@ pubs_count <- function(section) {
   anchors <- anchors[!grepl('title="[^"]*(Data|Preprint)', anchors, ignore.case = TRUE)]
   html <- paste(anchors, collapse = " ")
   m <- regmatches(html, regexpr("10\\.[0-9]{4,9}/[^\"<> ]+", html))
-  if (length(m)) sub("[.,;]$", "", m) else NULL
+  if (!length(m)) return(NULL)
+  # Publisher URLs may append a view name to the DOI (.../10.1002/x/full).
+  sub("/(full|abstract|pdf|epdf|html)$", "", sub("[.,;]$", "", m))
 }
 
 .cv_links <- function(e, doi) {

@@ -76,7 +76,7 @@ Other influential papers that shaped our thinking (chronological):
 [Simberloff 2004](https://www.journals.uchicago.edu/doi/full/10.1086/420777),
 [Roughgarden 2009](https://link.springer.com/article/10.1007/s10539-009-9164-z),
 [Scheiner & Willig 2008](https://link.springer.com/article/10.1007/s12080-007-0002-0),
-and [Vellend 2010](https://sites.google.com/site/diogoprovetepage/pdf-s/Vellend2010.QRBiol.thetheoryofcommunityecology.PDF).
+and [Vellend 2010](https://doi.org/10.1086/652373).
 
 We strive to make our science as **open as possible**. We always post
 preprints to public repositories — there are many advantages, [especially

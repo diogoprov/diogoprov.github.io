@@ -61,6 +61,10 @@ os pacotes `vegan`, `ade4` e `labdsv`.
 
 [Site e materiais da disciplina →](https://provetelab.org/multidimensionais/){.btn .btn-outline-primary}
 
+## Disciplinas anteriores {#anteriores}
+
+Materiais das últimas ofertas, mantidos como referência.
+
 ### Análise de dados univariados {#analise-de-dados-univariados}
 
 *Pós-graduação · [PPG Biologia Animal](https://ppgbioanimal.ufms.br) · 45 h,
@@ -77,10 +81,6 @@ espécies). Começa com análise exploratória de dados, reprodutibilidade e
 letramento em IA.
 
 [Site e materiais da disciplina →](https://provetelab.org/analise-dados-univariados-2026-2/){.btn .btn-outline-primary}
-
-## Disciplinas anteriores {#anteriores}
-
-Materiais das últimas ofertas, mantidos como referência.
 
 ### Ecologia urbana {#ecologia-urbana}
 

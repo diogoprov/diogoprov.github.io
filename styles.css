@@ -514,3 +514,14 @@ blockquote {
 @media (max-width: 560px) {
   .hex-row img { width: 90px; }
 }
+
+/* --- Tables on phones: scroll inside the table, never the whole page --- */
+@media (max-width: 768px) {
+  main.content table { display: block; max-width: 100%; overflow-x: auto; }
+  main.content table col { width: auto !important; }
+  main.content table a { word-break: normal; }
+  main.content table.quarto-listing-table { font-size: .88rem; hyphens: auto; }
+  main.content .cv-timeline table { display: table; }
+  main.content .cv-timeline td:nth-child(2),
+  main.content .cv-timeline th:nth-child(2) { overflow-wrap: anywhere; }
+}
