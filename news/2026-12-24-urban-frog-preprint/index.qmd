@@ -1,0 +1,24 @@
+---
+title: "Preprint on urban frog physiology out on Research Square"
+description: "An urban frog population differs in energy metabolism and skin, but not in reproduction or growth."
+date: "2026-12-24"
+categories: [papers]
+---
+
+The preprint of our paper **"Age-independent physiological shifts, but no
+faster life history, in an urban Neotropical frog"** (Severgnini, Gonçalves,
+Fernandes, Bovo, Franco-Belussi & Provete) is now available on
+[Research Square](https://doi.org/10.21203/rs.3.rs-11949162/v1). The
+manuscript has been submitted to *Urban Ecosystems*.
+
+We compared males of *Leptodactylus podicipinus* from one urban and two rural
+ponds in Campo Grande, central Brazil, and estimated the age of each frog by
+skeletochronology. Urban frogs had a heavier liver, higher blood glucose and a
+thicker epidermis, and these differences were already present in the youngest
+adults. Reproductive traits and size at age did not differ credibly between
+urban and rural frogs, which only partially supports the pace-of-life syndrome.
+As there was a single urban pond, replicated designs are needed to attribute
+these shifts to urbanization.
+
+[Read the preprint](https://doi.org/10.21203/rs.3.rs-11949162/v1) ·
+[data](https://doi.org/10.5281/zenodo.24294392)
