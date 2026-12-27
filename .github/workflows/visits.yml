@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-26.04
     env:
       GOATCOUNTER_KEY: ${{ secrets.GOATCOUNTER_KEY }}
-      GC_SITE: ia-pos-graduacao   # one counter for all of provetelab.org
+      GC_SITE: provetelab   # lab site only; ia-pos-graduacao has its own counter
       GC_SINCE: "2026-12-27"      # when the counter was added to the lab site
     steps:
       - uses: actions/checkout@v7
