@@ -424,6 +424,31 @@ blockquote {
   max-width: none;
 }
 
+/* --- Home: small visitor map beside the address --- */
+.home-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem 2.5rem;
+  margin-bottom: 1.5rem;
+}
+.home-contact-main { flex: 1 1 320px; }
+.visit-map { flex: 0 0 260px; }
+.visit-map svg { display: block; width: 100%; height: auto; }
+.visit-map path {
+  fill: var(--bsl-border);
+  stroke: var(--bsl-bg-page);
+  stroke-width: .5;
+  vector-effect: non-scaling-stroke;
+}
+.visit-map path:hover { stroke: #2d3748; }
+.visit-map-caption {
+  margin: .4rem 0 0;
+  font-size: .8rem;
+  color: var(--bsl-muted);
+  text-align: center;
+}
+
 /* --- Navbar title must fit next to the hamburger and search on phones --- */
 @media (max-width: 480px) {
   .navbar-brand .navbar-title { font-size: .88rem; }
