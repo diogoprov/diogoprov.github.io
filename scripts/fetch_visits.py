@@ -11,6 +11,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -27,14 +28,19 @@ def main(out):
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     def get(path, **query):
-        query.update(start=since + "T00:00:00Z", end=now)
+        # 04:00 UTC is midnight in Campo Grande, the account's time zone. The
+        # API counts countries by whole local days, so midnight UTC would add
+        # all of the previous day.
+        query.update(start=since + "T04:00:00Z", end=now)
         url = base + path + "?" + urllib.parse.urlencode(query)
-        with urllib.request.urlopen(
-            urllib.request.Request(url, headers=headers), timeout=30
-        ) as reply:
-            return json.load(reply)
+        request = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(request, timeout=30) as reply:
+                return json.load(reply)
+        except urllib.error.HTTPError as err:
+            # GoatCounter explains the refusal in the body; show it in the log
+            sys.exit(f"GoatCounter {err.code} on {path}: {err.read().decode()[:300]}")
 
-    total = get("/stats/total")["total"]
     countries, offset = [], 0
     while True:
         page = get("/stats/locations", limit=PAGE, offset=offset)
@@ -46,6 +52,9 @@ def main(out):
         offset += PAGE
         time.sleep(0.5)  # stay below the API rate limit
 
+    # Summed here, not read from /stats/total: that one counts by whole hours and
+    # would disagree with the countries. Includes visits of unknown country.
+    total = sum(c["visits"] for c in countries)
     countries.sort(key=lambda c: -c["visits"])
     with open(out, "w", encoding="utf-8") as f:
         json.dump(
