@@ -1,6 +1,11 @@
 {
  "since": "2026-12-27",
- "updated": "2026-12-27T23:59:14Z",
- "total": 0,
- "countries": []
+ "updated": "2026-12-27T23:59:53Z",
+ "total": 1,
+ "countries": [
+  {
+   "id": "BR",
+   "visits": 1
+  }
+ ]
 }
