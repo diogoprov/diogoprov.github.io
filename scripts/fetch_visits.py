@@ -11,6 +11,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -29,10 +30,13 @@ def main(out):
     def get(path, **query):
         query.update(start=since + "T00:00:00Z", end=now)
         url = base + path + "?" + urllib.parse.urlencode(query)
-        with urllib.request.urlopen(
-            urllib.request.Request(url, headers=headers), timeout=30
-        ) as reply:
-            return json.load(reply)
+        request = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(request, timeout=30) as reply:
+                return json.load(reply)
+        except urllib.error.HTTPError as err:
+            # GoatCounter explains the refusal in the body; show it in the log
+            sys.exit(f"GoatCounter {err.code} on {path}: {err.read().decode()[:300]}")
 
     total = get("/stats/total")["total"]
     countries, offset = [], 0
