@@ -28,7 +28,10 @@ def main(out):
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     def get(path, **query):
-        query.update(start=since + "T00:00:00Z", end=now)
+        # 04:00 UTC is midnight in Campo Grande, the account's time zone. The
+        # API counts countries by whole local days, so midnight UTC would add
+        # all of the previous day to the countries but not to the total.
+        query.update(start=since + "T04:00:00Z", end=now)
         url = base + path + "?" + urllib.parse.urlencode(query)
         request = urllib.request.Request(url, headers=headers)
         try:
