@@ -84,6 +84,9 @@ excellence — favoring quality over quantity in everything we do.
 
 ## Where to find us
 
+::::: {.home-contact}
+:::: {.home-contact-main}
+
 ::: {.home-address}
 [![](assets/inbio-logo.png){.inbio-logo fig-alt="Logo of the Instituto de Biociências, UFMS"}](https://inbio.ufms.br)
 
@@ -93,6 +96,18 @@ Grosso do Sul, Brazil.
 :::
 
 [{{< fa solid envelope >}}&nbsp;Email Diogo](mailto:diogo.provete@ufms.br){.btn .btn-outline-primary}
+
+::::
+
+```{=html}
+<div id="visit-map" class="visit-map" hidden
+       data-visits="https://raw.githubusercontent.com/diogoprov/diogoprov.github.io/visits-data/visits.json"
+       data-world="assets/visit-map/world.json">
+  <p class="visit-map-caption"></p>
+</div>
+<script src="assets/visit-map/visit-map.js" defer></script>
+```
+:::::
 
 > "[Theory](http://plato.stanford.edu/entries/science-theory-observation/)
 > without [Fact](http://plato.stanford.edu/entries/facts/) is phantasy; but

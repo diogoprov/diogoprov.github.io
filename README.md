@@ -79,7 +79,7 @@ inputs, preventing a previous PDF from satisfying a new deployment.
 ├── news/               # lab news (listing on the home page)
 ├── data/               # publications.yml (source of the publication lists)
 ├── R/                  # pubs.R (renders data/publications.yml)
-├── scripts/            # fetch_metrics.R, build_cv_pdf.R, compress_slides.sh
+├── scripts/            # fetch_metrics.R, build_cv_pdf.R, fetch_visits.py, compress_slides.sh
 └── assets/             # images, files (PDFs, CV), metrics.yml
 ```
 
@@ -105,6 +105,11 @@ inputs, preventing a previous PDF from satisfying a new deployment.
   The optional refresh tools are not needed by CI: install them explicitly
   with `renv::install(c("scholar@1.0.0", "httr@1.4.9"))` when refreshing metrics.
   Keep these optional tools out of the render lockfile (`dev = FALSE`).
+- **Visitor map (home page):** `.github/workflows/visits.yml` runs daily and
+  saves visits per country, from GoatCounter, to `visits.json` on the
+  `visits-data` branch. It needs the secret `GOATCOUNTER_KEY` (API key with only
+  "Read statistics"). The map stays hidden while that file does not exist.
+  Country shapes: Natural Earth 1:110m, in `assets/visit-map/world.json`.
 - **New software:** add a new `##` section to `software.qmd` following the
   CoDa Stereo template (callout-tip with links, description, features
   table, install snippet, citation).

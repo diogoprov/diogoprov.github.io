@@ -8,6 +8,7 @@ project:
     - "!README.md"
   resources:
     - talks/
+    - assets/visit-map/
     - CNAME          # ensure GitHub Pages keeps the custom domain after every render
 
 website:
@@ -91,6 +92,9 @@ format:
                 href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
           <link rel="stylesheet"
                 href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+          <!-- Visit counter without cookies; feeds the map on the home page -->
+          <script data-goatcounter="https://ia-pos-graduacao.goatcounter.com/count"
+                  async src="https://gc.zgo.at/count.js"></script>
           <style>
             /* Tame Academicons next to text in card rows */
             .ai { vertical-align: -.05em; }

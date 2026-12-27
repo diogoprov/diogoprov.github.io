@@ -1,0 +1,55 @@
+name: Update visitor map
+
+# Once a day, asks GoatCounter for the number of visits per country and saves
+# only that summary to visits.json on the `visits-data` branch, which the map
+# on the home page reads. A separate branch keeps the daily commits out of main.
+#
+# Needs the repository secret GOATCOUNTER_KEY (GoatCounter API key with only the
+# "Read statistics" permission). Without it the job stops quietly.
+
+on:
+  schedule:
+    - cron: "23 9 * * *"   # 05:23 in Campo Grande
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visits-data
+
+jobs:
+  visits:
+    runs-on: ubuntu-26.04
+    env:
+      GOATCOUNTER_KEY: ${{ secrets.GOATCOUNTER_KEY }}
+      GC_SITE: ia-pos-graduacao   # one counter for all of provetelab.org
+      GC_SINCE: "2026-12-27"      # when the counter was added to the lab site
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Fetch visits per country
+        id: fetch
+        run: |
+          if [ -z "$GOATCOUNTER_KEY" ]; then
+            echo "::notice::GOATCOUNTER_KEY is not set; nothing to update."
+            exit 0
+          fi
+          python3 scripts/fetch_visits.py "$RUNNER_TEMP/visits.json"
+          echo "ok=true" >> "$GITHUB_OUTPUT"
+
+      - name: Save the summary on the visits-data branch
+        if: steps.fetch.outputs.ok == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin visits-data > /dev/null; then
+            git fetch --depth=1 origin visits-data
+            git switch -C visits-data FETCH_HEAD
+          else
+            git switch --orphan visits-data
+          fi
+          cp "$RUNNER_TEMP/visits.json" visits.json
+          git add visits.json
+          git diff --cached --quiet || git commit -m "Update visits summary"
+          git push origin visits-data
