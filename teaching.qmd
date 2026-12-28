@@ -168,6 +168,23 @@ inferência filogenética.
 
 ## Minicursos e oficinas {#minicursos}
 
+### Falsos positivos em monitoramento acústico passivo {#pam-fp-workshop}
+
+*Minicurso de 2 dias, com versão de 1 dia · com Liliana Piatti (UFMS)*
+
+Da saída do BirdNET ao modelo de ocupação, com os pacotes
+[sheepdog](https://provetelab.org/sheepdog/) e
+[crywolf](https://provetelab.org/crywolf/). No primeiro dia, amostragem e
+validação de detecções, calibração dos escores e históricos de detecção; no
+segundo, modelos bayesianos de ocupação com falsos positivos e a decisão de
+onde validar na rodada seguinte. Para quem já trabalha com monitoramento
+acústico passivo, usa o BirdNET e conhece R básico. As práticas podem ser
+feitas com dados próprios ou com os dados abertos do curso.
+
+[Site e materiais do minicurso →](https://provetelab.org/pam-fp-workshop/){.btn .btn-outline-primary}
+&nbsp;
+[{{< fa brands github >}} Código-fonte](https://github.com/diogoprov/pam-fp-workshop){.btn .btn-outline-secondary}
+
 ### 2026 — IA na revisão de literatura {#ia-revisao-literatura}
 
 *19 de outubro de 2026 · oficina (2 h) para o [PPG Biologia
