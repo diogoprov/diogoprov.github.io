@@ -155,6 +155,25 @@ inferência filogenética.
 
 ## Minicursos e oficinas {#minicursos}
 
+### Demonstração do Mendeley, Universidade Federal de Goiás (2012) {#mendeley-2012}
+
+[Slides com capturas de tela e tutoriais](https://pt.slideshare.net/slideshow/mendeley-presentation/16273645)
+
+### Estatística aplicada à ecologia usando o R (2011) {#estatistica-ecologia-2011}
+
+*Tópicos em Biologia Animal — Estatística aplicada à ecologia usando o R.*
+Disciplina de pós-graduação de duas semanas no PPG em Biologia Animal da
+[UNESP](https://www.ibilce.unesp.br/), em colaboração com [Thiago
+Gonçalves-Souza](https://thiagocalvesouza.wixsite.com/ecofun) e
+[Fernando R. da Silva](http://fernandoecologia.wixsite.com/fernandorodrigues).
+Modelos lineares generalizados, os principais métodos multivariados e outras
+ferramentas ecológicas, com o R como plataforma de análise. Deu origem à
+apostila *Estatística aplicada à ecologia usando o R*, hospedada no CRAN.
+
+[Página da disciplina — slides, scripts e dados →](teaching/estatistica-ecologia-2011/){.btn .btn-outline-primary}
+
+- [Apostila (hospedada no CRAN)](https://cran.r-project.org/doc/contrib/Provete-Estatistica_aplicada.pdf)
+
 ### Falsos positivos em monitoramento acústico passivo {#pam-fp-workshop}
 
 *Minicurso de 2 dias, com versão de 1 dia · com Liliana Piatti (UFMS)*
@@ -172,7 +191,7 @@ feitas com dados próprios ou com os dados abertos do curso.
 &nbsp;
 [{{< fa brands github >}} Código-fonte](https://github.com/diogoprov/pam-fp-workshop){.btn .btn-outline-secondary}
 
-### 2026 — IA na revisão de literatura {#ia-revisao-literatura}
+### IA na revisão de literatura (2026) {#ia-revisao-literatura}
 
 *19 de outubro de 2026 · oficina (2 h) para o [PPG Biologia
 Animal](https://ppgbioanimal.ufms.br), UFMS*
@@ -193,7 +212,7 @@ científica*](talks.qmd#ia-escrita-cientifica).
 &nbsp;
 [{{< fa brands github >}} Código-fonte](https://github.com/diogoprov/ia-revisao-literatura){.btn .btn-outline-secondary}
 
-### 2019 — Introdução à macroevolução e aos métodos filogenéticos comparativos {#minicurso-ibilce-2019}
+### Introdução à macroevolução e aos métodos filogenéticos comparativos (2019) {#minicurso-ibilce-2019}
 
 Minicurso no [III Congresso Paulista de Ciências Biológicas (III
 CPBio)](https://cpbioriopreto.wixsite.com/cpbio/terceira-edicao),
@@ -205,26 +224,7 @@ literatura recente e as linhas de pesquisa atuais do laboratório.
 
 [Slides do minicurso →](teaching/minicurso-ibilce-2019/){.btn .btn-outline-primary}
 
-### 2012 — Demonstração do Mendeley, Universidade Federal de Goiás {#mendeley-2012}
-
-[Slides com capturas de tela e tutoriais](https://pt.slideshare.net/slideshow/mendeley-presentation/16273645)
-
-### 2011 — Estatística aplicada à ecologia usando o R {#estatistica-ecologia-2011}
-
-*Tópicos em Biologia Animal — Estatística aplicada à ecologia usando o R.*
-Disciplina de pós-graduação de duas semanas no PPG em Biologia Animal da
-[UNESP](https://www.ibilce.unesp.br/), em colaboração com [Thiago
-Gonçalves-Souza](https://thiagocalvesouza.wixsite.com/ecofun) e
-[Fernando R. da Silva](http://fernandoecologia.wixsite.com/fernandorodrigues).
-Modelos lineares generalizados, os principais métodos multivariados e outras
-ferramentas ecológicas, com o R como plataforma de análise. Deu origem à
-apostila *Estatística aplicada à ecologia usando o R*, hospedada no CRAN.
-
-[Página da disciplina — slides, scripts e dados →](teaching/estatistica-ecologia-2011/){.btn .btn-outline-primary}
-
-- [Apostila (hospedada no CRAN)](https://cran.r-project.org/doc/contrib/Provete-Estatistica_aplicada.pdf)
-
-### 2009 — Técnicas de amostragem de vertebrados {#amostragem-vertebrados-2009}
+### Técnicas de amostragem de vertebrados (2009) {#amostragem-vertebrados-2009}
 
 Minicurso (4 h) para estudantes de graduação da UNESP, oferecido antes do
 *4º Simpósio de Biologia Animal*. Ricardo Brassaloti e eu apresentamos
