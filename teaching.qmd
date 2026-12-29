@@ -17,20 +17,18 @@ Course materials are open and written in Portuguese.*
 
 As disciplinas abaixo são ministradas na UFMS, em Campo Grande. Os materiais — slides, roteiros, scripts e dados — são abertos.
 
-| Disciplina | Nível | Programa | Carga horária | Oferta |
-|---|---|---|---|---|
-| [Bioestatística](#bioestatistica) | Graduação | Ciências Biológicas | 68 h | Anual |
-| [Introdução ao R](#introducao-ao-r) | Pós-graduação | PPG Ecologia e Conservação | 30 h | Regular |
-| [Análises multidimensionais](#analises-multidimensionais) | Pós-graduação | PPG Biologia Animal | 45 h | Regular |
-| [Análise de dados univariados](#analise-de-dados-univariados) | Pós-graduação | PPG Biologia Animal | 45 h | 2026/2 |
-| [Ecologia urbana](#ecologia-urbana) | Graduação | Ciências Biológicas | 51 h | 2022/2 |
-| [História e Filosofia da Ciência](#hfc-graduacao) | Graduação | Ciências Biológicas | 51 h | 2021/2 |
-| [História e Filosofia da Ciência](#hfc-pos) | Pós-graduação | PPG Ecologia e Conservação | 45 h | 2021/2 |
-| [Ecologia de interações](#ecologia-de-interacoes) | Graduação | Ciências Biológicas | 51 h | 2019/1 |
-| [Comunidades de ambientes lênticos](#comunidades-lenticos) | Graduação | Ciências Biológicas | — | 2018 |
-| [Métodos filogenéticos comparativos](#metodos-filogeneticos-comparativos) | Pós-graduação | PPG Biologia Animal | 45 h | — |
-
 ## Disciplinas em oferta {#em-oferta}
+
+### Análises multidimensionais {#analises-multidimensionais}
+
+*Pós-graduação · [PPG Biologia Animal](https://ppgbioanimal.ufms.br) · 45 h*
+
+Classificação (agrupamento hierárquico e k-means, IndVal), ordenação
+irrestrita (PCA, PCoA, nMDS, CA), ordenação restrita (CCA, RDA, db-RDA,
+LDA), Mantel, Procrustes e PROTEST, e PERMANOVA — tudo na prática em R, com
+os pacotes `vegan`, `ade4` e `labdsv`.
+
+[Site e materiais da disciplina →](https://provetelab.org/multidimensionais/){.btn .btn-outline-primary}
 
 ### Bioestatística {#bioestatistica}
 
@@ -55,17 +53,6 @@ quem chega ao R pela primeira vez.
 
 [Site e materiais da disciplina →](https://provetelab.org/intro-r/){.btn .btn-outline-primary}
 
-### Análises multidimensionais {#analises-multidimensionais}
-
-*Pós-graduação · [PPG Biologia Animal](https://ppgbioanimal.ufms.br) · 45 h*
-
-Classificação (agrupamento hierárquico e k-means, IndVal), ordenação
-irrestrita (PCA, PCoA, nMDS, CA), ordenação restrita (CCA, RDA, db-RDA,
-LDA), Mantel, Procrustes e PROTEST, e PERMANOVA — tudo na prática em R, com
-os pacotes `vegan`, `ade4` e `labdsv`.
-
-[Site e materiais da disciplina →](https://provetelab.org/multidimensionais/){.btn .btn-outline-primary}
-
 ## Disciplinas anteriores {#anteriores}
 
 Materiais das últimas ofertas, mantidos como referência.
@@ -86,6 +73,31 @@ espécies). Começa com análise exploratória de dados, reprodutibilidade e
 letramento em IA.
 
 [Site e materiais da disciplina →](https://provetelab.org/analise-dados-univariados-2026-2/){.btn .btn-outline-primary}
+
+### Comunidades de ambientes lênticos {#comunidades-lenticos}
+
+*Graduação · Ciências Biológicas · optativa · oferta em 2018*
+
+Fundamentos de limnologia, características físicas e químicas dos sistemas
+lênticos (estratificação, luz, oxigênio, nutrientes), adaptações dos
+organismos, estrutura de comunidades, dinâmica de metacomunidades, relações
+tróficas, técnicas de amostragem, introdução à análise multivariada de
+comunidades aquáticas e manejo de ambientes lênticos diante das mudanças
+globais.
+
+[Site e materiais da disciplina →](teaching/comunidades-lenticos/){.btn .btn-outline-primary}
+
+### Ecologia de interações {#ecologia-de-interacoes}
+
+*Graduação · Ciências Biológicas (Bacharelado e Licenciatura) · 51 h · ofertas
+em 2017/2 e 2019/1*
+
+Competição, predação, parasitismo e mutualismo em contexto evolutivo, com
+modelos explícitos (Lotka-Volterra, Tilman, Nicholson-Bailey) explorados no
+Populus e reimplementados em R, questionários prévios sobre as leituras da
+semana e uma aula prática de campo sobre herbivoria no campus.
+
+[Site e materiais da disciplina →](teaching/ecologia-interacoes/){.btn .btn-outline-primary}
 
 ### Ecologia urbana {#ecologia-urbana}
 
@@ -113,35 +125,10 @@ pseudociência.
 
 [Site e materiais da disciplina →](teaching/hfc-graduacao/){.btn .btn-outline-primary}
 
-### Ecologia de interações {#ecologia-de-interacoes}
-
-*Graduação · Ciências Biológicas (Bacharelado e Licenciatura) · 51 h · ofertas
-em 2017/2 e 2019/1*
-
-Competição, predação, parasitismo e mutualismo em contexto evolutivo, com
-modelos explícitos (Lotka-Volterra, Tilman, Nicholson-Bailey) explorados no
-Populus e reimplementados em R, questionários prévios sobre as leituras da
-semana e uma aula prática de campo sobre herbivoria no campus.
-
-[Site e materiais da disciplina →](teaching/ecologia-interacoes/){.btn .btn-outline-primary}
-
-### Comunidades de ambientes lênticos {#comunidades-lenticos}
-
-*Graduação · Ciências Biológicas · optativa · oferta em 2018*
-
-Fundamentos de limnologia, características físicas e químicas dos sistemas
-lênticos (estratificação, luz, oxigênio, nutrientes), adaptações dos
-organismos, estrutura de comunidades, dinâmica de metacomunidades, relações
-tróficas, técnicas de amostragem, introdução à análise multivariada de
-comunidades aquáticas e manejo de ambientes lênticos diante das mudanças
-globais.
-
-[Site e materiais da disciplina →](teaching/comunidades-lenticos/){.btn .btn-outline-primary}
-
 ### História e Filosofia da Ciência (pós-graduação) {#hfc-pos}
 
 *Pós-graduação · [PPG Ecologia e Conservação](https://ppgec.ufms.br/) · 45 h ·
-aberta a estudantes de qualquer linha de pesquisa*
+oferta em 2021/2 · aberta a estudantes de qualquer linha de pesquisa*
 
 Disciplina em formato de seminários: duplas de estudantes conduzem a
 discussão das leituras. Estrutura das teorias científicas, indução e dedução,
