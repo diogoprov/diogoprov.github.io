@@ -62,7 +62,9 @@ def check_pages(output):
         relative = path.relative_to(output)
         # Teaching (the course catalogue and course materials) is in Portuguese;
         # the rest of the site is in English.
-        pt_br = relative.parts[0] == "teaching" or relative.as_posix() == "teaching.html"
+        # Talks given in Portuguese keep their language too.
+        pt_br = (relative.parts[0] == "teaching" or relative.as_posix() == "teaching.html"
+                 or relative.parts[:2] == ("talks", "nicho-teoria-neutra"))
         expected = "pt-BR" if pt_br else "en"
         if page.lang != expected:
             errors.append(f"{relative}: expected lang={expected}, got {page.lang!r}")

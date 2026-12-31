@@ -56,6 +56,14 @@ class SiteChecks(unittest.TestCase):
         vendored.write_text("<html><body>Speaker view</body></html>")
         self.assertEqual(validator.check_pages(self.output), [])
 
+    def test_portuguese_talk_is_expected_in_portuguese(self):
+        talk = self.output / "talks/nicho-teoria-neutra/index.html"
+        talk.parent.mkdir(parents=True)
+        talk.write_text(html("pt-BR"))
+        self.assertEqual(validator.check_pages(self.output), [])
+        talk.write_text(html("en"))
+        self.assertTrue(any("expected lang=pt-BR" in x for x in validator.check_pages(self.output)))
+
     def make_cv_manifest(self):
         inputs = ["cv.qmd", "data/publications.yml", "R/pubs.R", "R/metrics.R",
                   "assets/metrics.yml", "assets/styles/cv.css", "styles.css",
