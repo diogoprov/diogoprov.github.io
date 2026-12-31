@@ -32,7 +32,7 @@ This is the 2020 talk converted to Quarto and shortened. The argument and the li
 
 - **Redrawn**: simulated, computed or drawn anew by the author to replace figures from closed-licence books and papers ([R code](figures.R)). Shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), like the text.
 - **Open**: shown as published, under the licence stated below each one, or in the public domain.
-- **All rights reserved** (orange bar): reproduced for teaching and commentary only. Not covered by the CC BY licence of this deck; to reuse it, ask the publisher.
+- **All rights reserved** (orange bar): reproduced for teaching and commentary only. Not covered by the CC BY licence of this deck; to reuse it, ask the rights holder.
 
 Silhouettes are from [PhyloPic](https://www.phylopic.org), credited where they appear.
 
@@ -47,10 +47,19 @@ Silhouettes are from [PhyloPic](https://www.phylopic.org), credited where they a
 
 # Why we can't just ignore evolution {background-color="#f3eee3"}
 
-## The traditional view {.fs-42 .airy}
+## The traditional view {.fs-36}
 
 Ecology is the theater, evolution is the play ([Hutchinson 1965](https://doi.org/10.1086/405165)).
 
+:::: {.columns}
+::: {.column width="52%"}
+![](figs-third-party/ecological-theater.jpg){height="430" fig-alt="Cartoon of a stage under a sign reading Ecological Theater. Darwin, dressed as Hamlet and labelled Evolution, holds a skull."}
+
+::: {.credit .closed}
+Cartoon by Erica Holdridge, [*Cartoon the Classics: Hutchinson (1965) and Pimentel (1961)*](https://www.ecoevolab.com/cartoon-the-classics-1/), ecoevolab.com, 2015. No licence stated, all rights reserved. Reproduced for teaching and commentary.
+:::
+:::
+::: {.column width="48%"}
 - Evolution happens over long time scales
 - It takes too many generations for its effects to show
 - So ecology could just ignore evolution
@@ -60,15 +69,39 @@ Ecology is the theater, evolution is the play ([Hutchinson 1965](https://doi.org
 :::
 
 ::: {.credit}
-The link leads to a 1966 review of Hutchinson's book in *The Quarterly Review of Biology*.
+The Hutchinson link leads to a 1966 review of the book in *The Quarterly Review of Biology*.
 :::
+:::
+::::
 
-## Darwin had already said it {.fs-44 .sparse}
+## Darwin had already said it {.fs-38}
 
+:::: {.columns}
+::: {.column width="27%"}
+![](figs-third-party/darwin-1854.jpg){fig-alt="Seated Charles Darwin in 1854, with sideburns and no beard."}
+
+::: {.credit}
+1854
+:::
+:::
+::: {.column width="46%"}
 > "...from so simple a beginning endless forms most beautiful and most wonderful have been, **and are being**, evolved."
 
 ::: {.credit}
 Charles Darwin (1859), *On the Origin of Species*, closing sentence. Emphasis added.
+:::
+:::
+::: {.column width="27%"}
+![](figs-third-party/darwin-1868.jpg){fig-alt="Charles Darwin in profile, with a long white beard, about 1868."}
+
+::: {.credit}
+*c.* 1868
+:::
+:::
+::::
+
+::: {.credit}
+Photos in the public domain, from Wikimedia Commons: [1854](https://commons.wikimedia.org/wiki/File:Charles_Darwin_sentado_-_1854_-_Image_225735.jpg); [*c.* 1868](https://commons.wikimedia.org/wiki/File:Charles_Darwin_by_Julia_Margaret_Cameron,_c._1868.jpg), Julia Margaret Cameron, restored by Adam Cuerden.
 :::
 
 ## In the light of ecology {.fs-42}
