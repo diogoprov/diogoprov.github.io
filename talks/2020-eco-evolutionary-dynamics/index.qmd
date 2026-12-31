@@ -26,7 +26,7 @@ format:
 
 ## About this version {.fs-30}
 
-This is the 2020 talk converted to Quarto and shortened. The argument and the literature are those of September 2020; wording was corrected where needed, successive builds of the same slide were merged, and the closing section on the EvolCITY project was condensed. Notes added in December 2026 are marked as such, and an addendum comes near the end.
+This is the 2020 talk converted to Quarto and shortened. The argument and the literature are those of September 2020; wording was corrected where needed, successive builds of the same slide were merged, and the closing section on the EvolCITY proposal was condensed. Notes added in December 2026 are marked as such, and an addendum comes near the end.
 
 **Figures come in three kinds**, always identified in the credit line:
 
@@ -683,7 +683,7 @@ Preface to Strong et al. 1984, *Ecological Communities: Conceptual Issues and th
 Gary Mittelbach (2012), from the closing section of *Community Ecology*. Sinauer Associates.
 :::
 
-## EvolCITY: the project behind the talk {.fs-32}
+## EvolCITY: the proposal behind the talk {.fs-32}
 
 :::: {.columns}
 ::: {.column width="24%"}
@@ -694,14 +694,14 @@ Silhouette: *Osteopilus septentrionalis*, Caleb M. Gordon, [PhyloPic](https://ww
 :::
 :::
 ::: {.column width="76%"}
-**In 2020 we asked**
+**In 2020 we asked**, in a proposal submitted to the Serrapilheira Institute
 
 - How do urbanization and species interactions affect the traits of frogs related to dispersal, feeding and predator avoidance?
 - Can time since urbanization change the fitness surface of those traits?
 
 **How:** morphology plus capture–mark–recapture, which allows fitness surfaces to be estimated in open populations ([Gimenez et al. 2009](https://doi.org/10.1111/j.1558-5646.2009.00783.x)), compared among cities of different ages rather than in a single one
 
-**What came later** (added in 2026): the [CNPq-funded project](../../projects.qmd) on urban eco-evolutionary dynamics, and the lab's papers on urban frogs, listed under [Publications](../../publications.qmd)
+**What came later** (added in 2026): the proposal was reformulated and submitted to CNPq, which funded a [related but not identical project](../../projects.qmd). The lab's papers on urban frogs are listed under [Publications](../../publications.qmd)
 :::
 ::::
 
