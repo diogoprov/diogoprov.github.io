@@ -963,7 +963,7 @@ O **tamanho da população** define a proporção de mutações neutras
 
 ## Créditos das silhuetas {.smaller}
 
-Todas do [PhyloPic](https://www.phylopic.org/), recoloridas; algumas foram giradas ou espelhadas.
+Do [PhyloPic](https://www.phylopic.org/), recoloridas; algumas foram giradas ou espelhadas. A exceção é *Chthamalus stellatus*, traçada para esta palestra a partir de [foto de Borja Fierro-Leva](https://www.inaturalist.org/observations/351104758) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 :::: {.columns style="font-size:0.72em"}
 ::: {.column width="50%"}

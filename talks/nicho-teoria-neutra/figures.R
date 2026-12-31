@@ -176,7 +176,7 @@ shore <- ggplot() +
   annotate("segment", x = .3, xend = c(1.7, 9), y = c(1.9, 8.7), yend = c(1.9, 8.7), linetype = 2, colour = teal) +
   lapply(seq(2.3, 5.3, .75), shell, r = .42, col = "#767b84") + lapply(seq(6, 8.7, .54), shell, r = .27, col = gold) +
   annotate("text", x = .3, y = c(1.45, 9.1), label = c("maré baixa", "maré alta"), hjust = 0, colour = teal, size = 4.6) +
-  sil("balanus", 1.7, 5.6, 2.6, 2.6, "#767b84") +
+  sil("balanus", 1.5, 4.3, 2.4, 2.4, "#767b84") + sil("chthamalus-stellatus", 4.2, 7.1, 2.2, 2.2, gold) +
   annotate("text", x = c(5.4, 8), y = c(3.4, 5.9), label = c("Balanus", "Chthamalus"), hjust = c(0, .5), colour = c("#4b5058", "#7d5d10"), fontface = "bold.italic", size = 5) +
   coord_cartesian(xlim = c(0, 10), ylim = c(0, 10), expand = FALSE) + theme_void()
 save_fig("cracas", shore + (barn_curves + theme(strip.text = element_text(size = 13.5))) + plot_layout(widths = c(1.15, 3)), 13.4, 4.7)
