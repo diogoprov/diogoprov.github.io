@@ -23,7 +23,7 @@ format:
 
 ## Sobre esta versão {.fs-30}
 
-Conversão para Quarto da apresentação original. O argumento e a literatura são os da época; o texto foi corrigido onde era necessário, e os slides que só revelavam o mesmo conteúdo aos poucos foram unidos.
+Conversão para Quarto da apresentação original. O argumento e a literatura são os da época; o texto foi corrigido onde era necessário, e os slides que só revelavam o mesmo conteúdo aos poucos foram unidos. O resumo de Caswell (1976) foi corrigido em dezembro de 2026.
 
 **Há três tipos de figura**, sempre identificados na linha de crédito:
 
@@ -399,7 +399,7 @@ Figura de [Chase & Leibold 2003](https://doi.org/10.7208/chicago/9780226101811.0
 
 Fazem analogias com os modelos neutros de evolução molecular da genética de populações (décadas de 1960 e 1970, principalmente por Kimura e Crow) e usam o seu aparato matemático.
 
-- **[Caswell 1976](https://doi.org/10.2307/1942257)**: modelos I, II e III, baseados em nascimento, morte e imigração. Não contrasta com padrões observados na natureza. Os modelos II e III são semelhantes aos de Hubbell
+- **[Caswell 1976](https://doi.org/10.2307/1942257)**: modelos I, II e III, baseados em nascimento, morte e imigração. Compara com dados de aves, peixes, árvores e insetos: a diversidade foi menor que a neutra onde se esperava que as interações mais a aumentassem. Os modelos II e III são semelhantes aos de Hubbell
 - **[Bell 2001](https://doi.org/10.1126/science.293.5539.2413)**: focado em padrões de tamanho e estrutura interna das áreas de distribuição. Não inclui especiação
 - **Hubbell ([1979](https://doi.org/10.1126/science.203.4387.1299), [1997](https://doi.org/10.1007/s003380050237), [2001](https://doi.org/10.1515/9781400837526))**: a teoria mais completa e mais discutida; fez com que se repensassem a teoria e o conceito de nicho
 
@@ -608,7 +608,7 @@ Figura de [Maurer et al. 2013](https://doi.org/10.1016/j.ecoinf.2012.06.003), *E
 ![](../2018-neutral-theory/figs-third-party/siepielski-2010.png){height="560" fig-alt="Taxas per capita de mortalidade e crescimento de Enallagma ebrium contra as de E. vesperum em réplicas experimentais."}
 :::
 ::: {.column width="72%"}
-![](../2018-neutral-theory/figs/siepielski-design-pt.png){height="330" fig-align="center" fig-alt="Desenho dois por dois. Dois tanques com muitas ninfas de libélula e dois com poucas; em cada par, um tanque tem mais Enallagma vesperum e o outro mais Enallagma ebrium. O símbolo sob cada tanque é o usado nos gráficos: quadrado aberto, triângulo aberto, quadrado fechado, triângulo fechado."}
+![](../2018-neutral-theory/figs/siepielski-design-pt.png){height="330" fig-align="center" fig-alt="Desenho dois por dois. Duas gaiolas com 165 ninfas de libélula e duas com 55; em cada par, uma gaiola tem 73% de Enallagma vesperum e 27% de Enallagma ebrium, e a outra o inverso. Todas as gaiolas têm peixes. O símbolo sob cada gaiola é o usado nos gráficos: quadrado aberto, triângulo aberto, quadrado fechado, triângulo fechado."}
 
 - *Expectativa neutra*: as taxas *per capita* respondem à abundância **total**, não à **relativa**
 - *Expectativa de nicho*: cada espécie vai melhor quando é rara
@@ -616,7 +616,7 @@ Figura de [Maurer et al. 2013](https://doi.org/10.1016/j.ecoinf.2012.06.003), *E
 **Resultado**: só a abundância total afetou as duas taxas *per capita*.
 
 ::: {.credit .closed}
-Fig. 1 de [Siepielski et al. 2010](https://doi.org/10.1890/09-0609.1), *Ecology* 91:847–857. © Ecological Society of America, todos os direitos reservados. Reproduzida para ensino e comentário. Esquema refeito; números de ninfas ilustrativos.
+Fig. 1 de [Siepielski et al. 2010](https://doi.org/10.1890/09-0609.1), *Ecology* 91:847–857. © Ecological Society of America, todos os direitos reservados. Reproduzida para ensino e comentário. Esquema refeito a partir dos métodos: 1 silhueta = 5 ninfas.
 :::
 :::
 ::::
@@ -979,6 +979,7 @@ Do [PhyloPic](https://www.phylopic.org/), recoloridas; algumas foram giradas ou 
 - [*Geospiza fuliginosa*](https://www.phylopic.org/images/970c0f11-50a7-44bf-a1cb-54ba9fd86c4c), Manabu Sakamoto, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 - [*Gryllus*](https://www.phylopic.org/images/b80d830b-155a-4ca5-9119-9a9fde019cc6), Thomas Hegna, domínio público
 - [Julida](https://www.phylopic.org/images/0950fc2a-77b5-481f-a9f8-44b98c6179e7), Gemma Martínez-Redondo, CC0
+- [*Lepomis gibbosus*](https://www.phylopic.org/images/1882dc2b-97aa-41ed-aa1b-546e90609026), Carlos Cano-Barbacil, CC0
 - [*Lumbricus terrestris*](https://www.phylopic.org/images/f0d839a1-5a3e-42b2-828a-c5e536f0f7b7), sem autoria informada, CC0
 - [*Mimus polyglottos*](https://www.phylopic.org/images/f7f8554d-2166-480f-9b0c-d4f4a97f11f5), Andy Wilson, CC0
 - [*Paramecium tetraurelia*](https://www.phylopic.org/images/595359bd-6638-4900-8536-82b2ed511a25), sem autoria informada, CC0
