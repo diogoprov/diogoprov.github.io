@@ -190,6 +190,23 @@ comparative methods can and cannot tell us about it.
 &nbsp;
 [{{< fa solid bullhorn >}} Event announcement](https://swantalks.blogspot.com/2017/04/biosciences-science-club-events-13.html){.btn .btn-outline-secondary}
 
+### Processos neutros e baseados no nicho em comunidades {#nicho-teoria-neutra}
+
+*February 2016 · Diadema, SP · in Portuguese*
+
+Niche theory and neutral theory side by side: the Grinnellian, Eltonian and
+Hutchinsonian niches and how they are measured, the structure and limits of
+Hubbell's neutral theory, and the attempts to integrate the two. A broader,
+introductory companion to [the 2018 talk on neutral theory](#neutral-theory).
+
+Web version of the original deck. Most figures from closed-licence sources were
+redrawn; those that were kept are identified slide by slide and are not covered
+by the CC BY licence.
+
+[{{< fa solid display >}} Open the slides](talks/nicho-teoria-neutra/index.qmd){.btn .btn-outline-primary}
+&nbsp;
+[{{< fa brands github >}} Source](https://github.com/diogoprov/diogoprov.github.io/tree/main/talks/nicho-teoria-neutra){.btn .btn-outline-secondary}
+
 ## Conference presentations
 
 ### The tempo and mode of body size evolution in charontid whip spiders {#evolution-whip-spiders}
