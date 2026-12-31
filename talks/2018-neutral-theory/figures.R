@@ -6,6 +6,7 @@
 #          a published figure: each panel is simulated, computed from a formula,
 #          or a new schematic of the same idea.
 # Inputs:  vegan::BCI (real tree counts, Barro Colorado Island 50-ha plot)
+#          silhouettes/*.png (PhyloPic; credited on the slide that uses them)
 # Outputs: figs/*.png, next to this script (committed; CI does not run this)
 # Run:     Rscript talks/2018-neutral-theory/figures.R   (from the repo root)
 # =============================================================================
@@ -437,6 +438,59 @@ save_fig("habitat-association-scale",
     coord_cartesian(clip = "off") +
     labs(x = "Sampling scale", y = "Probability of\nhabitat association") +
     theme(axis.text.x = element_blank(), axis.ticks = element_blank(), plot.margin = margin(12, 12, 6, 6)), 7.8, 5)
+
+# 1️⃣7️⃣ Damselfly experiment: total × relative abundance ----
+# =============================================================================
+# The 2 × 2 design of Siepielski et al. (2010), as read from the legend of their
+# Fig. 1. Numbers of nymphs are schematic (3:1 in every tank, three times as
+# many at high total abundance): they are not the densities used in the field.
+# Symbols are those of the published figure, so the drawing doubles as its key.
+n_high <- 12; n_low <- 4; share_common <- 3 / 4
+tank_w <- 1.75; tank_h <- 2.15; lid <- .2      # inches, = data units below
+col_vesp <- dark; col_ebr <- rust
+nymph <- png::readPNG(file.path(dirname(out_dir), "silhouettes", "coenagrionidae-nymph.png"))[, , 4]
+draw_nymph <- function(x, y, col, rot, size = .56) {
+  img <- array(c(rep(col2rgb(col) / 255, each = length(nymph)), nymph), c(dim(nymph), 4))
+  # Outer tree: ggplot overwrites the viewport of the grob it receives
+  g <- grid::grobTree(grid::grobTree(grid::rasterGrob(img), vp = grid::viewport(angle = rot)))
+  annotation_custom(g, x - size / 2, x + size / 2, y - size / 2, y + size / 2)
+}
+ellipse <- function(x, y, from = 0, to = 2 * pi) {
+  a <- seq(from, to, length.out = 90)
+  data.frame(x = x + tank_w / 2 * cos(a), y = y + lid * sin(a))
+}
+tank <- function(x, n, common, symbol) {
+  body <- rbind(ellipse(x, 0, pi, 2 * pi), ellipse(x, tank_h, 0, pi))
+  n_common <- n * share_common
+  cols <- if (common == "vesperum") c(col_vesp, col_ebr) else c(col_ebr, col_vesp)
+  # Fixed grid, so that no two nymphs overlap; species are shuffled over it
+  pos <- if (n == n_high) expand.grid(x = c(-.6, -.2, .2, .6), y = c(.27, .9, 1.53)) else
+    expand.grid(x = c(-.38, .38), y = c(.5, 1.35))
+  cols <- sample(rep(cols, c(n_common, n - n_common)))
+  c(list(geom_polygon(data = body, aes(x, y), fill = "#d3e6ee", colour = teal, linewidth = .8),
+         geom_polygon(data = ellipse(x, tank_h), aes(x, y), fill = "#eef6f9", colour = teal, linewidth = .8),
+         annotate("point", x = x, y = -.45, shape = symbol, size = 5, stroke = 1.3, colour = ink, fill = ink)),
+    Map(draw_nymph, x + pos$x, pos$y, cols, runif(n, -28, 28)))
+}
+tank_x <- c(1, 2.95, 5.35, 7.3)
+heading <- function(i, label) list(
+  annotate("text", x = mean(tank_x[i]), y = 2.78, label = label, fontface = "bold", colour = dark, size = 6.2),
+  annotate("segment", x = tank_x[i[1]] - tank_w / 2, xend = tank_x[i[2]] + tank_w / 2, y = 2.52, yend = 2.52, colour = dark, linewidth = .7))
+sp_key <- function(x, col, label) list(
+  draw_nymph(x, -.93, col, 90, .62),
+  annotate("text", x = x + .4, y = -.93, label = label, fontface = "italic", colour = col, size = 5.8, hjust = 0))
+design_fig <- function(file, high, low) {
+  set.seed(seed)   # same shuffle in both languages, whatever ran before
+  save_fig(file,
+    ggplot() +
+      tank(tank_x[1], n_high, "vesperum", 0) + tank(tank_x[2], n_high, "ebrium", 2) +
+      tank(tank_x[3], n_low, "vesperum", 15) + tank(tank_x[4], n_low, "ebrium", 17) +
+      heading(1:2, high) + heading(3:4, low) +
+      sp_key(1.6, col_vesp, "Enallagma vesperum") + sp_key(5.1, col_ebr, "Enallagma ebrium") +
+      coord_equal(xlim = c(.05, 8.25), ylim = c(-1.2, 2.98), expand = FALSE) + theme_void(), 8.2, 4.18)
+}
+design_fig("siepielski-design", "High total abundance", "Low total abundance")
+design_fig("siepielski-design-pt", "Abundância total alta", "Abundância total baixa")   # used by ../nicho-teoria-neutra
 
 cat(format(Sys.time(), "%Y-%m-%d %H:%M:%S %Z", tz = "America/Campo_Grande"),
     "✅ BCI: J =", j_bci, "S =", length(bci_n), "| neutral mean S =", round(mean(colSums(sims)), 1), "\n")
