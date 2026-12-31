@@ -604,24 +604,22 @@ Demographic stochasticity is more likely to be important in *groups of closely r
 
 An example: *Enallagma* damselflies.
 
-## Have you seen a neutral species hanging around? {.fs-32}
+## Have you seen a neutral species hanging around? {.fs-28}
 
 :::: {.columns}
-::: {.column width="36%"}
+::: {.column width="28%"}
 ![](figs-third-party/siepielski-2010.png){height="560" fig-alt="Per capita mortality and growth rates of Enallagma ebrium against those of E. vesperum in experimental replicates."}
 :::
-::: {.column width="64%"}
-Field experiment crossing **total** abundance (high or low) and **relative** abundance of *E. vesperum* and *E. ebrium*.
+::: {.column width="72%"}
+![](figs/siepielski-design.png){height="330" fig-align="center" fig-alt="Two by two design. Two tanks with many damselfly nymphs and two with few; within each pair, one tank has mostly Enallagma vesperum and the other mostly Enallagma ebrium. The symbol under each tank is the one used in the graphs: open square, open triangle, solid square, solid triangle."}
 
-- *Neutral expectation*: per capita rates respond to total abundance, not to relative abundance
+- *Neutral expectation*: per capita rates respond to **total**, not to **relative** abundance
 - *Niche expectation*: each species does better when it is rare
 
-**Result**: total abundance affected per capita growth and mortality; relative abundance did not.
-
-[Open symbols: high total abundance. Solid: low. Squares: *E. vesperum* more abundant. Triangles: *E. ebrium* more abundant.]{style="font-size:0.8em"}
+**Result**: only total abundance affected per capita growth and mortality.
 
 ::: {.credit .closed}
-Fig. 1 of [Siepielski et al. 2010](https://doi.org/10.1890/09-0609.1), *Ecology* 91:847–857. © Ecological Society of America, all rights reserved. Reproduced for teaching and commentary.
+Fig. 1 of [Siepielski et al. 2010](https://doi.org/10.1890/09-0609.1), *Ecology* 91:847–857. © Ecological Society of America, all rights reserved. Reproduced for teaching and commentary. Design redrawn; numbers of nymphs are schematic. Nymph: [Hester Weaving, PhyloPic](https://www.phylopic.org/images/a0a3e4a6-13c9-440f-bc85-39368020d6bc), CC0.
 :::
 :::
 ::::

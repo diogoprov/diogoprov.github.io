@@ -601,24 +601,22 @@ Figura de [Maurer et al. 2013](https://doi.org/10.1016/j.ecoinf.2012.06.003), *E
 :::
 ::::
 
-## Exemplo empírico: libélulas *Enallagma* {.fs-30}
+## Exemplo empírico: libélulas *Enallagma* {.fs-28}
 
 :::: {.columns}
-::: {.column width="36%"}
+::: {.column width="28%"}
 ![](../2018-neutral-theory/figs-third-party/siepielski-2010.png){height="560" fig-alt="Taxas per capita de mortalidade e crescimento de Enallagma ebrium contra as de E. vesperum em réplicas experimentais."}
 :::
-::: {.column width="64%"}
-Experimento que cruza a abundância **total** e a abundância **relativa** de *E. vesperum* e *E. ebrium*.
+::: {.column width="72%"}
+![](../2018-neutral-theory/figs/siepielski-design-pt.png){height="330" fig-align="center" fig-alt="Desenho dois por dois. Dois tanques com muitas ninfas de libélula e dois com poucas; em cada par, um tanque tem mais Enallagma vesperum e o outro mais Enallagma ebrium. O símbolo sob cada tanque é o usado nos gráficos: quadrado aberto, triângulo aberto, quadrado fechado, triângulo fechado."}
 
-- *Expectativa neutra*: as taxas *per capita* respondem à abundância total, mas não à relativa
-- *Expectativa de nicho*: cada espécie compete mais consigo mesma e vai melhor quando é rara
+- *Expectativa neutra*: as taxas *per capita* respondem à abundância **total**, não à **relativa**
+- *Expectativa de nicho*: cada espécie vai melhor quando é rara
 
-**Resultado**: efeito da abundância total nas taxas *per capita* de crescimento e mortalidade, mas não da abundância relativa.
-
-[Símbolos abertos: abundância total alta. Fechados: baixa. Quadrados: *E. vesperum* mais abundante. Triângulos: *E. ebrium* mais abundante.]{style="font-size:0.8em"}
+**Resultado**: só a abundância total afetou as duas taxas *per capita*.
 
 ::: {.credit .closed}
-Fig. 1 de [Siepielski et al. 2010](https://doi.org/10.1890/09-0609.1), *Ecology* 91:847–857. © Ecological Society of America, todos os direitos reservados. Reproduzida para ensino e comentário.
+Fig. 1 de [Siepielski et al. 2010](https://doi.org/10.1890/09-0609.1), *Ecology* 91:847–857. © Ecological Society of America, todos os direitos reservados. Reproduzida para ensino e comentário. Esquema refeito; números de ninfas ilustrativos.
 :::
 :::
 ::::
@@ -974,9 +972,10 @@ Do [PhyloPic](https://www.phylopic.org/), recoloridas; algumas foram giradas ou 
 - [*Anolis cybotes*](https://www.phylopic.org/images/e55d045c-2e2c-4f6e-86b6-161e3312446f), monatkat, CC0
 - [*Anolis barbouri*](https://www.phylopic.org/images/c42297a1-c360-466b-a67a-3f49e1e6897b), LO Frishkoff, CC0
 - [*Balanus*](https://www.phylopic.org/images/feaab8ab-b887-4875-801c-5c94c4b5da4b), Jimmy Bernot, CC0
-- [*Elgaria kingii*](https://www.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3), Jose Carlos Arenas-Monroy, CC0
+- [Coenagrionidae, ninfa](https://www.phylopic.org/images/a0a3e4a6-13c9-440f-bc85-39368020d6bc), Hester Weaving, CC0
 :::
 ::: {.column width="50%"}
+- [*Elgaria kingii*](https://www.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3), Jose Carlos Arenas-Monroy, CC0
 - [*Geospiza fuliginosa*](https://www.phylopic.org/images/970c0f11-50a7-44bf-a1cb-54ba9fd86c4c), Manabu Sakamoto, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 - [*Gryllus*](https://www.phylopic.org/images/b80d830b-155a-4ca5-9119-9a9fde019cc6), Thomas Hegna, domínio público
 - [Julida](https://www.phylopic.org/images/0950fc2a-77b5-481f-a9f8-44b98c6179e7), Gemma Martínez-Redondo, CC0
