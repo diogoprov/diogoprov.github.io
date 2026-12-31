@@ -25,7 +25,7 @@ format:
 
 ## About this version {.fs-36}
 
-This is the 2018 talk converted to Quarto. The argument and the literature are those of April 2018; wording was translated into English and corrected where needed, and successive builds of the same slide were merged.
+This is the 2018 talk converted to Quarto. The argument and the literature are those of April 2018; wording was translated into English and corrected where needed, and successive builds of the same slide were merged. In December 2026, the summary of Caswell (1976) was corrected and an addendum was added near the end.
 
 **Figures come in three kinds**, always identified in the credit line:
 
@@ -89,7 +89,7 @@ Redrawn after [HilleRisLambers et al. 2012](https://doi.org/10.1146/annurev-ecol
 
 They make analogies with, and use the mathematical apparatus of, the neutral models of molecular evolution developed in population genetics in the 1960s–1970s, mainly by Kimura and Crow.
 
-- **[Caswell 1976](https://doi.org/10.2307/1942257)**: models I, II and III, based on birth, death and immigration. Not contrasted with real-world patterns. Models II and III are similar to Hubbell's.
+- **[Caswell 1976](https://doi.org/10.2307/1942257)**: models I, II and III, based on birth, death and immigration. Compared with data on birds, fish, trees and insects: diversity was lower than neutral where interactions were expected to raise it most. Models II and III are similar to Hubbell's.
 - **[Bell 2001](https://doi.org/10.1126/science.293.5539.2413)**: focused on the size and internal structure of geographic ranges. Does not include speciation.
 - **Hubbell ([1979](https://doi.org/10.1126/science.203.4387.1299), [1997](https://doi.org/10.1007/s003380050237), [2001](https://doi.org/10.1515/9781400837526))**: the most mature and most discussed theory. It made people rethink the very nature of the niche concept.
 
@@ -611,7 +611,7 @@ An example: *Enallagma* damselflies.
 ![](figs-third-party/siepielski-2010.png){height="560" fig-alt="Per capita mortality and growth rates of Enallagma ebrium against those of E. vesperum in experimental replicates."}
 :::
 ::: {.column width="72%"}
-![](figs/siepielski-design.png){height="330" fig-align="center" fig-alt="Two by two design. Two tanks with many damselfly nymphs and two with few; within each pair, one tank has mostly Enallagma vesperum and the other mostly Enallagma ebrium. The symbol under each tank is the one used in the graphs: open square, open triangle, solid square, solid triangle."}
+![](figs/siepielski-design.png){height="330" fig-align="center" fig-alt="Two by two design. Two cages with 165 damselfly nymphs and two with 55; within each pair, one cage has 73% Enallagma vesperum and 27% Enallagma ebrium, and the other the reverse. Every cage has fish. The symbol under each cage is the one used in the graphs: open square, open triangle, solid square, solid triangle."}
 
 - *Neutral expectation*: per capita rates respond to **total**, not to **relative** abundance
 - *Niche expectation*: each species does better when it is rare
@@ -619,7 +619,7 @@ An example: *Enallagma* damselflies.
 **Result**: only total abundance affected per capita growth and mortality.
 
 ::: {.credit .closed}
-Fig. 1 of [Siepielski et al. 2010](https://doi.org/10.1890/09-0609.1), *Ecology* 91:847–857. © Ecological Society of America, all rights reserved. Reproduced for teaching and commentary. Design redrawn; numbers of nymphs are schematic. Nymph: [Hester Weaving, PhyloPic](https://www.phylopic.org/images/a0a3e4a6-13c9-440f-bc85-39368020d6bc), CC0.
+Fig. 1 of [Siepielski et al. 2010](https://doi.org/10.1890/09-0609.1), *Ecology* 91:847–857. © Ecological Society of America, all rights reserved. Reproduced for teaching and commentary. Design redrawn from their Methods: one silhouette = 5 nymphs. PhyloPic, CC0: [nymph](https://www.phylopic.org/images/a0a3e4a6-13c9-440f-bc85-39368020d6bc), Hester Weaving; [fish](https://www.phylopic.org/images/1882dc2b-97aa-41ed-aa1b-546e90609026), Carlos Cano-Barbacil.
 :::
 :::
 ::::
@@ -850,6 +850,16 @@ Redrawn after Fig. 2 of [Ohta 2002](https://doi.org/10.1073/pnas.252626899), wit
 - **[Zhou & Zhang 2008](https://doi.org/10.1890/06-1817.1)**, *A nearly neutral model of biodiversity*: slight differences in fecundity greatly reduce the time to extinction
 - **[He et al. 2012](https://doi.org/10.1093/jpe/rtr040)**, *Coexistence of nearly neutral species*: demographic trade-offs can increase coexistence time
 - **[Rosindell et al. 2015](https://doi.org/10.1111/ele.12430)**, *Unifying ecology and macroevolution with individual-based theory*: average fitness increases faster in larger communities, and the resulting phylogenies are more realistic
+
+## Addendum (2026): what the talk left out {#addendum .fs-30}
+
+All of these were already published in April 2018.
+
+- **A good fit to the SAD does not identify the process.** With high diversity, a strong niche model produces the same abundance distribution as the neutral model ([Chisholm & Pacala 2010](https://doi.org/10.1073/pnas.1009387107))
+- **The fit itself was disputed.** The lognormal did as well or better in several data sets ([McGill 2003](https://doi.org/10.1038/nature01583), [McGill et al. 2006](https://doi.org/10.1890/0012-9658(2006)87[1411:eeont]2.0.co;2)); [Volkov et al. 2003](https://doi.org/10.1038/nature01883) found the opposite for BCI
+- **Beta diversity was tested too.** Turnover of tropical trees matched the neutral model only at intermediate distances ([Condit et al. 2002](https://doi.org/10.1126/science.1066854)); similarity among coral communities was lower and more variable than it allows ([Dornelas et al. 2006](https://doi.org/10.1038/nature04534))
+- **Neutral is one of four views of metacommunities**, with patch dynamics, species sorting and mass effects ([Leibold et al. 2004](https://doi.org/10.1111/j.1461-0248.2004.00608.x))
+- **Its proponents replied to the critics.** Neutral theory is useful as a null hypothesis *or* as an approximation, but not as both at once ([Rosindell et al. 2012](https://doi.org/10.1016/j.tree.2012.01.004)); adding environmental stochasticity improves its dynamics ([Kalyuzhny et al. 2015](https://doi.org/10.1111/ele.12439))
 
 ## To watch {.fs-40 .airy}
 

@@ -441,16 +441,18 @@ save_fig("habitat-association-scale",
 
 # 1️⃣7️⃣ Damselfly experiment: total × relative abundance ----
 # =============================================================================
-# The 2 × 2 design of Siepielski et al. (2010), as read from the legend of their
-# Fig. 1. Numbers of nymphs are schematic (3:1 in every tank, three times as
-# many at high total abundance): they are not the densities used in the field.
-# Symbols are those of the published figure, so the drawing doubles as its key.
-n_high <- 12; n_low <- 4; share_common <- 3 / 4
-tank_w <- 1.75; tank_h <- 2.15; lid <- .2      # inches, = data units below
+# The 2 × 2 design of Siepielski et al. (2010), Methods: 55 or 165 nymphs per
+# cage, 73% : 27% of each species, fish predators in every cage. One silhouette
+# stands for 5 nymphs, which gives whole numbers: 11 = 8 + 3 and 33 = 24 + 9.
+# Symbols are those of their Fig. 1, so the drawing doubles as its key. Cage
+# proportions are not to scale (they were 1.2 m high and 0.6 m in diameter).
+per_icon <- 5; n_high <- 165 / per_icon; n_low <- 55 / per_icon; share_common <- .73
+tank_w <- 1.85; tank_h <- 2.2; lid <- .2      # inches, = data units below
 col_vesp <- dark; col_ebr <- rust
-nymph <- png::readPNG(file.path(dirname(out_dir), "silhouettes", "coenagrionidae-nymph.png"))[, , 4]
-draw_nymph <- function(x, y, col, rot, size = .56) {
-  img <- array(c(rep(col2rgb(col) / 255, each = length(nymph)), nymph), c(dim(nymph), 4))
+read_sil <- function(name) png::readPNG(file.path(dirname(out_dir), "silhouettes", paste0(name, ".png")))[, , 4]
+nymph <- read_sil("coenagrionidae-nymph"); fish <- read_sil("lepomis-gibbosus")
+draw_sil <- function(x, y, col, rot, size, a = nymph) {
+  img <- array(c(rep(col2rgb(col) / 255, each = length(a)), a), c(dim(a), 4))
   # Outer tree: ggplot overwrites the viewport of the grob it receives
   g <- grid::grobTree(grid::grobTree(grid::rasterGrob(img), vp = grid::viewport(angle = rot)))
   annotation_custom(g, x - size / 2, x + size / 2, y - size / 2, y + size / 2)
@@ -459,38 +461,42 @@ ellipse <- function(x, y, from = 0, to = 2 * pi) {
   a <- seq(from, to, length.out = 90)
   data.frame(x = x + tank_w / 2 * cos(a), y = y + lid * sin(a))
 }
+# Fixed grids, so that no two nymphs overlap; species are shuffled over them
+grid_high <- expand.grid(x = seq(-.75, .75, length.out = 7), y = seq(.12, 1.76, length.out = 5))[-c(1, 7), ]
+grid_low  <- rbind(expand.grid(x = c(-.6, -.2, .2, .6), y = c(.35, 1.6)), data.frame(x = c(-.4, 0, .4), y = .975))
 tank <- function(x, n, common, symbol) {
   body <- rbind(ellipse(x, 0, pi, 2 * pi), ellipse(x, tank_h, 0, pi))
-  n_common <- n * share_common
+  n_common <- round(n * share_common)
   cols <- if (common == "vesperum") c(col_vesp, col_ebr) else c(col_ebr, col_vesp)
-  # Fixed grid, so that no two nymphs overlap; species are shuffled over it
-  pos <- if (n == n_high) expand.grid(x = c(-.6, -.2, .2, .6), y = c(.27, .9, 1.53)) else
-    expand.grid(x = c(-.38, .38), y = c(.5, 1.35))
-  cols <- sample(rep(cols, c(n_common, n - n_common)))
+  pos <- if (n == n_high) grid_high else grid_low
+  stopifnot(nrow(pos) == n)
   c(list(geom_polygon(data = body, aes(x, y), fill = "#d3e6ee", colour = teal, linewidth = .8),
          geom_polygon(data = ellipse(x, tank_h), aes(x, y), fill = "#eef6f9", colour = teal, linewidth = .8),
-         annotate("point", x = x, y = -.45, shape = symbol, size = 5, stroke = 1.3, colour = ink, fill = ink)),
-    Map(draw_nymph, x + pos$x, pos$y, cols, runif(n, -28, 28)))
+         annotate("point", x = x - .62, y = -.46, shape = symbol, size = 5, stroke = 1.3, colour = ink, fill = ink),
+         annotate("text", x = x + c(-.02, .27, .56), y = -.46, label = c("73%", ":", "27%"), size = 5.6,
+                  fontface = "bold", colour = c(cols[1], ink, cols[2]))),
+    Map(draw_sil, x + pos$x, pos$y, sample(rep(cols, c(n_common, n - n_common))), runif(n, -28, 28), .4))
 }
-tank_x <- c(1, 2.95, 5.35, 7.3)
+tank_x <- c(1, 3.02, 5.38, 7.4)
 heading <- function(i, label) list(
-  annotate("text", x = mean(tank_x[i]), y = 2.78, label = label, fontface = "bold", colour = dark, size = 6.2),
-  annotate("segment", x = tank_x[i[1]] - tank_w / 2, xend = tank_x[i[2]] + tank_w / 2, y = 2.52, yend = 2.52, colour = dark, linewidth = .7))
-sp_key <- function(x, col, label) list(
-  draw_nymph(x, -.93, col, 90, .62),
-  annotate("text", x = x + .4, y = -.93, label = label, fontface = "italic", colour = col, size = 5.8, hjust = 0))
-design_fig <- function(file, high, low) {
+  annotate("text", x = mean(tank_x[i]), y = 2.84, label = label, fontface = "bold", colour = dark, size = 5.8),
+  annotate("segment", x = tank_x[i[1]] - tank_w / 2, xend = tank_x[i[2]] + tank_w / 2, y = 2.58, yend = 2.58, colour = dark, linewidth = .7))
+key <- function(x, col, label, a = nymph, rot = 90, face = "italic") list(
+  draw_sil(x, -.98, col, rot, .55, a),
+  annotate("text", x = x + .36, y = -.98, label = label, fontface = face, colour = col, size = 5.2, hjust = 0))
+design_fig <- function(file, high, low, predator) {
   set.seed(seed)   # same shuffle in both languages, whatever ran before
   save_fig(file,
     ggplot() +
       tank(tank_x[1], n_high, "vesperum", 0) + tank(tank_x[2], n_high, "ebrium", 2) +
       tank(tank_x[3], n_low, "vesperum", 15) + tank(tank_x[4], n_low, "ebrium", 17) +
       heading(1:2, high) + heading(3:4, low) +
-      sp_key(1.6, col_vesp, "Enallagma vesperum") + sp_key(5.1, col_ebr, "Enallagma ebrium") +
-      coord_equal(xlim = c(.05, 8.25), ylim = c(-1.2, 2.98), expand = FALSE) + theme_void(), 8.2, 4.18)
+      key(.4, col_vesp, "Enallagma vesperum") + key(3.2, col_ebr, "Enallagma ebrium") +
+      key(5.7, ink, predator, fish, 0, "plain") +
+      coord_equal(xlim = c(.03, 8.37), ylim = c(-1.22, 3.02), expand = FALSE) + theme_void(), 8.34, 4.24)
 }
-design_fig("siepielski-design", "High total abundance", "Low total abundance")
-design_fig("siepielski-design-pt", "Abundância total alta", "Abundância total baixa")   # used by ../nicho-teoria-neutra
+design_fig("siepielski-design", "High total: 165 per cage", "Low total: 55 per cage", "fish in every cage")
+design_fig("siepielski-design-pt", "Total alto: 165 por gaiola", "Total baixo: 55 por gaiola", "peixes em toda gaiola")   # used by ../nicho-teoria-neutra
 
 cat(format(Sys.time(), "%Y-%m-%d %H:%M:%S %Z", tz = "America/Campo_Grande"),
     "✅ BCI: J =", j_bci, "S =", length(bci_n), "| neutral mean S =", round(mean(colSums(sims)), 1), "\n")
