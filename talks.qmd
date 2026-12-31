@@ -155,8 +155,8 @@ back into one another, what eco-evolutionary dynamics are, and what it takes to
 let a metacommunity evolve.
 
 Shortened web version of the original deck. Figures from closed-licence sources
-were redrawn, except one, identified on its slide and not covered by the CC BY
-licence.
+were redrawn, except for one figure and one cartoon, identified on their slides
+and not covered by the CC BY licence.
 
 [{{< fa solid display >}} Open the slides](talks/2020-eco-evolutionary-dynamics/index.qmd){.btn .btn-outline-primary}
 &nbsp;
