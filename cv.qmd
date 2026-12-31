@@ -150,7 +150,7 @@ source("R/pubs.R")
 ::: {.cv-timeline}
 | **UFMS** *(undergrad)* | Biostatistics · Introductory statistics for biologists · General ecology · Ecology of interactions · Ecology of freshwater (lentic) communities · Urban ecology · History and philosophy of science · Introduction to R programming for biologists |
 |---|---|
-| **UFMS** *(grad)* | Introduction to R · Univariate data analysis (GLM/GLMM) · Multidimensional analyses · Phylogenetic comparative methods · History and philosophy of science · Field ecology |
+| **UFMS** *(grad)* | Introduction to R · Generalized linear models (GLM/GLMM) · Multidimensional analyses · Phylogenetic comparative methods · History and philosophy of science · Field ecology |
 | **Other institutions** *(grad)* | Biostatistics — UFSCar · Phenotypic evolution & phylogenetic comparative methods — UFSCar, UNESP, UNIFESP · Community ecology — UNESP · Ecological statistics with R — UNESP · Introduction to GLMMs with R — UFPE |
 :::
 
