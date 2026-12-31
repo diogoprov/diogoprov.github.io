@@ -24,7 +24,7 @@ $link-color-hover: $bsl-accent-dark;
 $selection-bg:     rgba(28, 110, 140, 0.25);
 
 $presentation-font-size-root:     32px;
-$presentation-line-height:        1.5;
+$presentation-line-height:        1.35;
 $presentation-heading-color:      $bsl-accent-dark;
 $presentation-heading-font-weight: 600;
 $presentation-h1-font-size:       1.9em;
@@ -84,7 +84,7 @@ $code-block-border-color: $bsl-border;
 .fonte a { color: $bsl-muted-escuro; text-decoration: underline; }
 
 // Tables
-.reveal table { font-size: 0.72em; }
+.reveal table { font-size: 0.86em; }
 .reveal table th { background: $bsl-bg-soft; color: $bsl-accent-dark; }
 
 // Figures and their credit line
@@ -100,13 +100,35 @@ $code-block-border-color: $bsl-border;
 // Third-party figure under all rights reserved: visibly set apart
 .closed { border-left: 3px solid #b5541c; padding-left: 0.6em; }
 
-.strike { text-decoration: line-through; color: $bsl-muted-escuro; }
+// The question is readable from the start; each click strikes one out
+.reveal .slides section .fragment.strike { opacity: 1; visibility: inherit; text-decoration: none; }
+.reveal .slides section .fragment.strike.visible { text-decoration: line-through; color: $bsl-muted-escuro; }
 
 .reveal .slide-number { background-color: transparent; color: $bsl-muted; }
 .reveal .footer { color: $bsl-muted; font-size: 0.5em; }
 
-// Quarto's default (0.7em) leaves these slides half empty
-.reveal section.smaller { font-size: 0.84em; }
-.reveal section.smaller .credit { font-size: 0.62em; }
+// Body text: each slide carries the largest class (fs-26 to fs-40, or fs-44 when sparse, in px on the
+// 1280 x 760 canvas) that fits it, so short slides do not end up half empty.
+// Headings and credit lines keep one size throughout the deck.
+@for $i from 13 through 22 {
+  .reveal .slides section.fs-#{$i * 2} { font-size: #{$i * 2}px; }
+}
+.reveal .slides section > h2 { font-size: 46px; line-height: 1.15; }
+.reveal .slides section .credit { font-size: 18px; }
+.reveal .slides section li { margin-bottom: 0.4em; }
+.reveal .slides section li li { margin-bottom: 0.2em; }
+// Slides with only a few lines: spread them out instead of leaving the bottom empty
+.reveal .slides section.airy {
+  > h2 { margin-bottom: 3.4rem; }
+  li { margin-bottom: 0.9em; }
+}
+.reveal .slides section.sparse > h2 { margin-bottom: 8rem; }
+.reveal .slides section p { margin-bottom: 0.55em; }
+.reveal .slides section .credit p, .reveal .slides section li > p { margin-bottom: 0; }
+.reveal .slides section.airy > p { margin-bottom: 1.1em; }
+// Text beside a figure sits at the figure's mid-height, not at the top
+.reveal .slides section .columns { display: flex; align-items: center; gap: 1.6rem; }
+.reveal .slides section .columns > .column { min-width: 0; }
+.reveal .slides section .columns img { max-width: 100%; }
 .reveal h1 { color: $bsl-accent-dark; }
 .reveal blockquote { color: $bsl-ink; border-left: 4px solid $bsl-accent; }

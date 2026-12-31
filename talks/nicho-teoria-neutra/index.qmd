@@ -21,7 +21,7 @@ format:
     footer: "[provetelab.org](https://provetelab.org/talks.html)"
 ---
 
-## Sobre esta versão {.smaller}
+## Sobre esta versão {.fs-30}
 
 Conversão para Quarto da apresentação original. O argumento e a literatura são os da época; o texto foi corrigido onde era necessário, e os slides que só revelavam o mesmo conteúdo aos poucos foram unidos.
 
@@ -33,12 +33,12 @@ Conversão para Quarto da apresentação original. O argumento e a literatura s�
 
 As figuras da parte sobre teoria neutra vêm da palestra [*The fundamentals of neutral theory*](../2018-neutral-theory/index.qmd) e têm rótulos em inglês.
 
-## Leituras introdutórias
+## Leituras introdutórias {.fs-40 .airy}
 
 - [De Marco Júnior 2006](https://doi.org/10.4257/oeco.2006.1001.08), *Um longo caminho até uma teoria unificada para a ecologia*, Oecologia Brasiliensis
 - [Cassemiro & Padial 2008](https://doi.org/10.4257/oeco.2009.1304.09), *Teoria neutra da biodiversidade e biogeografia: aspectos teóricos, impactos na literatura e perspectivas*, Oecologia Brasiliensis
 
-## Conteúdo
+## Conteúdo {.fs-40 .airy}
 
 1. Conceitos de comunidade, recursos e condições
 2. Aspectos da teoria moderna de coexistência
@@ -46,7 +46,7 @@ As figuras da parte sobre teoria neutra vêm da palestra [*The fundamentals of n
 4. Estrutura das teorias neutras: principais limitações e avanços
 5. Breve resumo das iniciativas para integrar as teorias do nicho e neutra
 
-## Ao fim, você deverá ter entendido {.smaller}
+## Ao fim, você deverá ter entendido {.fs-40}
 
 - Como teorias aparentemente díspares podem ser integradas sob um único arcabouço teórico
 - Como a teoria do nicho ecológico está relacionada à competição e à diversificação de espécies
@@ -56,13 +56,13 @@ As figuras da parte sobre teoria neutra vêm da palestra [*The fundamentals of n
 
 # Comunidade, recursos e condições {background-color="#f3eee3"}
 
-## O que é uma comunidade ecológica?
+## O que é uma comunidade ecológica? {.fs-44 .airy .sparse}
 
 ::: {.bsl-destaque}
 Conjunto de espécies que co-ocorrem num local e num período de tempo, potencialmente interagindo entre si (Begon et al. 2006).
 :::
 
-## Recurso e condição
+## Recurso e condição {.fs-40 .airy}
 
 Uma **condição** é um fator ambiental abiótico que influencia o funcionamento dos organismos.
 
@@ -78,7 +78,7 @@ Definições: Begon et al. 2006.
 
 # Teoria moderna de coexistência {background-color="#f3eee3"}
 
-## Um arcabouço teórico sintético {.smaller}
+## Um arcabouço teórico sintético {.fs-34}
 
 :::: {.columns}
 ::: {.column width="42%"}
@@ -99,11 +99,11 @@ Redesenhada (simulação de Lotka–Volterra) a partir da ideia de Levine & Hill
 :::
 ::::
 
-## Diferenças de nicho e de *fitness* {.smaller}
+## Diferenças de nicho e de *fitness* {.fs-40}
 
 :::: {.columns}
 ::: {.column width="52%"}
-![](../2018-neutral-theory/figs/coexistence-plane.png){height="520" fig-alt="Plano das diferenças estabilizadoras de nicho contra as diferenças relativas de fitness, dividido por uma diagonal em exclusão competitiva e coexistência; a neutralidade fica na origem."}
+![](../2018-neutral-theory/figs/coexistence-plane.png){height="585" fig-alt="Plano das diferenças estabilizadoras de nicho contra as diferenças relativas de fitness, dividido por uma diagonal em exclusão competitiva e coexistência; a neutralidade fica na origem."}
 :::
 ::: {.column width="48%"}
 Atributos das espécies, como profundidade da raiz e área foliar, colocam cada par de espécies em um ponto deste plano.
@@ -118,13 +118,13 @@ Redesenhada a partir de [HilleRisLambers et al. 2012](https://doi.org/10.1146/an
 
 # Mecanismo estabilizador: nicho {background-color="#f3eee3"}
 
-## Principais conceitos de nicho ecológico
+## Principais conceitos de nicho ecológico {.fs-44 .airy .sparse}
 
 - Grinnelliano
 - Eltoniano
 - Hutchinsoniano
 
-## Nicho grinnelliano {.smaller}
+## Nicho grinnelliano {.fs-38}
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -145,7 +145,7 @@ O nicho é uma propriedade do ambiente, e não das espécies.
 :::
 ::::
 
-## Nicho eltoniano {.smaller}
+## Nicho eltoniano {.fs-32}
 
 :::: {.columns}
 ::: {.column width="55%"}
@@ -167,7 +167,7 @@ O nicho é uma propriedade da comunidade biótica, e não das espécies.
 :::
 ::::
 
-## Experimentos de laboratório de Gause {.smaller}
+## Experimentos de laboratório de Gause {.fs-40}
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -188,11 +188,11 @@ Duas espécies com nichos iguais não podem coexistir indefinidamente.
 :::
 ::::
 
-## Nicho multidimensional: Hutchinson {.smaller}
+## Nicho multidimensional: Hutchinson {.fs-30}
 
 :::: {.columns}
 ::: {.column width="46%"}
-![](figs/nicho-hutchinson.png){height="490" fig-alt="Espaço com três gradientes ambientais; uma esfera delimita o nicho, com fitness alto no centro e baixo na periferia."}
+![](figs/nicho-hutchinson.png){height="515" fig-alt="Espaço com três gradientes ambientais; uma esfera delimita o nicho, com fitness alto no centro e baixo na periferia."}
 
 ::: {.credit}
 Redesenhada a partir do esquema em Pianka 2011, *Evolutionary Ecology*.
@@ -210,15 +210,15 @@ Espaço multidimensional de recursos e condições de que uma espécie precisa p
 :::
 ::::
 
-## Nicho fundamental e nicho realizado
+## Nicho fundamental e nicho realizado {.fs-44 .airy .sparse}
 
 **Nicho fundamental** (condições abióticas): o nicho na *ausência* de competidores e predadores.
 
 **Nicho realizado** (condições abióticas + interações): o nicho na *presença* de competidores e predadores, observado na natureza.
 
-## Por que os nichos das cracas são diferentes? {.smaller}
+## Por que os nichos das cracas são diferentes? {.fs-32}
 
-![](figs/cracas.png){fig-alt="Taxa de crescimento de Balanus e Chthamalus ao longo da zona entremarés: juntas ocupam zonas distintas; sozinhas, Chthamalus ocupa quase todo o gradiente; sem Balanus, Chthamalus se expande para a zona baixa."}
+![](figs/cracas.png){height="395" fig-alt="Taxa de crescimento de Balanus e Chthamalus ao longo da zona entremarés: juntas ocupam zonas distintas; sozinhas, Chthamalus ocupa quase todo o gradiente; sem Balanus, Chthamalus se expande para a zona baixa."}
 
 **Experimentos de remoção**: remove-se cada espécie e observa-se onde a outra cresce.
 
@@ -230,7 +230,7 @@ Redesenhada; costão e curvas esquemáticos. Experimento: [Connell 1961](https:/
 
 # Como medir o nicho? {background-color="#f3eee3"}
 
-## A "teoria do nicho" (1966–84)
+## A "teoria do nicho" (1966–84) {.fs-40}
 
 Modelos teóricos: quantas espécies podem coexistir, e quão similares elas podem ser? O principal mecanismo subjacente é a competição por recursos.
 
@@ -240,7 +240,7 @@ Basicamente, mediam-se:
 - **Sobreposição de nicho**: uso conjunto de recursos pelas espécies
 - **Partilha de nicho**: grau de diferenciação na utilização de recursos
 
-## Teoria do limite de similaridade {.smaller}
+## Teoria do limite de similaridade {.fs-40}
 
 :::: {.columns}
 ::: {.column width="64%"}
@@ -259,7 +259,7 @@ Desenho novo. Teoria: [MacArthur & Levins 1967](https://doi.org/10.1086/282505).
 :::
 ::::
 
-## Amplitude e sobreposição de nicho {.smaller}
+## Amplitude e sobreposição de nicho {.fs-36}
 
 **Amplitude**: mede o grau de especialização de uma espécie
 
@@ -271,12 +271,12 @@ Desenho novo. Teoria: [MacArthur & Levins 1967](https://doi.org/10.1086/282505).
 - Podem ser simétricas ou assimétricas (estas pressupõem hierarquia competitiva)
 - Uso comum para dieta, (micro-)hábitat e ocorrência temporal ([Schoener 1974](https://doi.org/10.1126/science.185.4145.27))
 
-## Se a sobreposição de nicho é alta, então existe competição?
+## Se a sobreposição de nicho é alta, então existe competição? {.fs-44 .airy .sparse}
 
 - A relação entre sobreposição e competição é complexa ([Holt 1987](https://doi.org/10.2307/3565696))
 - Para haver competição, o recurso tem que ser **limitante**
 
-## O valor do índice difere do acaso? Modelos nulos {.smaller}
+## O valor do índice difere do acaso? Modelos nulos {.fs-32}
 
 :::: {.columns}
 ::: {.column width="58%"}
@@ -293,7 +293,7 @@ Análise nova: 35 espécies de ácaros oribatídeos em 70 amostras (`vegan::mite
 :::
 ::::
 
-## Empacotamento de nicho {.smaller}
+## Empacotamento de nicho {.fs-36}
 
 ![](figs/empacotamento.png){height="430" fig-alt="Comunidade pobre com duas espécies de nicho amplo e comunidade rica com dez espécies de nicho estreito, em eixos de alimento e hábitat."}
 
@@ -303,7 +303,7 @@ Uma explicação para a diversidade: o aumento da especialização como maneira 
 Redesenhada a partir da ideia em MacArthur & Wilson 1967, *The Theory of Island Biogeography*.
 :::
 
-## Como acomodar mais espécies numa comunidade? {.smaller}
+## Como acomodar mais espécies numa comunidade? {.fs-40}
 
 :::: {.columns}
 ::: {.column width="62%"}
@@ -321,7 +321,7 @@ Redesenhada a partir do slide original.
 :::
 ::::
 
-## Deslocamento de caráter e radiação adaptativa {.smaller}
+## Deslocamento de caráter e radiação adaptativa {.fs-38}
 
 :::: {.columns}
 ::: {.column width="54%"}
@@ -338,11 +338,11 @@ Esquema novo, sem dados. A mesma silhueta (*G. fuliginosa*) representa as duas e
 :::
 ::::
 
-## Partilha de recursos {.smaller}
+## Partilha de recursos {.fs-38}
 
 :::: {.columns}
 ::: {.column width="56%"}
-![](figs/anolis.png){height="520" fig-alt="Árvore esquemática com a posição de seis ecomorfos de Anolis: copa, tronco-copa, galhos finos, tronco, tronco-solo e capim-arbusto."}
+![](figs/anolis.png){height="525" fig-alt="Árvore esquemática com a posição de seis ecomorfos de Anolis: copa, tronco-copa, galhos finos, tronco, tronco-solo e capim-arbusto."}
 :::
 ::: {.column width="44%"}
 Lagartos do gênero *Anolis* no Caribe: diferenças morfológicas permitem habitar estratos diferentes da vegetação.
@@ -355,9 +355,9 @@ Desenho novo; as silhuetas são ilustrativas, e só as de tronco–copa (*A. car
 :::
 ::::
 
-## Abundância de espécies: modelos de partilha de nicho {.smaller}
+## Abundância de espécies: modelos de partilha de nicho {.fs-38}
 
-![](figs/partilha-nicho.png){fig-alt="Abundância relativa média por posto em quatro modelos de partilha de nicho; a equitabilidade aumenta da preempção de dominância ao decaimento de dominância."}
+![](figs/partilha-nicho.png){height="390" fig-alt="Abundância relativa média por posto em quatro modelos de partilha de nicho; a equitabilidade aumenta da preempção de dominância ao decaimento de dominância."}
 
 O espaço total do nicho é dividido sucessivamente entre as espécies, e cada fração se traduz em abundância. Os modelos diferem em **qual fração** é dividida a cada passo. A equitabilidade aumenta da esquerda para a direita.
 
@@ -365,7 +365,7 @@ O espaço total do nicho é dividido sucessivamente entre as espécies, e cada f
 Redesenhada (simulação: média de 2.000 comunidades de 10 espécies por modelo). Modelos: [Tokeshi 1990](https://doi.org/10.2307/5036) e Tokeshi 1999, *Species Coexistence*.
 :::
 
-## O declínio do conceito de nicho (1981–2001) {.smaller}
+## O declínio do conceito de nicho (1981–2001) {.fs-34}
 
 :::: {.columns}
 ::: {.column width="52%"}
@@ -386,7 +386,7 @@ Figura de [Chase & Leibold 2003](https://doi.org/10.7208/chicago/9780226101811.0
 :::
 ::::
 
-## Resumo da 1ª parte: nicho
+## Resumo da 1ª parte: nicho {.fs-40 .airy}
 
 - Conceito-chave para entender a origem e a manutenção da diversidade de espécies
 - O nicho é a base da teoria da competição
@@ -395,7 +395,7 @@ Figura de [Chase & Leibold 2003](https://doi.org/10.7208/chicago/9780226101811.0
 
 # Mecanismos equalizadores: processos neutros {background-color="#f3eee3"}
 
-## Teorias neutras da biodiversidade {.smaller}
+## Teorias neutras da biodiversidade {.fs-40}
 
 Fazem analogias com os modelos neutros de evolução molecular da genética de populações (décadas de 1960 e 1970, principalmente por Kimura e Crow) e usam o seu aparato matemático.
 
@@ -403,7 +403,7 @@ Fazem analogias com os modelos neutros de evolução molecular da genética de p
 - **[Bell 2001](https://doi.org/10.1126/science.293.5539.2413)**: focado em padrões de tamanho e estrutura interna das áreas de distribuição. Não inclui especiação
 - **Hubbell ([1979](https://doi.org/10.1126/science.203.4387.1299), [1997](https://doi.org/10.1007/s003380050237), [2001](https://doi.org/10.1515/9781400837526))**: a teoria mais completa e mais discutida; fez com que se repensassem a teoria e o conceito de nicho
 
-## Uma breve história
+## Uma breve história {.fs-40}
 
 ![](figs/linha-do-tempo.png){fig-alt="Linha do tempo: formulação de Caswell 1976 ao livro de Hubbell em 2001, período de crítica de 2001 a 2006 e período de síntese a partir de 2006."}
 
@@ -411,7 +411,7 @@ Fazem analogias com os modelos neutros de evolução molecular da genética de p
 Redesenhada a partir do slide original.
 :::
 
-## Pressupostos da teoria neutra
+## Pressupostos da teoria neutra {.fs-40 .airy}
 
 ::: {.incremental}
 - O espaço é um recurso limitado e a comunidade é saturada: a abundância total é constante (tamanho da comunidade fixo)
@@ -420,7 +420,7 @@ Redesenhada a partir do slide original.
 - As taxas de mortalidade são constantes e fixas
 :::
 
-## Por que uma teoria *unificada*?
+## Por que uma teoria *unificada*? {.fs-40 .airy}
 
 Usa os mesmos parâmetros para predizer e derivar padrões:
 
@@ -430,7 +430,7 @@ Usa os mesmos parâmetros para predizer e derivar padrões:
 - Padrões macroecológicos de diversidade
 - Formato de filogenias
 
-## Dinâmica da metacomunidade sob deriva
+## Dinâmica da metacomunidade sob deriva {.fs-40}
 
 $$\theta = 2 J_M \nu$$
 
@@ -438,7 +438,7 @@ $$\theta = 2 J_M \nu$$
 - $J_M$: tamanho da metacomunidade
 - $\nu$: taxa de especiação *per capita*
 
-## Deriva ecológica: comunidade local {.smaller}
+## Deriva ecológica: comunidade local {.fs-38}
 
 ![](../2018-neutral-theory/figs/drift-local.png){fig-alt="Quatro grades de indivíduos coloridos: comunidade saturada, uma morte ao acaso e reposição por nascimento local ou por imigrante."}
 
@@ -448,7 +448,7 @@ Repete-se até o equilíbrio. Análogo a um processo de Moran ([1958](https://do
 Redesenhada; compare com o esquema de [Rosindell et al. 2011](https://doi.org/10.1016/j.tree.2011.03.024).
 :::
 
-## Deriva ecológica: metacomunidade {.smaller}
+## Deriva ecológica: metacomunidade {.fs-40}
 
 ![](../2018-neutral-theory/figs/drift-metacommunity.png){fig-alt="Quatro grades de indivíduos coloridos: metacomunidade saturada, uma morte ao acaso e reposição por nascimento ou por indivíduo de uma espécie nova."}
 
@@ -458,7 +458,7 @@ Análogo à teoria do equilíbrio da biogeografia de ilhas (MacArthur & Wilson 1
 Redesenhada; compare com o esquema de [Rosindell et al. 2011](https://doi.org/10.1016/j.tree.2011.03.024).
 :::
 
-## Genética de populações e macroecologia neutra {.smaller}
+## Genética de populações e macroecologia neutra {.fs-36}
 
 | | Genética de populações | Macroecologia |
 |---|---|---|
@@ -474,7 +474,7 @@ Redesenhada; compare com o esquema de [Rosindell et al. 2011](https://doi.org/10
 Adaptada da Tabela 1 de [Hu et al. 2006](https://doi.org/10.1111/j.2006.0030-1299.14837.x), *Oikos*.
 :::
 
-## θ define a forma da distribuição de abundância {.smaller}
+## θ define a forma da distribuição de abundância {.fs-38}
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -495,7 +495,7 @@ Redesenhada (amostras da distribuição de Ewens). Compare com a Fig. 5.2 de [Hu
 :::
 ::::
 
-## Duas fórmulas de amostragem {.smaller}
+## Duas fórmulas de amostragem {.fs-40}
 
 **Ewens ([1972](https://doi.org/10.1016/0040-5809(72)90035-4))**: amostragem de alelos que sofrem mutações neutras
 
@@ -503,9 +503,12 @@ $$\Pr(a_1,\dots,a_n;\theta)=\frac{n!}{\theta(\theta+1)\cdots(\theta+n-1)}\prod_{
 
 **Hubbell**: abundância de espécies na metacomunidade
 
-$$\Pr\{n_1^{t+1},n_2^{t+1},\dots,x_1,x_2,\dots \mid n_1^{t},n_2^{t},\dots\}=\frac{J_M!}{\prod_i n_i^{t+1}!\,\prod_k x_k!}\prod_i\left[\frac{n_i^{t}(1-\nu)}{J_M}\right]^{n_i^{t+1}}\cdot\prod_k \nu^{x_k}$$
+$$\begin{aligned}
+\Pr\{n_1^{t+1},n_2^{t+1},\dots,x_1,x_2,\dots \mid n_1^{t},n_2^{t},\dots\} &= \\
+\frac{J_M!}{\prod_i n_i^{t+1}!\,\prod_k x_k!}\prod_i\left[\frac{n_i^{t}(1-\nu)}{J_M}\right]^{n_i^{t+1}} &\cdot\prod_k \nu^{x_k}
+\end{aligned}$$
 
-## Incluindo limitação de dispersão
+## Incluindo limitação de dispersão {.fs-40}
 
 [Etienne & Alonso 2005](https://doi.org/10.1111/j.1461-0248.2005.00817.x), *A dispersal-limited sampling theory for species and alleles*, derivam a distribuição de abundância de uma amostra local em quatro casos:
 
@@ -518,7 +521,7 @@ $$\Pr\{n_1^{t+1},n_2^{t+1},\dots,x_1,x_2,\dots \mid n_1^{t},n_2^{t},\dots\}=\fra
 Resumo da Tabela 1 do artigo; veja as expressões completas na fonte.
 :::
 
-## Teoria neutra e a abundância das espécies raras {.smaller}
+## Teoria neutra e a abundância das espécies raras {.fs-40}
 
 :::: {.columns}
 ::: {.column width="62%"}
@@ -535,17 +538,17 @@ Redesenhada com o censo de 1982 de BCI (árvores ≥ 10 cm de DAP; 21.457 árvor
 :::
 ::::
 
-## Relação espécie–área {.smaller}
+## Relação espécie–área {.fs-36}
 
 :::: {.columns}
-::: {.column width="55%"}
+::: {.column width="47%"}
 ![](../2018-neutral-theory/figs/species-individual.png){fig-alt="Número esperado de espécies contra número de indivíduos amostrados, em escalas logarítmicas, para theta de 0,1, 1, 10 e 100."}
 
 ::: {.credit}
 Redesenhada (calculada pela fórmula). Compare com a Fig. 6.5 de [Hubbell 2001](https://doi.org/10.1515/9781400837526).
 :::
 :::
-::: {.column width="45%"}
+::: {.column width="53%"}
 Fórmula de amostragem:
 
 $$E\{S\mid\theta,J\}=\frac{\theta}{\theta}+\frac{\theta}{\theta+1}+\cdots+\frac{\theta}{\theta+J-1}$$
@@ -556,7 +559,7 @@ $$E\{S\mid\theta,\rho,A\}=\sum_{i=1}^{\rho A}\frac{\theta}{\theta+i-1}$$
 :::
 ::::
 
-## O tamanho da comunidade determina a importância da deriva... {.smaller}
+## O tamanho da comunidade determina a importância da deriva... {.fs-30}
 
 ![](../2018-neutral-theory/figs/drift-community-size.png){height="440" fig-alt="Dez trajetórias simuladas da frequência de uma espécie sob deriva. Com 500 indivíduos nenhuma se fixa até o tempo 100; com 50, todas se fixam."}
 
@@ -566,7 +569,7 @@ Comunidades maiores, menor efeito da deriva; comunidades menores, maior efeito. 
 Redesenhada (processo de Moran, 10 réplicas cada). Compare com as simulações de [Vellend 2010](https://doi.org/10.1086/652373).
 :::
 
-## ... e também o tempo para que uma espécie domine {.smaller}
+## ... e também o tempo para que uma espécie domine {.fs-40}
 
 :::: {.columns}
 ::: {.column width="62%"}
@@ -583,11 +586,11 @@ O mesmo acontece com alelos sob deriva genética: eventualmente, somente um é f
 :::
 ::::
 
-## Como medir o tamanho da metacomunidade na prática? {.smaller}
+## Como medir o tamanho da metacomunidade na prática? {.fs-40}
 
 :::: {.columns}
 ::: {.column width="60%"}
-![](../2018-neutral-theory/figs-third-party/maurer-2013.png){height="480" fig-alt="Similaridade com a metacomunidade e número de comunidades locais contra a distância geográfica; a similaridade tem um pico perto de 1000 km."}
+![](../2018-neutral-theory/figs-third-party/maurer-2013.png){height="585" fig-alt="Similaridade com a metacomunidade e número de comunidades locais contra a distância geográfica; a similaridade tem um pico perto de 1000 km."}
 :::
 ::: {.column width="40%"}
 Extensão da metacomunidade estimada a partir de abundâncias, variação ambiental e relações filogenéticas no espaço geográfico.
@@ -598,7 +601,7 @@ Figura de [Maurer et al. 2013](https://doi.org/10.1016/j.ecoinf.2012.06.003), *E
 :::
 ::::
 
-## Exemplo empírico: libélulas *Enallagma* {.smaller}
+## Exemplo empírico: libélulas *Enallagma* {.fs-30}
 
 :::: {.columns}
 ::: {.column width="36%"}
@@ -620,17 +623,17 @@ Fig. 1 de [Siepielski et al. 2010](https://doi.org/10.1890/09-0609.1), *Ecology*
 :::
 ::::
 
-## Filogenias sob neutralidade {.smaller}
+## Filogenias sob neutralidade {.fs-32}
 
 :::: {.columns}
-::: {.column width="44%"}
-![](../2018-neutral-theory/figs/neutral-phylogeny.png){height="440" fig-alt="Filogenia neutra simulada em que a maioria das ramificações se concentra perto do presente."}
+::: {.column width="37%"}
+![](../2018-neutral-theory/figs/neutral-phylogeny.png){height="395" fig-alt="Filogenia neutra simulada em que a maioria das ramificações se concentra perto do presente."}
 
 ::: {.credit}
 Redesenhada (simulação por coalescência, mutação pontual, *θ* = 100). Compare com a Fig. 8.9 de [Hubbell 2001](https://doi.org/10.1515/9781400837526).
 :::
 :::
-::: {.column width="56%"}
+::: {.column width="63%"}
 Tempo esperado para a extinção de uma espécie com $N_i$ indivíduos:
 
 $$\Omega(N_i)=\sum_{k=1}^{N_i-1}k\frac{\binom{J_M}{k}}{\binom{J_M-2}{k-1}}+N_i\left[\sum_{k=N_i}^{J_M-1}\frac{\binom{J_M}{k}}{\binom{J_M-2}{k-1}}+\frac{1}{\nu}\right]$$
@@ -643,7 +646,7 @@ $$\Omega(1)\cong\sum_{k=1}^{J_M-1}\frac{\binom{J_M}{k}}{\binom{J_M-2}{k-1}}$$
 :::
 ::::
 
-## A teoria neutra captura a simetria das filogenias... {.smaller}
+## A teoria neutra captura a simetria das filogenias... {.fs-40}
 
 :::: {.columns}
 ::: {.column width="55%"}
@@ -660,26 +663,21 @@ Redesenhada a partir do esquema de [Chamberlain et al. 2012](https://doi.org/10.
 :::
 ::::
 
-## ... mas não o tempo da diversificação {.smaller}
+## ... mas não o tempo da diversificação {.fs-38}
 
-:::: {.columns}
-::: {.column width="55%"}
-![](../2018-neutral-theory/figs/tree-tempo.png){fig-alt="Duas árvores de quatro terminais: uma com ramificação antiga e gama negativo, outra com ramificação recente e gama positivo."}
-:::
-::: {.column width="45%"}
+![](../2018-neutral-theory/figs/tree-tempo.png){height="440" fig-alt="Duas árvores de quatro terminais: uma com ramificação antiga e gama negativo, outra com ramificação recente e gama positivo."}
+
 Os modelos neutros não reproduzem a distribuição dos eventos de ramificação ao longo do tempo (*tempo*).
 
 ::: {.credit}
 Redesenhada a partir do esquema de [Chamberlain et al. 2012](https://doi.org/10.1111/j.1461-0248.2012.01776.x). Resultado: [Davies et al. 2011](https://doi.org/10.1111/j.1558-5646.2011.01265.x).
 :::
-:::
-::::
 
-## Padrões espaciais de riqueza {.smaller}
+## Padrões espaciais de riqueza {.fs-40}
 
 :::: {.columns}
 ::: {.column width="58%"}
-![](../2018-neutral-theory/figs-third-party/rangel-2005.png){height="500" fig-alt="Quatro mapas simulados de riqueza; o de menor distância de migração tem um pico no centro."}
+![](../2018-neutral-theory/figs-third-party/rangel-2005.png){height="585" fig-alt="Quatro mapas simulados de riqueza; o de menor distância de migração tem um pico no centro."}
 :::
 ::: {.column width="42%"}
 A teoria neutra prediz um padrão espacial de riqueza que se assemelha ao **efeito do domínio médio**, quando a distância de migração é curta (a).
@@ -692,7 +690,7 @@ Fig. 2 de [Rangel & Diniz-Filho 2005](https://doi.org/10.1111/j.1461-0248.2005.0
 
 # Limitações da teoria neutra {background-color="#f3eee3"}
 
-## Principais deficiências {.smaller}
+## Principais deficiências {.fs-30}
 
 - **Foco em processos equalizadores**, que não são capazes de estabilizar uma comunidade no longo prazo: se as abundâncias seguem um *random walk*, a comunidade acaba dominada por uma só espécie ([Clark 2012](https://doi.org/10.1016/j.tree.2012.02.001))
 - **Espécies raras se extinguem** no longo prazo, um possível problema de conservação, mas essa probabilidade decresce com o tamanho da metacomunidade
@@ -702,7 +700,7 @@ Fig. 2 de [Rangel & Diniz-Filho 2005](https://doi.org/10.1111/j.1461-0248.2005.0
     - Incorporar outros modos de especiação poderia resolver isso (Rosindell et al. [2010](https://doi.org/10.1111/j.1461-0248.2010.01463.x), [2011](https://doi.org/10.1016/j.tree.2011.03.024))
 - **Pressuposto de equivalência funcional** contestado ([Purves & Turnbull 2010](https://doi.org/10.1111/j.1365-2656.2010.01738.x), [Chase 2005](https://doi.org/10.1111/j.0269-8463.2005.00937.x), [Ricklefs 2006](https://doi.org/10.1890/0012-9658(2006)87[1424:tuntob]2.0.co;2))
 
-## Similaridade auto-organizada {.smaller}
+## Similaridade auto-organizada {.fs-40}
 
 :::: {.columns}
 ::: {.column width="34%"}
@@ -719,11 +717,11 @@ Figura de [Scheffer & van Nes 2006](https://doi.org/10.1073/pnas.0508024103), *P
 :::
 ::::
 
-## Fim de jogo para o jogo de soma zero? {.smaller}
+## Fim de jogo para o jogo de soma zero? {.fs-40}
 
 :::: {.columns}
 ::: {.column width="58%"}
-![](../2018-neutral-theory/figs-third-party/houlahan-2007.png){height="470" fig-alt="Proporção de unidades amostrais com covariância negativa contra a escala espacial em nove conjuntos de dados; a maioria dos valores fica abaixo de 0,5."}
+![](../2018-neutral-theory/figs-third-party/houlahan-2007.png){height="560" fig-alt="Proporção de unidades amostrais com covariância negativa contra a escala espacial em nove conjuntos de dados; a maioria dos valores fica abaixo de 0,5."}
 :::
 ::: {.column width="42%"}
 *Compensatory dynamics are rare in natural ecological communities*
@@ -736,7 +734,7 @@ Figura de [Houlahan et al. 2007](https://doi.org/10.1073/pnas.0603798104), *PNAS
 :::
 ::::
 
-## Comunidades são saturadas?
+## Comunidades são saturadas? {.fs-40 .airy}
 
 [Loreau 2000](https://doi.org/10.1046/j.1461-0248.2000.00127.x), *Ecology Letters*:
 
@@ -744,11 +742,11 @@ Figura de [Houlahan et al. 2007](https://doi.org/10.1073/pnas.0603798104), *PNAS
 
 A saturação ainda pode ocorrer por limitações físicas. Mudar a escala da comunidade local muda o balanço entre as diversidades α e β.
 
-## A resposta depende do método {.smaller}
+## A resposta depende do método {.fs-40}
 
 :::: {.columns}
 ::: {.column width="58%"}
-![](../2018-neutral-theory/figs/local-regional.png){height="500" fig-alt="Curvas esperadas de riqueza local e regional. Método tradicional: 79 comunidades insaturadas e 34 saturadas. Log-ratio: 60 insaturadas e 53 saturadas."}
+![](../2018-neutral-theory/figs/local-regional.png){height="524" fig-alt="Curvas esperadas de riqueza local e regional. Método tradicional: 79 comunidades insaturadas e 34 saturadas. Log-ratio: 60 insaturadas e 53 saturadas."}
 :::
 ::: {.column width="42%"}
 A riqueza local está relacionada à riqueza regional?
@@ -761,7 +759,7 @@ Redesenhada com as contagens de [Gonçalves-Souza et al. 2013](https://doi.org/1
 :::
 ::::
 
-## Resumo da 2ª parte: teoria neutra {.smaller}
+## Resumo da 2ª parte: teoria neutra {.fs-40}
 
 - Teoria unificada que tenta descrever vários padrões ecológicos com poucos parâmetros
 - Pressupõe equivalência funcional e saturação de comunidades
@@ -771,7 +769,7 @@ Redesenhada com as contagens de [Gonçalves-Souza et al. 2013](https://doi.org/1
 
 # Integrando nicho e neutralidade {background-color="#f3eee3"}
 
-## Um fim para o debate?
+## Um fim para o debate? {.fs-40 .airy}
 
 Diferentes abordagens integradoras:
 
@@ -779,15 +777,15 @@ Diferentes abordagens integradoras:
 - Modelos matemáticos com parâmetros que, quando alterados (*tuning*), geram comunidades baseadas no nicho ou neutras
 - Exploração de padrões sob nova perspectiva
 
-## Arcabouço sintético {.smaller}
+## Arcabouço sintético {.fs-40}
 
-![](../2018-neutral-theory/figs/four-processes.png){height="470" fig-alt="Seleção, deriva, dispersão e especiação entram na montagem de comunidades, da qual emergem sete padrões ecológicos."}
+![](../2018-neutral-theory/figs/four-processes.png){height="530" fig-alt="Seleção, deriva, dispersão e especiação entram na montagem de comunidades, da qual emergem sete padrões ecológicos."}
 
 ::: {.credit}
 Redesenhada a partir do arcabouço de [Vellend 2010](https://doi.org/10.1086/652373), *Q. Rev. Biol.*; o slide original usava a Fig. 1.5 de um livro-texto de *Community Ecology* (© 2012 Sinauer).
 :::
 
-## Extremos de um gradiente
+## Extremos de um gradiente {.fs-40 .airy}
 
 Nicho e neutro são extremos de um gradiente de processos de coexistência:
 
@@ -795,7 +793,7 @@ Nicho e neutro são extremos de um gradiente de processos de coexistência:
 - [Leibold & McPeek 2006](https://doi.org/10.1890/0012-9658(2006)87[1399:cotnan]2.0.co;2), *Coexistence of the niche and neutral perspectives in community ecology*
 - [Adler et al. 2007](https://doi.org/10.1111/j.1461-0248.2006.00996.x), *A niche for neutrality*
 
-## O Santo Graal da ecologia: uma nova teoria sintética da biodiversidade
+## O Santo Graal da ecologia: uma nova teoria sintética da biodiversidade {.fs-44 .airy .sparse}
 
 ::: {.bsl-destaque}
 É necessária uma nova teoria de dinâmica de comunidades que integre estocasticidade ambiental e forças estabilizadoras fracas.
@@ -805,13 +803,13 @@ Nicho e neutro são extremos de um gradiente de processos de coexistência:
 [Kalyuzhny et al. 2014](https://doi.org/10.1086/677930), *Niche versus neutrality: a dynamical analysis*, *American Naturalist*.
 :::
 
-## Modelos que combinam nicho e deriva {.smaller}
+## Modelos que combinam nicho e deriva {.fs-40}
 
 - **[Noble & Fagan 2015](https://doi.org/10.1007/s12080-014-0240-x)**, *A niche remedy for the dynamical problems of neutral theory*: combinam seleção, deriva, especiação e dispersão. Forças estabilizadoras de nicho podem corrigir a previsão de espécies com duração curta demais e idade longa demais
 - **[Bewick et al. 2015](https://doi.org/10.1007/s12080-014-0227-7)**, *A stochastic biodiversity model with overlapping niche structure*: modelos com nichos sobrepostos podem se comportar de forma muito parecida com modelos neutros
 - **[Haegeman & Loreau 2011](https://doi.org/10.1016/j.jtbi.2010.10.006)**, *A mathematical synthesis of niche and neutral theories in community ecology*: modelo de Lotka–Volterra com estocasticidade demográfica e imigração
 
-## A transição entre os regimes {.smaller}
+## A transição entre os regimes {.fs-40}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -828,7 +826,7 @@ Figura de [Fisher & Mehta 2014](https://doi.org/10.1073/pnas.1405637111), *PNAS*
 :::
 ::::
 
-## Teoria estocástica do nicho {.smaller}
+## Teoria estocástica do nicho {.fs-40}
 
 ![](../2018-neutral-theory/figs-third-party/tilman-2004.jpg){height="400" fig-alt="Recurso disponível e probabilidade de invasão ao longo de um eixo de temperatura em comunidades de riqueza crescente."}
 
@@ -838,9 +836,9 @@ Combina *trade-offs* de competição (regra do R*) e estocasticidade demográfic
 Figura de [Tilman 2004](https://doi.org/10.1073/pnas.0403458101), *PNAS* 101:10854–10861. © National Academy of Sciences, USA. Uso educacional não comercial, com citação completa.
 :::
 
-## Explorando padrões: autocorrelação espacial {.smaller}
+## Explorando padrões: autocorrelação espacial {.fs-38}
 
-![](../2018-neutral-theory/figs/autocorrelation-protocol.png){fig-alt="Duas análises paralelas, das abundâncias observadas e das preditas por um modelo espacial; em cada uma, as correlações entre espécies são comparadas com as distâncias entre correlogramas por um teste de Mantel."}
+![](../2018-neutral-theory/figs/autocorrelation-protocol.png){height="320" fig-alt="Duas análises paralelas, das abundâncias observadas e das preditas por um modelo espacial; em cada uma, as correlações entre espécies são comparadas com as distâncias entre correlogramas por um teste de Mantel."}
 
 Protocolo que ajuda a separar a dinâmica neutra de fatores ambientais ausentes da análise e espacialmente estruturados.
 
@@ -850,7 +848,7 @@ Protocolo que ajuda a separar a dinâmica neutra de fatores ambientais ausentes 
 Redesenhada a partir do protocolo de [Diniz-Filho et al. 2012](https://doi.org/10.1111/j.1600-0706.2011.19563.x), *Oikos*.
 :::
 
-## A escala espacial pode resolver o debate {.smaller}
+## A escala espacial pode resolver o debate {.fs-40}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -871,7 +869,7 @@ Fig. 1 de [Chase 2014](https://doi.org/10.1111/jvs.12159), *J. Veg. Sci.* 25:319
 
 Mais local, mais neutro; mais regional, mais nicho (filtros ambientais e *species sorting*).
 
-## Estamos fazendo as perguntas erradas!
+## Estamos fazendo as perguntas erradas! {.fs-44 .airy .sparse}
 
 ::: {.fragment .strike}
 Qual é o melhor ajuste para os dados: teoria neutra ou nicho?
@@ -885,11 +883,11 @@ Qual a importância relativa de processos neutros e baseados no nicho?
 Como processos neutros e baseados no nicho **interagem** com a escala espacial?
 :::
 
-## A extensão da amostragem determina o padrão inferido {.smaller}
+## A extensão da amostragem determina o padrão inferido {.fs-40}
 
 :::: {.columns}
 ::: {.column width="58%"}
-![](../2018-neutral-theory/figs-third-party/leibold-chase-2018.png){height="540" fig-alt="Diagrama ternário da variação explicada por ambiente, espaço e resíduos; poças e florestas bolivianas mudam de posição conforme a extensão amostrada."}
+![](../2018-neutral-theory/figs-third-party/leibold-chase-2018.png){height="585" fig-alt="Diagrama ternário da variação explicada por ambiente, espaço e resíduos; poças e florestas bolivianas mudam de posição conforme a extensão amostrada."}
 :::
 ::: {.column width="42%"}
 O grau de heterogeneidade amostrado muda o papel inferido do ambiente: compare *all ponds* com *fishless ponds*, ou as florestas bolivianas com e sem as terras altas.
@@ -902,7 +900,7 @@ Cf. Capítulo 4 de [Leibold & Chase 2018](https://doi.org/10.1515/9781400889068)
 
 # Futuro: integração das abordagens {background-color="#f3eee3"}
 
-## O que aprender com a biologia evolutiva?
+## O que aprender com a biologia evolutiva? {.fs-40 .airy}
 
 O que a história do pensamento evolutivo (neutralistas vs. selecionistas) ensina sobre a integração entre nicho e neutro?
 
@@ -912,7 +910,7 @@ O que a história do pensamento evolutivo (neutralistas vs. selecionistas) ensin
 [Wagner 2008](https://doi.org/10.1038/nrg2473), *Nature Reviews Genetics*.
 :::
 
-## Neutralistas vs. selecionistas {.smaller}
+## Neutralistas vs. selecionistas {.fs-38}
 
 :::: {.columns}
 ::: {.column width="64%"}
@@ -935,20 +933,20 @@ O **tamanho da população** define a proporção de mutações neutras
 :::
 ::::
 
-## Modelos quase neutros em ecologia {.smaller}
+## Modelos quase neutros em ecologia {.fs-44 .airy .sparse}
 
 - **[Zhou & Zhang 2008](https://doi.org/10.1890/06-1817.1)**, *A nearly neutral model of biodiversity*
 - **[He et al. 2012](https://doi.org/10.1093/jpe/rtr040)**, *Coexistence of nearly neutral species*
 - **[Rosindell et al. 2015](https://doi.org/10.1111/ele.12430)**, *Unifying ecology and macroevolution with individual-based theory*
 
-## Para discutir
+## Para discutir {.fs-40}
 
 1. Qual o principal pressuposto da teoria neutra em relação às taxas demográficas?
 2. Quais as principais maneiras de medir o nicho?
 3. Como o tamanho da comunidade pode determinar a predominância da deriva ecológica? Explique o processo subjacente fazendo um paralelo com a genética de populações.
 4. Proponha um experimento simples para testar a influência de processos neutros e baseados no nicho em uma comunidade.
 
-## Para ler e assistir {.smaller}
+## Para ler e assistir {.fs-34}
 
 **Livros-texto**: Mittelbach, *Community Ecology*; Morin, *Community Ecology*; Begon, Townsend & Harper, *Ecologia: de indivíduos a ecossistemas*; Ricklefs, *A Economia da Natureza*
 
@@ -961,7 +959,7 @@ O **tamanho da população** define a proporção de mutações neutras
 - James Rosindell, [A Nearly Neutral Theory of Ecology and Macroevolution](https://www.youtube.com/watch?v=dnFGCQJBkU0) (Evolution 2014)
 - MIT OpenCourseWare, [The Neutral Theory of Ecology](https://www.youtube.com/watch?v=m41DWardioc)
 
-## Créditos das silhuetas {.smaller}
+## Créditos das silhuetas {.fs-36}
 
 Do [PhyloPic](https://www.phylopic.org/), recoloridas; algumas foram giradas ou espelhadas. A exceção é *Chthamalus stellatus*, traçada para esta palestra a partir de [foto de Borja Fierro-Leva](https://www.inaturalist.org/observations/351104758) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
