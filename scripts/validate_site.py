@@ -49,6 +49,9 @@ def check_pages(output):
     errors = []
     pages = {}
     for path in sorted(output.rglob("*.html")):
+        # Vendored library files (e.g. reveal.js speaker view), not site pages.
+        if path.relative_to(output).parts[0] == "site_libs":
+            continue
         page = Page()
         try:
             page.feed(path.read_text(encoding="utf-8"))

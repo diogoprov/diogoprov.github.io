@@ -50,6 +50,12 @@ class SiteChecks(unittest.TestCase):
         self.assertTrue(any("missing page title" in x for x in errors))
         self.assertTrue(any("missing viewport" in x for x in errors))
 
+    def test_vendored_library_pages_are_ignored(self):
+        vendored = self.output / "site_libs/revealjs/plugin/notes/speaker-view.html"
+        vendored.parent.mkdir(parents=True)
+        vendored.write_text("<html><body>Speaker view</body></html>")
+        self.assertEqual(validator.check_pages(self.output), [])
+
     def make_cv_manifest(self):
         inputs = ["cv.qmd", "data/publications.yml", "R/pubs.R", "R/metrics.R",
                   "assets/metrics.yml", "assets/styles/cv.css", "styles.css",

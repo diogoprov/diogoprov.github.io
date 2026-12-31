@@ -1,0 +1,864 @@
+---
+title: "The fundamentals of neutral theory and the evolution of ecologically equivalent species"
+author: "Diogo B. Provete"
+institute: "Workshop of Community Ecology, 1st edition · UNESP/IBILCE, São José do Rio Preto"
+date: "2018-04-11"
+date-format: "D MMMM YYYY"
+lang: en
+description-meta: "Slides of a talk on Hubbell's neutral theory, its critics, and the evolution of ecologically equivalent species. Diogo B. Provete, Workshop of Community Ecology, 2018."
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    slide-number: c/t
+    navigation-mode: linear
+    hash: true
+    history: true
+    center-title-slide: true
+    transition: fade
+    transition-speed: fast
+    width: 1280
+    height: 760
+    margin: 0.06
+    link-external-newwindow: true
+    footer: "[provetelab.org](https://provetelab.org/talks.html)"
+---
+
+## About this version {.smaller}
+
+This is the 2018 talk converted to Quarto. The argument and the literature are those of April 2018; wording was translated into English and corrected where needed, and successive builds of the same slide were merged.
+
+**Figures come in three kinds**, always identified in the credit line:
+
+- **Redrawn**: simulated, computed or drawn anew by the author to replace figures from closed-licence sources ([R code](figures.R)). Shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), like the text.
+- **Open or reusable with citation**: shown as published, under the terms stated below each one.
+- **All rights reserved** (orange bar): reproduced for teaching and commentary only, with full attribution. They are **not** covered by the CC BY licence of this deck; to reuse them, ask the publisher.
+
+## Outline
+
+1. A quick review of Chesson's modern coexistence theory
+2. A short history of neutral theories in ecology
+3. **Thesis**: fundamentals, assumptions and predictions of Hubbell's neutral theory
+4. **Antithesis**: main criticisms
+5. **Synthesis**: pathways to a new synthetic theory of biodiversity
+    - How could ecologically equivalent species come to be?
+    - What can we learn from the neutralist–selectionist debate in evolutionary genetics?
+
+# Coexistence and neutrality {background-color="#f3eee3"}
+
+## Modern coexistence theory {.smaller}
+
+:::: {.columns}
+::: {.column width="42%"}
+**Stabilizing mechanisms** (niche differences): each species limits itself more than it limits others. They promote coexistence.
+
+**Equalizing mechanisms**: reduce the average fitness differences that drive competitive exclusion.
+
+::: {.bsl-destaque}
+Coexistence is stable when niche differences outweigh fitness differences.
+:::
+:::
+::: {.column width="58%"}
+![](figs/coexistence-dynamics.png){fig-alt="Two simulated panels. Without a niche difference the superior competitor excludes the inferior one; with a niche difference both persist."}
+
+::: {.credit}
+Redrawn (Lotka–Volterra simulation) from the idea in Levine & HilleRisLambers 2010, *Nature Education Knowledge*. Theory: [Chesson 2000](https://doi.org/10.1146/annurev.ecolsys.31.1.343).
+:::
+:::
+::::
+
+## Niche and fitness differences {.smaller}
+
+:::: {.columns}
+::: {.column width="52%"}
+![](figs/coexistence-plane.png){height="520" fig-alt="Plane of stabilizing niche differences against relative fitness differences, split by a diagonal into competitive exclusion above and coexistence below; neutrality sits at the origin."}
+:::
+::: {.column width="48%"}
+Species traits, such as root depth and leaf area, place each pair of species somewhere on this plane.
+
+The same trait can contribute to niche differences, to fitness differences, or to both.
+
+**Neutrality** is the special case at the origin: no niche differences and no fitness differences.
+
+::: {.credit}
+Redrawn after [HilleRisLambers et al. 2012](https://doi.org/10.1146/annurev-ecolsys-110411-160411).
+:::
+:::
+::::
+
+## Neutral theories of biodiversity {.smaller}
+
+They make analogies with, and use the mathematical apparatus of, the neutral models of molecular evolution developed in population genetics in the 1960s–1970s, mainly by Kimura and Crow.
+
+- **[Caswell 1976](https://doi.org/10.2307/1942257)**: models I, II and III, based on birth, death and immigration. Not contrasted with real-world patterns. Models II and III are similar to Hubbell's.
+- **[Bell 2001](https://doi.org/10.1126/science.293.5539.2413)**: focused on the size and internal structure of geographic ranges. Does not include speciation.
+- **Hubbell ([1979](https://doi.org/10.1126/science.203.4387.1299), [1997](https://doi.org/10.1007/s003380050237), [2001](https://doi.org/10.1515/9781400837526))**: the most mature and most discussed theory. It made people rethink the very nature of the niche concept.
+
+## A short history
+
+![](figs/timeline.png){fig-alt="Timeline from 1976 to 2018: thesis from Caswell 1976 to Hubbell's book in 2001, antithesis from 2001 to 2006, synthesis from 2006."}
+
+::: {.credit}
+Redrawn from the original slide.
+:::
+
+# Thesis {background-color="#f3eee3"}
+
+## Assumptions of neutral theory
+
+::: {.incremental}
+- Space is a limited resource and the community is saturated: total abundance is constant (community size is fixed)
+- Zero-sum game: compensatory dynamics at the community level
+- All individuals have equal demographic rates (*demographic equivalence*): the same per capita probability of birth, death and dispersal
+- Mortality rates are constant and fixed
+:::
+
+## But why a *unified* theory?
+
+The same set of parameters predicts several patterns:
+
+- Species abundance distribution (SAD)
+- Species–area relationship (SAR)
+- Community assembly
+- Macroecological diversity patterns
+- Shape of phylogenies
+
+## Metacommunity dynamics under drift
+
+$$\theta = 2 J_M \nu$$
+
+- $\theta$: **fundamental biodiversity number**. Controls not only richness at equilibrium, but also the SAD at the metacommunity scale. Equivalent to the $\theta$ of population genetics, which measures genetic diversity
+- $J_M$: metacommunity size
+- $\nu$: per capita speciation rate
+
+## Ecological drift: local community {.smaller}
+
+![](figs/drift-local.png){fig-alt="Four lattices of coloured individuals: a saturated community, one random death, and replacement either by a local birth or by an immigrant."}
+
+Repeated until equilibrium. Analogous to a Moran process ([1958](https://doi.org/10.1017/s0305004100033193)), which describes how one of two alleles comes to dominate a population of fixed size.
+
+::: {.credit}
+Redrawn; compare the scheme in [Rosindell et al. 2011](https://doi.org/10.1016/j.tree.2011.03.024).
+:::
+
+## Ecological drift: metacommunity {.smaller}
+
+![](figs/drift-metacommunity.png){fig-alt="Four lattices of coloured individuals: a saturated metacommunity, one random death, and replacement either by a birth or by an individual of a new species."}
+
+Analogous to the Equilibrium Theory of Island Biogeography (MacArthur & Wilson 1967), plus speciation.
+
+::: {.credit}
+Redrawn; compare the scheme in [Rosindell et al. 2011](https://doi.org/10.1016/j.tree.2011.03.024).
+:::
+
+## Population genetics and neutral macroecology {.smaller}
+
+| | Population genetics | Macroecology |
+|---|---|---|
+| **Operational unit** | Population | Metacommunity |
+| Subdivision | Subpopulations | Local communities |
+| Focal unit | Gene | Species |
+| Observed data | Allele frequency | Species abundance |
+| **What neutral means** | Selection coefficient ≈ 0, or < 1/2*N*~e~ | Individuals have equal vital rates |
+| **Driving forces** | Genetic drift (1/2*N*~e~), mutation, gene flow | Ecological drift (1/*J*~M~ or 1/*J*~L~), speciation, dispersal |
+| **Parameters** | *θ* = 4*N*~e~*ν*; migrants *N*~e~*m* | *θ* = 2*J*~M~*ν* or 2*J*~L~*ν*; migrants *J*~L~*m* |
+
+::: {.credit}
+Adapted from Table 1 of [Hu et al. 2006](https://doi.org/10.1111/j.2006.0030-1299.14837.x), *Oikos*.
+:::
+
+## θ sets the shape of the abundance distribution {.smaller}
+
+:::: {.columns}
+::: {.column width="60%"}
+![](figs/theta-rank-abundance.png){fig-alt="Expected species abundance against rank on a log scale for theta of 0.1, 1, 3 and 10; the curves become flatter as theta grows."}
+:::
+::: {.column width="40%"}
+Small $\theta$: nearly geometric, strong dominance.
+
+Large $\theta$: closer to a lognormal.
+
+$\theta \to \infty$: every individual is a different species.
+
+The theory predicts the large number of rare species.
+
+::: {.credit}
+Redrawn (samples from the Ewens distribution). Compare Fig. 5.2 of [Hubbell 2001](https://doi.org/10.1515/9781400837526).
+:::
+:::
+::::
+
+## Two sampling formulas {.smaller}
+
+**Ewens ([1972](https://doi.org/10.1016/0040-5809(72)90035-4))**: sampling of neutral alleles
+
+$$\Pr(a_1,\dots,a_n;\theta)=\frac{n!}{\theta(\theta+1)\cdots(\theta+n-1)}\prod_{j=1}^{n}\frac{\theta^{a_j}}{j^{a_j}\,a_j!}$$
+
+**Hubbell**: species abundance in the metacommunity
+
+$$\Pr\{n_1^{t+1},n_2^{t+1},\dots,x_1,x_2,\dots \mid n_1^{t},n_2^{t},\dots\}=\frac{J_M!}{\prod_i n_i^{t+1}!\,\prod_k x_k!}\prod_i\left[\frac{n_i^{t}(1-\nu)}{J_M}\right]^{n_i^{t+1}}\cdot\prod_k \nu^{x_k}$$
+
+## Adding dispersal limitation
+
+[Etienne & Alonso 2005](https://doi.org/10.1111/j.1461-0248.2005.00817.x), *A dispersal-limited sampling theory for species and alleles*, derive the abundance distribution of a local sample in four cases:
+
+| | Metacommunity approaching infinite size | Metacommunity of limited size |
+|---|---|---|
+| **Without** dispersal limitation (*m* = 1) | binomial sampling | hypergeometric sampling |
+| **With** dispersal limitation (*m* < 1) | dispersal-limited binomial | dispersal-limited hypergeometric |
+
+::: {.credit}
+Summary of their Table 1; see the paper for the full expressions.
+:::
+
+## Neutral theory and the abundance of rare species {.smaller}
+
+:::: {.columns}
+::: {.column width="62%"}
+![](figs/bci-abundance.png){fig-alt="Histogram of tree species by abundance class on Barro Colorado Island with the lognormal and neutral expectations; the neutral curve is closer to the observed number of singletons."}
+:::
+::: {.column width="38%"}
+The zero-sum multinomial fits species abundances better than the lognormal **in some communities**.
+
+It predicts more of the rarest species than the lognormal does.
+
+::: {.credit}
+Redrawn from the 1982 BCI census (trees ≥ 10 cm dbh, 21,457 trees, 225 species; `vegan::BCI`). Neutral: mean ± 1 SD of 100 simulated samples with the *θ* and *m* given by [Hubbell 2001](https://doi.org/10.1515/9781400837526), Fig. 5.7, not re-fitted here. Lognormal: `vegan::prestonfit`.
+:::
+:::
+::::
+
+## Species–area relationship {.smaller}
+
+:::: {.columns}
+::: {.column width="55%"}
+![](figs/species-individual.png){fig-alt="Expected number of species against number of individuals sampled, both on log scales, for theta of 0.1, 1, 10 and 100."}
+
+::: {.credit}
+Redrawn (computed from the formula). Compare Fig. 6.5 of [Hubbell 2001](https://doi.org/10.1515/9781400837526).
+:::
+:::
+::: {.column width="45%"}
+Sampling formula:
+
+$$E\{S\mid\theta,J\}=\frac{\theta}{\theta}+\frac{\theta}{\theta+1}+\cdots+\frac{\theta}{\theta+J-1}$$
+
+With density $\rho$ and area $A$, so that $J=\rho A$, it becomes a species–area relationship:
+
+$$E\{S\mid\theta,\rho,A\}=\sum_{i=1}^{\rho A}\frac{\theta}{\theta+i-1}$$
+:::
+::::
+
+## Community size determines the importance of drift {.smaller}
+
+![](figs/drift-community-size.png){height="440" fig-alt="Ten simulated trajectories of the frequency of a species under drift. With 500 individuals none is fixed by time 100; with 50 individuals all are fixed."}
+
+Larger communities, weaker drift; smaller communities, stronger drift. The same is expected of genes in populations under genetic drift.
+
+::: {.credit}
+Redrawn (Moran process, 10 runs each). Compare the drift simulations in [Vellend 2010](https://doi.org/10.1086/652373).
+:::
+
+## ... and the time for a species to dominate {.smaller}
+
+:::: {.columns}
+::: {.column width="62%"}
+![](figs/time-to-fixation.png){fig-alt="Mean number of deaths until extinction or complete dominance against initial population size, for communities of 4 to 128 individuals; longest at half the community size."}
+
+::: {.credit}
+Redrawn (exact solution of the birth–death chain, without immigration). Compare Fig. 4.2 of [Hubbell 2001](https://doi.org/10.1515/9781400837526).
+:::
+:::
+::: {.column width="38%"}
+Looks familiar?
+
+The same happens with alleles under genetic drift: eventually, only one is fixed in the population.
+:::
+::::
+
+## How do we measure metacommunity size in practice? {.smaller}
+
+:::: {.columns}
+::: {.column width="60%"}
+![](figs-third-party/maurer-2013.png){height="480" fig-alt="Similarity with the metacommunity and number of local communities against geographic distance; similarity peaks near 1000 km."}
+:::
+::: {.column width="40%"}
+Metacommunity extent estimated from species abundances, environmental variation and phylogenetic relationships across space.
+
+::: {.credit .closed}
+Figure from [Maurer et al. 2013](https://doi.org/10.1016/j.ecoinf.2012.06.003), *Ecological Informatics* 13:114–122. © Elsevier, all rights reserved. Reproduced for teaching and commentary.
+:::
+:::
+::::
+
+## Phylogenies under neutrality {.smaller}
+
+:::: {.columns}
+::: {.column width="44%"}
+![](figs/neutral-phylogeny.png){height="440" fig-alt="Simulated neutral phylogeny in which most branching events are concentrated near the present."}
+
+::: {.credit}
+Redrawn (coalescent simulation, point mutation, *θ* = 100). Compare Fig. 8.9 of [Hubbell 2001](https://doi.org/10.1515/9781400837526).
+:::
+:::
+::: {.column width="56%"}
+Expected time to extinction of a species with $N_i$ individuals:
+
+$$\Omega(N_i)=\sum_{k=1}^{N_i-1}k\frac{\binom{J_M}{k}}{\binom{J_M-2}{k-1}}+N_i\left[\sum_{k=N_i}^{J_M-1}\frac{\binom{J_M}{k}}{\binom{J_M-2}{k-1}}+\frac{1}{\nu}\right]$$
+
+Mean duration of a species:
+
+$$\Omega(1)\cong\sum_{k=1}^{J_M-1}\frac{\binom{J_M}{k}}{\binom{J_M-2}{k-1}}$$
+
+**Pattern recovered: speciation near the present.**
+:::
+::::
+
+## Neutral theory captures the shape of phylogenies... {.smaller}
+
+:::: {.columns}
+::: {.column width="55%"}
+![](figs/tree-balance.png){fig-alt="A balanced and an unbalanced four-tip tree."}
+:::
+::: {.column width="45%"}
+Neutral models yield tree topologies whose imbalance resembles that of real phylogenies.
+
+In general, metacommunities with **more uneven** abundances produce **more imbalanced** phylogenies.
+
+::: {.credit}
+Redrawn after the scheme in [Chamberlain et al. 2012](https://doi.org/10.1111/j.1461-0248.2012.01776.x). Result: [Davies et al. 2011](https://doi.org/10.1111/j.1558-5646.2011.01265.x).
+:::
+:::
+::::
+
+## ... but not the tempo of diversification {.smaller}
+
+:::: {.columns}
+::: {.column width="55%"}
+![](figs/tree-tempo.png){fig-alt="Two four-tip trees, one with early branching and negative gamma, one with recent branching and positive gamma."}
+:::
+::: {.column width="45%"}
+Neutral models fail to reproduce how branching events are distributed through time.
+
+::: {.credit}
+Redrawn after the scheme in [Chamberlain et al. 2012](https://doi.org/10.1111/j.1461-0248.2012.01776.x). Result: [Davies et al. 2011](https://doi.org/10.1111/j.1558-5646.2011.01265.x).
+:::
+:::
+::::
+
+## Spatial patterns of richness {.smaller}
+
+:::: {.columns}
+::: {.column width="58%"}
+![](figs-third-party/rangel-2005.png){height="500" fig-alt="Four simulated maps of species richness; the map with the shortest migration distance shows a peak in the centre."}
+:::
+::: {.column width="42%"}
+Neutral theory predicts a spatial pattern of species richness similar to the **mid-domain effect**, when migration distance is short (a).
+
+Migration distance increases from (a) to (d).
+
+::: {.credit .closed}
+Fig. 2 of [Rangel & Diniz-Filho 2005](https://doi.org/10.1111/j.1461-0248.2005.00786.x), *Ecology Letters* 8:783–790. © Blackwell/CNRS, all rights reserved. Reproduced for teaching and commentary.
+:::
+:::
+::::
+
+# Antithesis {background-color="#f3eee3"}
+
+## Main deficiencies {.smaller}
+
+- **Only equalizing processes**, which cannot stabilize a community in the long term: abundances follow a random walk, and communities end up dominated by a single species ([Clark 2012](https://doi.org/10.1016/j.tree.2012.02.001))
+- **Rare species go extinct** in the long term, a possible conservation issue, although this probability decreases with community size
+- **Inconsistent species ages** under drift
+    - Common tropical trees would be older than the angiosperms ([Nee 2005](https://doi.org/10.1111/j.0269-8463.2005.00922.x))
+    - The extinction of abundant species (insects and tropical trees) would take longer than the age of the Earth ([Lande et al. 2003](https://doi.org/10.1093/acprof:oso/9780198525257.001.0001))
+    - Other speciation modes could solve this (Rosindell et al. [2010](https://doi.org/10.1111/j.1461-0248.2010.01463.x), [2011](https://doi.org/10.1016/j.tree.2011.03.024))
+- **Functional equivalence** is a contested assumption ([Purves & Turnbull 2010](https://doi.org/10.1111/j.1365-2656.2010.01738.x), [Chase 2005](https://doi.org/10.1111/j.0269-8463.2005.00937.x), [Ricklefs 2006](https://doi.org/10.1890/0012-9658(2006)87[1424:tuntob]2.0.co;2))
+
+## Endgame for the zero-sum game, maybe? {.smaller}
+
+:::: {.columns}
+::: {.column width="58%"}
+![](figs-third-party/houlahan-2007.png){height="470" fig-alt="Proportion of sampling units with negative covariance against spatial scale for nine data sets; most values are below 0.5."}
+:::
+::: {.column width="42%"}
+*Compensatory dynamics are rare in natural ecological communities*
+
+41 data sets of plants and animals, testing year-to-year variation (2 to 30 years).
+
+::: {.credit}
+Figure from [Houlahan et al. 2007](https://doi.org/10.1073/pnas.0603798104), *PNAS* 104:3273–3277. © National Academy of Sciences, USA. Noncommercial, educational use with full citation.
+:::
+:::
+::::
+
+## Not so fast
+
+- [Gonzalez & Loreau 2009](https://doi.org/10.1146/annurev.ecolsys.39.110707.173349), *The causes and consequences of compensatory dynamics in ecological communities*: bring evidence for the pervasiveness of compensatory dynamics in several systems and spatial scales
+- [Loreau & de Mazancourt 2008](https://doi.org/10.1086/589746), *Species synchrony and its drivers*: relax Hubbell's assumption of fixed community size
+
+## Are communities saturated?
+
+[Loreau 2000](https://doi.org/10.1046/j.1461-0248.2000.00127.x), *Ecology Letters*:
+
+> "there are no theoretical grounds for the belief that species interactions set an absolute upper limit to diversity"
+
+Saturation may still occur because of physical limitations. Changing the scale of the local community changes the balance between α and β diversity.
+
+## The answer depends on the method {.smaller}
+
+:::: {.columns}
+::: {.column width="58%"}
+![](figs/local-regional.png){height="500" fig-alt="Expected local-regional richness curves. Traditional method: 79 communities unsaturated, 34 saturated. Log-ratio method: 60 unsaturated, 53 saturated."}
+:::
+::: {.column width="42%"}
+Is local richness related to regional richness?
+
+The traditional method classifies about 70% of communities as unsaturated; the log-ratio method, about half.
+
+::: {.credit}
+Redrawn with the counts of [Gonçalves-Souza et al. 2013](https://doi.org/10.1111/j.1600-0706.2013.00305.x), *Oikos*.
+:::
+:::
+::::
+
+## Summary so far {.smaller}
+
+- A unified theory that tries to describe several ecological patterns with a few parameters
+- Assumes functional equivalence and saturation of communities
+- Scale determines the importance of drift
+- The temporal aspect of drift does not correspond to natural patterns, even when the mode of speciation changes
+- Incorporates only one class of process (equalizing), so it cannot explain species coexistence alone
+
+::: {.bsl-destaque}
+Hubbell's rationale makes a lot of sense: if we can explain nature with a simple model, do we still need a complex one?
+:::
+
+# Synthesis {background-color="#f3eee3"}
+
+## Synthesis: outline
+
+- Evolution of ecologically equivalent species
+- Roads to synthesis: do they all lead to Rome?
+
+## Emergent neutrality
+
+How did ecologically equivalent species come to be?
+
+- Early theoretical models (Hubbell 2005, 2006)
+- Two recent models (Scheffer & van Nes 2006, Sakavara et al. 2018)
+- Empirical examples with *Enallagma* damselflies, phytoplankton and diving beetles
+
+## Functional equivalence as a hypothesis
+
+[Hubbell 2005](https://doi.org/10.1111/j.0269-8463.2005.00965.x), *Neutral theory in community ecology and the hypothesis of functional equivalence*
+
+Originally, neutral theory assumed functional equivalence at the level of the entire community (a single trophic level), but maybe it applies only to functional groups.
+
+## Functional equivalence can evolve {.smaller}
+
+![](figs/selection-gradients.png){height="400" fig-alt="Species-poor community: two species always push each other in opposite directions. Species-rich community: selection directions are scattered."}
+
+Functional equivalence could arise in species-rich, dispersal-limited communities of trees. Diffuse competition could lead to trait convergence, an effect stronger in species-rich communities: the **stochastic dilution effect**.
+
+::: {.credit}
+Redrawn after the idea in [Hubbell 2006](https://doi.org/10.1890/0012-9658(2006)87[1387:ntateo]2.0.co;2), *Ecology*.
+:::
+
+## Self-organized similarity {.smaller}
+
+:::: {.columns}
+::: {.column width="34%"}
+![](figs-third-party/scheffer-2006-fig-a.png){height="560" fig-alt="Simulated species converging into four clumps along a niche axis through time, and histograms of the resulting number of species."}
+:::
+::: {.column width="66%"}
+- Clusters of similar species may arise as a consequence of competition
+- To coexist, species have to be either **sufficiently similar** or **sufficiently different** (attraction or repulsion along the niche axis)
+
+::: {.credit}
+Figure from [Scheffer & van Nes 2006](https://doi.org/10.1073/pnas.0508024103), *PNAS* 103:6230–6235. © National Academy of Sciences, USA. Noncommercial, educational use with full citation.
+:::
+:::
+::::
+
+## Clumps in nature? {.smaller}
+
+:::: {.columns}
+::: {.column width="34%"}
+![](figs-third-party/scheffer-2006-fig-b.png){height="590" fig-alt="Histograms of body size for aquatic beetles, phytoplankton and prairie birds, each with several peaks."}
+:::
+::: {.column width="66%"}
+Species of birds, aquatic beetles and phytoplankton seem to be arranged in clusters along trait axes that represent gradients of resource use.
+
+::: {.credit}
+Figure from [Scheffer & van Nes 2006](https://doi.org/10.1073/pnas.0508024103), *PNAS* 103:6230–6235. © National Academy of Sciences, USA. Noncommercial, educational use with full citation.
+:::
+:::
+::::
+
+## Lumpy coexistence in fluctuating environments {.smaller}
+
+:::: {.columns}
+::: {.column width="32%"}
+![](figs-third-party/sakavara-2018-fig2.jpg){height="590" fig-alt="Persistence of species along a trait axis over resource cycles, for periods of 15, 180 and 360 days; surviving species form clumps."}
+:::
+::: {.column width="68%"}
+A model with fluctuating concentrations of essential, limiting resources produces clusters of species with similar fitness, narrowly arranged along a trait axis.
+
+![](figs-third-party/sakavara-2018-fig1.png){height="290" fig-alt="Resource ratio diagram for two species and the trade-off between R-star values for two resources."}
+
+::: {.credit}
+Figs. 1 and 2 of [Sakavara et al. 2018](https://doi.org/10.1073/pnas.1705944115), *PNAS* 115:738–743, unmodified. [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+:::
+:::
+::::
+
+## Emergent neutrality in phytoplankton {.smaller}
+
+:::: {.columns}
+::: {.column width="28%"}
+![](figs-third-party/segura-2011-data.png){height="480" fig-alt="Observed biovolume and richness of phytoplankton along the axis of cell volume."}
+
+Real data
+:::
+::: {.column width="38%"}
+![](figs-third-party/segura-2011-model.png){height="380" fig-alt="Simulated fraction of biovolume and entropy along the axis of cell volume."}
+
+Simulation, Lotka–Volterra model
+:::
+::: {.column width="34%"}
+Clusters of species with equal (and high) fitness.
+
+Coexistence is possible because there is no strong competitive hierarchy.
+
+::: {.credit .closed}
+Figures from [Segura et al. 2011](https://doi.org/10.1098/rspb.2010.2464), *Proc. R. Soc. B* 278:2355–2361. © The Royal Society, all rights reserved. Reproduced for teaching and commentary.
+:::
+:::
+::::
+
+## Functionally redundant beetles {.smaller}
+
+:::: {.columns}
+::: {.column width="34%"}
+![](figs-third-party/scheffer-2015-fig3.png){height="560" fig-alt="Distributions of body length ratios in diving beetles, for locally co-occurring pairs and for global size modes."}
+:::
+::: {.column width="66%"}
+Diving beetles that co-occur tend to be either very similar in size or to differ by regular ratios.
+
+![](figs-third-party/scheffer-2015-fig4-excerpt.jpg){fig-alt="Photographs of small, medium and large blind diving beetles from three Australian aquifers."}
+
+Isolated aquifers in Australia repeatedly evolved one small, one medium and one large species.
+
+::: {.credit}
+Fig. 3 and an excerpt of Fig. 4 (three aquifers) of [Scheffer et al. 2015](https://doi.org/10.1371/journal.pone.0137974), *PLOS ONE* 10:e0137974. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+# Reconciling niche and neutrality {background-color="#f3eee3"}
+
+## A happy ending to the debate?
+
+Different pathways to integration:
+
+- New synthetic frameworks for community ecology
+- Mathematical models with tuning parameters, in which communities are driven by neutral or niche processes depending on the parameters
+- "Pattern-first" approaches under a new perspective
+
+## A synthetic framework {.smaller}
+
+![](figs/four-processes.png){height="470" fig-alt="Selection, drift, dispersal and speciation enter community assembly, from which seven ecological patterns emerge."}
+
+::: {.credit}
+Redrawn after the framework of [Vellend 2010](https://doi.org/10.1086/652373), *Q. Rev. Biol.*, and [2016](https://doi.org/10.1515/9781400883790), *The Theory of Ecological Communities*; the original slide used Fig. 1.5 of a *Community Ecology* textbook (© 2012 Sinauer).
+:::
+
+## Two ends of a gradient
+
+Niche and neutral are nothing but the ends of a gradient of coexistence processes:
+
+- [Gravel et al. 2006](https://doi.org/10.1111/j.1461-0248.2006.00884.x), *Reconciling niche and neutrality: the continuum hypothesis*
+- [Leibold & McPeek 2006](https://doi.org/10.1890/0012-9658(2006)87[1399:cotnan]2.0.co;2), *Coexistence of the niche and neutral perspectives in community ecology*
+- [Adler et al. 2007](https://doi.org/10.1111/j.1461-0248.2006.00996.x), *A niche for neutrality*
+
+## Species do not behave equally in communities
+
+Some species may be neutral, while others may be tightly regulated by niche-based processes.
+
+::: {.bsl-destaque}
+Is a community a single, cohesive entity?
+:::
+
+## Four kinds of species in communities
+
+- **Coexisting species**: satisfy the invasibility criterion
+- **Neutral species**: ecologically identical (mostly differ only in reproductive traits)
+- **Walking dead**: on the verge of extinction, with negative population growth
+- **Sink species**: local population maintained by immigration from other sources (not coexisting)
+
+::: {.credit}
+[McPeek 2017](https://doi.org/10.1086/691101), *American Naturalist*, and McPeek 2017, *Evolutionary Community Ecology*, Princeton University Press.
+:::
+
+## It's not an "either-or" question!
+
+Demographic stochasticity is more likely to be important in *groups of closely related species*, or in those belonging to the *same functional group*.
+
+An example: *Enallagma* damselflies.
+
+## Have you seen a neutral species hanging around? {.smaller}
+
+:::: {.columns}
+::: {.column width="36%"}
+![](figs-third-party/siepielski-2010.png){height="560" fig-alt="Per capita mortality and growth rates of Enallagma ebrium against those of E. vesperum in experimental replicates."}
+:::
+::: {.column width="64%"}
+Field experiment crossing **total** abundance (high or low) and **relative** abundance of *E. vesperum* and *E. ebrium*.
+
+- *Neutral expectation*: per capita rates respond to total abundance, not to relative abundance
+- *Niche expectation*: each species does better when it is rare
+
+**Result**: total abundance affected per capita growth and mortality; relative abundance did not.
+
+[Open symbols: high total abundance. Solid: low. Squares: *E. vesperum* more abundant. Triangles: *E. ebrium* more abundant.]{style="font-size:0.8em"}
+
+::: {.credit .closed}
+Fig. 1 of [Siepielski et al. 2010](https://doi.org/10.1890/09-0609.1), *Ecology* 91:847–857. © Ecological Society of America, all rights reserved. Reproduced for teaching and commentary.
+:::
+:::
+::::
+
+## How neutral species form: McPeek's hypothesis {.smaller}
+
+- The ice cap retracts and communities are invaded; cycles of assembly and disassembly follow
+- Species respond idiosyncratically to environmental change (e.g., range shifts) and are thrown together in recently formed local communities
+- Neutral species form in allopatry and then invade communities with other neutral species. Coexistence is possible because none is at a disadvantage
+- Species differentiate only in sexual recognition traits (cerci in damselflies)
+
+## Common and rare species: grassland plants {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+![](figs-third-party/zhang-2016.jpg){height="590" fig-alt="Relative importance of stochastic effects through time for common and rare species at two grassland sites."}
+:::
+::: {.column width="50%"}
+Two 30-year data sets from a temperate steppe.
+
+Stochastic processes tended to be more important for rare than for common species.
+
+::: {.credit .closed}
+Figure from [Zhang et al. 2016](https://doi.org/10.1093/jpe/rtv058), *Journal of Plant Ecology* 9:328–332. © The authors/Oxford University Press, all rights reserved. Reproduced for teaching and commentary.
+:::
+:::
+::::
+
+## Generalists and specialists: bacteria {.smaller}
+
+:::: {.columns}
+::: {.column width="58%"}
+![](figs-third-party/szekely-2014.png){height="500" fig-alt="Explained variation against habitat specialization; variation explained by the environment increases with specialization."}
+:::
+::: {.column width="42%"}
+Habitat specialists and generalists respond differently to "spatial" and "environmental" variables.
+
+::: {.credit .closed}
+Figure from [Székely & Langenheder 2014](https://doi.org/10.1111/1574-6941.12195), *FEMS Microbiology Ecology* 87:102–112. © FEMS, all rights reserved. Reproduced for teaching and commentary.
+:::
+:::
+::::
+
+## Common and rare species: stream macroinvertebrates {.smaller}
+
+:::: {.columns}
+::: {.column width="62%"}
+![](figs-third-party/siqueira-2012.png){height="500" fig-alt="Variation explained by environment and space for common and rare species in four stream data sets."}
+:::
+::: {.column width="38%"}
+Common (C) and rare (R) species **may both be regulated by niche-based processes** in macroinvertebrate stream communities.
+
+::: {.credit .closed}
+Figure from [Siqueira et al. 2012](https://doi.org/10.1111/j.1600-0587.2011.06875.x), *Ecography* 35:183–192. © The authors/Wiley, all rights reserved. Reproduced for teaching and commentary.
+:::
+:::
+::::
+
+# Ecology's Holy Grail: towards a new synthetic theory of biodiversity {background-color="#f3eee3"}
+
+## A mathematical synthesis {.smaller}
+
+[Haegeman & Loreau 2011](https://doi.org/10.1016/j.jtbi.2010.10.006), *A mathematical synthesis of niche and neutral theories in community ecology*
+
+A classical Lotka–Volterra model with demographic stochasticity and immigration from an external species pool.
+
+- **Strong immigration, weak demographic stochasticity**: community structure is predictable and mirrors the species pool
+- **More noise, with competitive interactions**: some species start to dominate, and which ones cannot be predicted
+- **Even more noise**: one species stochastically excludes all others
+
+## Niche versus neutrality: a dynamical analysis {.smaller}
+
+:::: {.columns}
+::: {.column width="42%"}
+![](figs-third-party/kalyuzhny-2014.jpg){height="590" fig-alt="Variance of abundance changes against time lag under demographic and environmental stochasticity."}
+:::
+::: {.column width="58%"}
+The main driving force in both systems studied was **environmental stochasticity**; demographic stochasticity may matter only for very small populations.
+
+::: {.bsl-destaque}
+We need a theory of community dynamics that integrates environmental stochasticity (missing in neutral theory) and weak stabilizing forces (missing in niche theory).
+:::
+
+::: {.credit .closed}
+Figure from [Kalyuzhny et al. 2014](https://doi.org/10.1086/677930), *American Naturalist* 184:439–446. © The University of Chicago, all rights reserved. Reproduced for teaching and commentary.
+:::
+:::
+::::
+
+## Models with drift and selection {.smaller}
+
+![](figs-third-party/tilman-2004.jpg){height="400" fig-alt="Available resource and probability of invasion along a temperature axis for communities of increasing richness."}
+
+**Stochastic niche theory** combines trade-offs in resource use (Tilman's R* rule) and demographic stochasticity (e.g., random death).
+
+::: {.credit}
+Figure from [Tilman 2004](https://doi.org/10.1073/pnas.0403458101), *PNAS* 101:10854–10861. © National Academy of Sciences, USA. Noncommercial, educational use with full citation.
+:::
+
+## The transition between regimes {.smaller}
+
+:::: {.columns}
+::: {.column width="46%"}
+![](figs-third-party/fisher-2014.png){height="440" fig-alt="Phase diagram of stochasticity against interaction diversity, with a niche regime below the curve and a neutral regime above; disturbance moves communities upwards."}
+:::
+::: {.column width="54%"}
+- Communities can be in a selection-dominated (niche) *or* a drift-dominated (neutral) regime, *depending* on population sizes and environmental context
+- Niche: large populations, stable environment
+- Neutral: small populations, fluctuating environment
+- Neutral species may arise even in communities dominated by selection
+- Same rationale as phase transitions in physical systems
+
+::: {.credit}
+Figure from [Fisher & Mehta 2014](https://doi.org/10.1073/pnas.1405637111), *PNAS* 111:13111–13116. © National Academy of Sciences, USA. Noncommercial, educational use with full citation.
+:::
+:::
+::::
+
+## Niches as a remedy, and as a caveat {.smaller}
+
+**[Noble & Fagan 2015](https://doi.org/10.1007/s12080-014-0240-x)**, *A niche remedy for the dynamical problems of neutral theory*
+
+Combine selection, drift, speciation and dispersal in one model. Niche stabilizing forces can correct species lifetimes that are too short and species ages that are too long.
+
+**[Bewick et al. 2015](https://doi.org/10.1007/s12080-014-0227-7)**, *A stochastic biodiversity model with overlapping niche structure*
+
+Models with overlapping niches can behave much like neutral models, but species with narrow fundamental niches will then be very rare. If narrow-niche species are common, they must be in a non-overlapping niche or have countervailing advantages over broad-niche species.
+
+## Pattern-first approaches {.smaller}
+
+![](figs/autocorrelation-protocol.png){fig-alt="Two parallel analyses, one of observed abundances and one of abundances predicted by a spatial model. In each, correlations between species are compared with distances between their Moran's I correlograms by a Mantel test."}
+
+A protocol linked to variation partitioning that helps separate neutral dynamics from missing, spatially structured environmental factors. It borrows from the detection of isolation by distance in allele frequencies.
+
+**Expected under neutrality**: similar correlograms at short distances, and no correlation between species.
+
+::: {.credit}
+Redrawn from the protocol described in [Diniz-Filho et al. 2012](https://doi.org/10.1111/j.1600-0706.2011.19563.x), *Oikos*.
+:::
+
+## Spatial scale can resolve the debate {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+![](figs/habitat-association-scale.png){height="330" fig-alt="Conceptual curves: the probability of habitat association rises with sampling scale, and is higher when the null model ignores dispersal."}
+
+::: {.credit}
+Redrawn after the conceptual figure of [Garzon-Lopez et al. 2014](https://doi.org/10.1111/jvs.12090), *J. Veg. Sci.*, on trees of Barro Colorado Island.
+:::
+:::
+::: {.column width="50%"}
+![](figs-third-party/chase-2014.png){height="330" fig-alt="The same landscape sampled at three scales; habitat association weakens as the sampled area shrinks."}
+
+::: {.credit}
+Fig. 1 of [Chase 2014](https://doi.org/10.1111/jvs.12159), *J. Veg. Sci.* 25:319–322. © IAVS/Wiley. Noncommercial use with citation, under the terms Wiley supplied with the figure.
+:::
+:::
+::::
+
+The more local, the more neutral; the more regional, the more niche (environmental filters and species sorting).
+
+## Or maybe we are just asking the wrong questions
+
+::: {.fragment .strike}
+Which model best fits the data: niche or neutral theory?
+:::
+
+::: {.fragment .strike}
+What is the relative importance of niche-based and neutral processes?
+:::
+
+::: {.fragment .bsl-destaque}
+How do neutral and niche-based processes **interact** with spatial scale (or population and community size)?
+:::
+
+## Sampling extent drives the patterns we infer {.smaller}
+
+:::: {.columns}
+::: {.column width="58%"}
+![](figs-third-party/leibold-chase-2018.png){height="540" fig-alt="Ternary diagram of variation explained by environment, space and residuals; ponds and Bolivian forests move across it as their sampling extent changes."}
+:::
+::: {.column width="42%"}
+The degree of heterogeneity sampled changes the inferred role of the environment: compare *all ponds* with *fishless ponds*, or Bolivian forests with and without the highlands.
+
+::: {.credit .closed}
+After Chapter 4 of [Leibold & Chase 2018](https://doi.org/10.1515/9781400889068), *Metacommunity Ecology*. © Princeton University Press, all rights reserved. Reproduced for teaching and commentary.
+:::
+:::
+::::
+
+# Looking ahead {background-color="#f3eee3"}
+
+## Learning from evolutionary biology
+
+What can the history of thought in evolutionary biology teach us about integrating niche and neutral worldviews?
+
+> "both the neutralist emphasis on neutral mutations and the selectionist emphasis on beneficial mutations capture equally important aspects"
+
+::: {.credit}
+[Wagner 2008](https://doi.org/10.1038/nrg2473), *Nature Reviews Genetics*.
+:::
+
+## Neutralists vs. selectionists {.smaller}
+
+:::: {.columns}
+::: {.column width="64%"}
+![](figs/mutation-schools.png){fig-alt="Schematic share of deleterious, neutral, nearly neutral and advantageous mutations according to the selection, neutral and nearly neutral theories."}
+
+::: {.credit}
+Redrawn after Fig. 2 of [Ohta 2002](https://doi.org/10.1073/pnas.252626899), with the dates of Fig. 1 of [Bernardi 2007](https://doi.org/10.1073/pnas.0701652104), both in *PNAS*. Bar lengths are schematic. See also [Ohta 2013](https://doi.org/10.1002/9780470015902.a0001801.pub4) and [Wagner 2008](https://doi.org/10.1038/nrg2473).
+:::
+:::
+::: {.column width="36%"}
+**Population size** sets the proportion of neutral mutations
+
+↓
+
+***Drift barrier*** ([Lynch 2010](https://doi.org/10.1016/j.tig.2010.05.003)): a critical population size
+
+↓
+
+**An analogy with metacommunities?**
+:::
+::::
+
+## Nearly neutral models in ecology {.smaller}
+
+- **[Zhou & Zhang 2008](https://doi.org/10.1890/06-1817.1)**, *A nearly neutral model of biodiversity*: slight differences in fecundity greatly reduce the time to extinction
+- **[He et al. 2012](https://doi.org/10.1093/jpe/rtr040)**, *Coexistence of nearly neutral species*: demographic trade-offs can increase coexistence time
+- **[Rosindell et al. 2015](https://doi.org/10.1111/ele.12430)**, *Unifying ecology and macroevolution with individual-based theory*: average fitness increases faster in larger communities, and the resulting phylogenies are more realistic
+
+## To watch
+
+- Stephen Hubbell, [UM EEB Seminar](https://www.youtube.com/watch?v=a4ZFY2uVduc)
+- James Rosindell, [Ecological Neutral Theory: is it Madness or Misunderstood?](https://www.youtube.com/watch?v=RlSTT1vux2Y) (2013)
+- James Rosindell, [A Nearly Neutral Theory of Ecology and Macroevolution](https://www.youtube.com/watch?v=dnFGCQJBkU0) (Evolution 2014)
+- MIT OpenCourseWare, [The Neutral Theory of Ecology](https://www.youtube.com/watch?v=m41DWardioc)
+
