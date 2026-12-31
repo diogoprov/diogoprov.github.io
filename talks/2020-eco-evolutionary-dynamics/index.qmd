@@ -1,0 +1,689 @@
+---
+title: "Eco-evolutionary dynamics in metacommunities"
+subtitle: "Integrating space, phenotypes and environment to understand multi-scale patterns"
+author: "Diogo B. Provete"
+institute: "II Workshop of Community Ecology · UNESP/IBILCE and UFRPE, online"
+date: "2020-09-01"
+date-format: "D MMMM YYYY"
+lang: en
+description-meta: "Slides of a talk on why community ecology cannot set evolution aside: rapid evolution, selection, eco-evolutionary dynamics and evolving metacommunities. Diogo B. Provete, II Workshop of Community Ecology, 2020."
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    slide-number: c/t
+    navigation-mode: linear
+    hash: true
+    history: true
+    center-title-slide: true
+    transition: fade
+    transition-speed: fast
+    width: 1280
+    height: 760
+    margin: 0.06
+    link-external-newwindow: true
+    footer: "[provetelab.org](https://provetelab.org/talks.html)"
+---
+
+## About this version {.fs-30}
+
+This is the 2020 talk converted to Quarto and shortened. The argument and the literature are those of September 2020; wording was corrected where needed, successive builds of the same slide were merged, and the closing section on the EvolCITY project was condensed. Notes added in December 2026 are marked as such, and an addendum comes near the end.
+
+**Figures come in three kinds**, always identified in the credit line:
+
+- **Redrawn**: simulated, computed or drawn anew by the author to replace figures from closed-licence books and papers ([R code](figures.R)). Shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), like the text.
+- **Open**: shown as published, under the licence stated below each one, or in the public domain.
+- **All rights reserved** (orange bar): reproduced for teaching and commentary only. Not covered by the CC BY licence of this deck; to reuse it, ask the publisher.
+
+Silhouettes are from [PhyloPic](https://www.phylopic.org), credited where they appear.
+
+## Outline {.fs-44}
+
+1. Why we can't just ignore evolution
+2. A recap of population genetics
+3. Selection and adaptive landscapes
+4. What eco-evolutionary dynamics are, with examples
+5. Evolving metacommunities
+6. Is community ecology still a mess?
+
+# Why we can't just ignore evolution {background-color="#f3eee3"}
+
+## The traditional view {.fs-42 .airy}
+
+Ecology is the theater, evolution is the play ([Hutchinson 1965](https://doi.org/10.1086/405165)).
+
+- Evolution happens over long time scales
+- It takes too many generations for its effects to show
+- So ecology could just ignore evolution
+
+::: {.fragment}
+**Except that it can't.**
+:::
+
+::: {.credit}
+The link leads to a 1966 review of Hutchinson's book in *The Quarterly Review of Biology*.
+:::
+
+## Darwin had already said it {.fs-44 .sparse}
+
+> "...from so simple a beginning endless forms most beautiful and most wonderful have been, **and are being**, evolved."
+
+::: {.credit}
+Charles Darwin (1859), *On the Origin of Species*, closing sentence. Emphasis added.
+:::
+
+## In the light of ecology {.fs-42}
+
+:::: {.columns}
+::: {.column width="52%"}
+![](figs-third-party/grants.jpg){fig-alt="Peter and Rosemary Grant."}
+
+::: {.credit}
+Peter and Rosemary Grant. Photo: David Craig, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peter_and_Rosemary_Grant.jpeg), CC BY-SA 2.0.
+:::
+:::
+::: {.column width="48%"}
+> "Nothing in evolutionary biology makes sense except in the light of ecology"
+
+::: {.credit}
+Grant & Grant 2008, [*How and Why Species Multiply*](https://doi.org/10.1515/9781400837946), p. 167.
+:::
+:::
+::::
+
+## Evolution in a community context {.fs-42 .airy}
+
+- **[Weber et al. 2017](https://doi.org/10.1016/j.tree.2017.01.003)**, *Trends in Ecology & Evolution*: integrating ecological interactions and macroevolution
+- **[terHorst et al. 2018](https://doi.org/10.1086/695835)**, *The American Naturalist*: trait responses to multiple species interactions
+
+::: {.bsl-destaque}
+Species evolve among other species. Traits respond to the community, and the community responds to traits.
+:::
+
+## From traits to community dynamics {.fs-34}
+
+![](figs/traits-to-community.png){height="500" fig-align="center" fig-alt="Traits A, B and C affect growth, survival and reproduction, filtered by the environment; these determine fitness, which drives community dynamics. A dashed arrow links traits directly to community dynamics."}
+
+::: {.credit}
+Redrawn after the idea in [Laughlin & Messier 2015](https://doi.org/10.1016/j.tree.2015.06.003), based on [Arnold 1983](https://doi.org/10.1093/icb/23.2.347).
+:::
+
+## The ecological theater reconceptualized {.fs-38 .airy}
+
+- **[Carroll et al. 2007](https://doi.org/10.1111/j.1365-2435.2007.01289.x)**, *Evolution on ecological time-scales*: evolutionary change feeds back on demographic and community processes
+- **[Schoener 2011](https://doi.org/10.1126/science.1193954)**, *The newest synthesis*: the evolution-to-ecology pathway had only recently captured our attention, and its importance across systems was still unknown
+- **[Hendry 2017](https://doi.org/10.1515/9781400883080)**, *Eco-evolutionary Dynamics*: the book-length treatment
+
+::: {.bsl-destaque}
+Evolution can happen very fast, and its effects can change ecological dynamics.
+:::
+
+# A brief stop-over in population genetics {background-color="#f3eee3"}
+
+## The null model {.fs-38}
+
+:::: {.columns}
+::: {.column width="58%"}
+![](figs/hardy-weinberg.png){height="470" fig-alt="Expected frequencies of genotypes AA, Aa and aa as a function of the frequency of allele A."}
+
+::: {.credit}
+Computed from the Hardy–Weinberg proportions.
+:::
+:::
+::: {.column width="42%"}
+**Hardy–Weinberg equilibrium**
+
+Predicts allele and genotype frequencies in the absence of selection, migration, mutation and drift, under random mating.
+
+Departures tell us that something is going on.
+:::
+::::
+
+## Four mechanisms change allele frequencies {.fs-38}
+
+:::: {.columns}
+::: {.column width="60%"}
+![](figs/four-mechanisms.png){fig-alt="Allele frequencies of six populations over 100 generations: they diverge under drift, rise together under selection, converge under gene flow, and barely change under mutation."}
+
+::: {.credit}
+Simulated; each line is a population. Drift: *N* = 40; the others: *N* = 1000, with *s* = 0.08, *m* = 0.05 or *µ* = 2 × 10^−4^.
+:::
+:::
+::: {.column width="40%"}
+**Genetic diversity**
+
+| | Within | Among |
+|:--|:-:|:-:|
+| Drift | ↓ | ↑ |
+| Selection | ↓\* | ↑ or ↓ |
+| Gene flow | ↑ | ↓ |
+| Mutation | ↑ | ↑ |
+
+::: {.credit}
+\*Some forms, such as heterozygote advantage, maintain diversity. Among populations, selection increases differences if optima differ, and reduces them if they are the same.
+:::
+:::
+::::
+
+## Drift {.fs-34}
+
+:::: {.columns}
+::: {.column width="66%"}
+![](figs/drift.png){height="560" fig-alt="Top: simulated allele frequencies over 50 generations for N of 20, 200 and 2000. Bottom: probability of losing an allele against population size, for initial frequencies of 0.01, 0.05 and 0.1."}
+:::
+::: {.column width="34%"}
+**Sampling error between generations**
+
+- Stronger in small populations
+- Rare alleles are the first to go
+- The direction is random: replicate populations drift apart
+
+::: {.credit}
+Wright–Fisher simulation, 10 replicates per *N*; loss computed as (1 − *p*)^2*N*^.
+:::
+:::
+::::
+
+## Selection drags correlated traits along {.fs-36}
+
+![](figs/correlated-selection.png){height="480" fig-align="center" fig-alt="Selection on trait 1 shifts only trait 1 when traits are uncorrelated, and shifts both traits when they are correlated."}
+
+::: {.credit}
+Simulated. Arrows: change in the mean of both traits from before to after selection. The idea follows Futuyma & Kirkpatrick 2017, *Evolution*, 4th ed.
+:::
+
+## Gene flow {.fs-36}
+
+![](figs/gene-flow.png){height="400" fig-align="center" fig-alt="Allele frequencies of two populations converge over generations, faster with a migration rate of 0.05 than with 0.01."}
+
+Populations that exchange migrants converge, and the higher the migration rate (*m*), the faster.
+
+::: {.credit}
+Computed for two populations of equal size, with symmetric migration and no selection.
+:::
+
+## Mutation: a single substitution can matter {.fs-40}
+
+**Zika virus.** One substitution (S139N) in the viral polyprotein increased infectivity in neural progenitor cells and led to more severe microcephaly in mouse fetuses. It arose before the 2013 outbreak in French Polynesia and was maintained as the virus spread to the Americas ([Yuan et al. 2017](https://doi.org/10.1126/science.aam7120)).
+
+::: {.bsl-destaque}
+**Note added in 2026.** The talk showed only this result, but it was already disputed. In another mouse model, African lineages also harmed fetuses, and S139N was not essential for fetal harm ([Jaeger et al. 2019](https://doi.org/10.1371/journal.pntd.0007343)).
+:::
+
+## From genes to traits {.fs-34}
+
+:::: {.columns}
+::: {.column width="50%"}
+![](figs/gene-to-trait.png){fig-alt="Four diagrams linking genes to traits: one to one, polygenic, pleiotropic, and both at once."}
+:::
+::: {.column width="50%"}
+*Or how four letters created all the diversity we see*
+
+- **Simple dominance**, on autosomes or sex chromosomes
+- **Epistasis**: the effect of one locus depends on one or more modifier genes
+- **Pleiotropy**: one gene influences two or more traits
+- **Polygenic inheritance**: the trait results from many genes, such as height, eye colour and skin colour
+:::
+::::
+
+## A continuous trait: human height {.fs-34}
+
+![](figs-third-party/blakeslee-1914.jpg){height="510" fig-align="center" fig-alt="Black-and-white photograph of 175 students in rows on a field, each row behind a sign with a height from 4 feet 10 to 6 feet 2 inches. The middle rows are the longest, so the group forms a histogram. The number of people per row is printed below."}
+
+::: {.credit}
+Students of the Connecticut Agricultural College grouped by height. Fig. 12 of [Blakeslee 1914](https://doi.org/10.1093/oxfordjournals.jhered.a107785), *Corn and men*, *Journal of Heredity* 5. Public domain, scan from the [Internet Archive](https://archive.org/details/journalofheredit05amer).
+:::
+
+## From loci to continuous traits {.fs-32}
+
+:::: {.columns}
+::: {.column width="58%"}
+![](figs/loci-to-continuous.png){height="490" fig-alt="Trait distributions with 1, 4 and 10 loci and little or more environmental variance; they become smooth and bell-shaped as either increases."}
+
+::: {.credit}
+Computed for additive loci with two equally frequent alleles.
+:::
+:::
+::: {.column width="42%"}
+![](figs-third-party/fisher-1913.jpg){height="270" fig-alt="Portrait of Ronald Fisher as a young man."}
+
+Many genes of small effect, plus the environment, give a bell-shaped distribution. This is how [Fisher (1918)](https://doi.org/10.1017/s0080456800012163) reconciled Mendelian inheritance with continuous variation.
+
+::: {.credit}
+Ronald Fisher in 1913, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Youngronaldfisher2.JPG), public domain.
+:::
+:::
+::::
+
+# Selection and adaptive landscapes {background-color="#f3eee3"}
+
+## Three types of selection {.fs-38}
+
+:::: {.columns}
+::: {.column width="64%"}
+![](figs/selection-modes.png){height="490" fig-alt="Trait distributions before and after directional, stabilizing and disruptive selection, with the survival function of each."}
+
+::: {.credit}
+Computed from a normal distribution and three survival functions. The idea follows Futuyma & Kirkpatrick 2017.
+:::
+:::
+::: {.column width="36%"}
+- **Directional**: the mean shifts
+- **Stabilizing**: the variance shrinks
+- **Disruptive**: the extremes are favoured
+:::
+::::
+
+## Selection within one generation {.fs-38}
+
+:::: {.columns}
+::: {.column width="34%"}
+![](silhouettes/geospiza.png){fig-alt="Silhouette of a Geospiza finch."}
+
+::: {.credit}
+Silhouette: *Geospiza*, Ryan Cupo, [PhyloPic](https://www.phylopic.org), CC0.
+:::
+:::
+::: {.column width="66%"}
+**Darwin's finches on Daphne Major, drought of 1977**
+
+- Small, soft seeds ran out; large, hard seeds predominated
+- Survival was not random: large birds, especially males with large beaks, survived best
+- Mean beak depth was larger among survivors than in the population before the drought
+
+::: {.credit}
+[Boag & Grant 1981](https://doi.org/10.1126/science.214.4516.82), *Science*.
+:::
+:::
+::::
+
+## Adaptive landscapes {.fs-38}
+
+:::: {.columns}
+::: {.column width="62%"}
+![](figs/adaptive-landscape.png){height="510" fig-alt="Three-dimensional surface of mean fitness against two traits, with two peaks of different height."}
+
+::: {.credit}
+Arbitrary surface, computed for illustration.
+:::
+:::
+::: {.column width="38%"}
+Selection usually pushes populations uphill, towards the nearest peak, which is not necessarily the highest.
+
+::: {.bsl-destaque}
+A conceptual bridge between micro- and macroevolution.
+:::
+:::
+::::
+
+## Estimating them in the wild: pupfishes {.fs-32}
+
+:::: {.columns}
+::: {.column width="56%"}
+![](figs/pupfish-landscape.png){height="465" fig-alt="Three-dimensional fitness surface with a low peak for generalists, a valley, and a higher peak for trophic specialists."}
+
+::: {.credit}
+Schematic of the result described by [Martin & Wainwright 2013](https://doi.org/10.1126/science.1227710), *Science*; not their data. Silhouette: *Cyprinodon*, Eric Moody, [PhyloPic](https://www.phylopic.org), public domain.
+:::
+:::
+::: {.column width="44%"}
+![](silhouettes/cyprinodon.png){width="230" fig-alt="Silhouette of a Cyprinodon pupfish."}
+
+***Cyprinodon* on San Salvador Island, Bahamas**
+
+- Hybrids resembling the generalist sit on a local peak
+- A valley separates them from the higher fitness of trophic specialists
+- This could explain why specialists are rare, yet diversify fast in morphology
+:::
+::::
+
+## Estimating them in the wild: silversides {.fs-38}
+
+:::: {.columns}
+::: {.column width="44%"}
+![](figs-third-party/pfaender-2016.jpg){height="560" fig-alt="Fitness surfaces of sailfin silversides against discriminant axes of morphology, with diet proportions per morph."}
+:::
+::: {.column width="56%"}
+**Sailfin silversides in Lake Matano, Sulawesi**
+
+- Disruptive selection shapes a rugged landscape in a small, sympatric radiation
+- Fitness proxy: relative liver weight, since the liver stores fat and is tied to body condition
+
+::: {.credit}
+Figure from [Pfaender et al. 2016](https://doi.org/10.1098/rspb.2015.2342), *Proceedings of the Royal Society B*, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+:::
+::::
+
+## Ecologists need quantitative genetics {.fs-38}
+
+:::: {.columns}
+::: {.column width="62%"}
+![](figs/quantitative-genetics.png){fig-alt="Genotype and environment produce the phenotype; natural selection times genetic variation gives phenotypic evolution."}
+
+::: {.credit}
+Redrawn after the idea in [Wilson & Poissant 2016](https://doi.org/10.1016/B978-0-12-800049-6.00046-9), *Encyclopedia of Evolutionary Biology*.
+:::
+:::
+::: {.column width="38%"}
+We need to learn it, or talk more with those who know it, more than ever.
+
+Selection acts on phenotypes, but only the genetic part of their variation is passed on.
+:::
+::::
+
+# Eco-evolutionary dynamics {background-color="#f3eee3"}
+
+## How evolution influences ecology, and vice versa {.fs-36}
+
+:::: {.columns}
+::: {.column width="58%"}
+![](figs/eco-evo-ladder.png){height="520" fig-alt="Genes, phenotypes, population dynamics, community structure and ecosystem function, linked by arrows from phenotypes to ecology and from ecology back to phenotypes."}
+
+::: {.credit}
+Redrawn after the idea in [Hendry 2017](https://doi.org/10.1515/9781400883080).
+:::
+:::
+::: {.column width="42%"}
+Phenotypes are the hinge: ecology selects on them, and they shape ecology.
+
+::: {.bsl-destaque}
+**Rapid evolution**: a genetic change fast enough to have a measurable impact on simultaneous ecological change ([Hairston et al. 2005](https://doi.org/10.1111/j.1461-0248.2005.00812.x)).
+:::
+:::
+::::
+
+## Natural selection in the wild can be very fast {.fs-30}
+
+::::: {.columns}
+:::: {.column width="31%"}
+![](figs/iron-cay-map.png){fig-alt="Map of central Abaco, The Bahamas, with Iron Cay circled off the east coast of Great Abaco, and an inset showing its position relative to Florida."}
+::::
+:::: {.column width="69%"}
+![](figs/anolis-founders.png){fig-alt="Scheme: lizards from a forested source island are taken to seven small islands covered in scrub."}
+::::
+:::::
+
+- In 2004, Hurricane Frances swept lizards off small Bahamian islands
+- *Anolis sagrei* from forested Iron Cay, with long hindlimbs, founded seven new populations in scrub
+
+::: {.credit}
+New scheme of the experiment of [Kolbe et al. 2012](https://doi.org/10.1126/science.1209566), *Science*. Silhouette: *Anolis sagrei*, Caleb M. Gordon, [PhyloPic](https://www.phylopic.org), CC0. Map: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL.
+:::
+
+## Founder effects persist despite adaptation {.fs-42}
+
+- All populations evolved shorter hindlimbs, as expected in scrub
+- The founder effect is still there: differences among islands are better explained by the initial phenotypes than by current conditions
+- Populations adapted to the new environment, but within the limits set by their founders
+
+::: {.bsl-destaque}
+Evolution here is both predictable and contingent.
+:::
+
+::: {.credit}
+[Kolbe et al. 2012](https://doi.org/10.1126/science.1209566), *Science*.
+:::
+
+## Adding a predator {.fs-30}
+
+![](figs/anolis-predator.png){height="325" fig-align="center" fig-alt="Scheme: a larger lizard is introduced to seven islands, where Anolis sagrei moves up the vegetation; seven control islands are left alone."}
+
+- With *Leiocephalus carinatus* around, *A. sagrei* left the ground for higher, thinner perches almost at once
+- Shorter legs were expected to evolve, but no such change was seen up to 2015: behaviour came first
+
+::: {.credit}
+New scheme of the experiment of [Schoener et al. 2017](https://doi.org/10.1643/ce-16-549), *Copeia*. Silhouettes: Caleb M. Gordon, [PhyloPic](https://www.phylopic.org), CC0.
+:::
+
+## Predicting evolution {.fs-40}
+
+:::: {.columns}
+::: {.column width="50%"}
+**One trait: the breeder's equation**
+
+$$R = h^2 S$$
+
+**Many traits: Lande's equation**
+
+$$\Delta\bar{\mathbf{z}} = \mathbf{G}\,\boldsymbol{\beta}$$
+:::
+::: {.column width="50%"}
+- $\Delta\bar{\mathbf{z}}$: evolutionary change in the trait means
+- $\mathbf{G}$: genetic variance–covariance matrix
+- $\boldsymbol{\beta}$: selection gradient, the strength of selection on each trait
+
+::: {.credit}
+[Lande 1979](https://doi.org/10.1111/j.1558-5646.1979.tb04694.x); [Lande & Arnold 1983](https://doi.org/10.1111/j.1558-5646.1983.tb00236.x), both in *Evolution*.
+:::
+:::
+::::
+
+## Can plant evolution change a community? {.fs-36}
+
+***Oenothera biennis* and its arthropods (more than 90 species), in a field experiment**
+
+Three conditions for evolution to drive ecological change:
+
+1. The population varies genetically in a trait
+2. There is measurable directional selection on it
+3. The trait affects a community variable
+
+Biomass and life history (annual or biennial) met them. They affected the abundance of common species, total abundance and species richness, and models predicted that evolution would change the community.
+
+::: {.credit}
+[Johnson, Vellend & Stinchcombe 2009](https://doi.org/10.1098/rstb.2008.0334), *Philosophical Transactions of the Royal Society B*.
+:::
+
+## Partitioning ecology and evolution {.fs-36}
+
+:::: {.columns}
+::: {.column width="58%"}
+![](figs/copepod-rates.png){fig-alt="Bars of ecological and evolutionary rates of change in a copepod for seven intervals between 1979 and 1987; the ecological ones are mostly larger."}
+
+::: {.credit}
+Plotted from Table 2 of [Hairston et al. 2005](https://doi.org/10.1111/j.1461-0248.2005.00812.x), *Ecology Letters*.
+:::
+:::
+::: {.column width="42%"}
+$$\frac{dX}{dt} = \underbrace{\frac{\partial X}{\partial k}\frac{dk}{dt}}_{\text{ecology}} + \underbrace{\frac{\partial X}{\partial z}\frac{dz}{dt}}_{\text{evolution}}$$
+
+**A copepod in Bullhead Pond** (*Onychodiaptomus sanguineus*)
+
+Mean absolute rate of change in fitness: 3.1 for ecology, 0.8 for evolution, about a quarter as large.
+:::
+::::
+
+## Does rapid evolution matter? {.fs-32}
+
+![](figs/ellner-paths.png){height="305" fig-align="center" fig-alt="Evolution and environment both change a trait, which affects the ecological response; the environment also acts on the response directly."}
+
+- Not all trait change is evolution: the Price equation separates heritable change from plasticity and demography
+- The contribution of rapid evolution varies widely, and may matter most when it is least evident, by offsetting the effects of the environment
+
+::: {.credit}
+Redrawn after the idea in [Ellner, Geber & Hairston 2011](https://doi.org/10.1111/j.1461-0248.2011.01616.x), *Ecology Letters*.
+:::
+
+## A question for trait-based ecologists {.fs-44 .sparse}
+
+Do we still need community-weighted means and the like?
+
+# Eco-evolutionary dynamics in metacommunities {background-color="#f3eee3"}
+
+## Resident genotypes affect who gets in {.fs-38}
+
+:::: {.columns}
+::: {.column width="28%"}
+![](silhouettes/daphnia.png){height="400" fig-alt="Silhouette of a Daphnia."}
+
+::: {.credit}
+Silhouette: *Daphnia*, Kamil S. Jaron, [PhyloPic](https://www.phylopic.org), CC0.
+:::
+:::
+::: {.column width="72%"}
+**An outdoor container experiment**
+
+- Manipulated the genetic composition of resident *Daphnia magna*, crossed with the presence of fish and of macrophytes
+- Followed the establishment of immigrant cladocerans from the regional pool
+- Establishment depended on the source population of the residents, as well as on fish and macrophytes
+
+::: {.credit}
+[De Meester et al. 2007](https://doi.org/10.1007/s00442-007-0721-3), *Oecologia*.
+:::
+:::
+::::
+
+## Evolving metacommunities {.fs-38}
+
+:::: {.columns}
+::: {.column width="56%"}
+![](figs/evolving-metacommunity.png){fig-alt="Species dispersal, gene flow and local adaptation all lead to trait responses."}
+
+::: {.credit}
+Based on [Urban et al. 2008](https://doi.org/10.1016/j.tree.2008.02.007), *Trends in Ecology & Evolution*.
+:::
+:::
+::: {.column width="44%"}
+**Dispersal moves species and genes**, so it changes both community composition and local adaptation.
+
+**Microgeographic adaptation**: divergence can happen at fine scales, even within Wright's dispersal neighbourhood ([Richardson et al. 2014](https://doi.org/10.1016/j.tree.2014.01.002)).
+:::
+::::
+
+## Dispersal has an optimum {.fs-38}
+
+:::: {.columns}
+::: {.column width="60%"}
+![](figs/dispersal-trait-change.png){fig-alt="Schematic hump-shaped curve of trait change due to selection against dispersal."}
+
+::: {.credit}
+Simplified schematic after the idea in [Urban et al. 2008](https://doi.org/10.1016/j.tree.2008.02.007).
+:::
+:::
+::: {.column width="40%"}
+Models that join ecology and evolution generally need **low to intermediate dispersal** for coexistence.
+
+That range maintains both regional species diversity and genetic diversity ([Urban & Skelly 2006](https://doi.org/10.1890/0012-9658(2006)87[1616:emtaep]2.0.co;2)).
+:::
+::::
+
+## Where evolution fits among the archetypes {.fs-38}
+
+:::: {.columns}
+::: {.column width="60%"}
+![](figs/archetypes.png){fig-alt="Metacommunity archetypes placed by connectivity and patch heterogeneity: patch dynamics or evolving metacommunity at low connectivity, species sorting and mass effects at higher connectivity, neutral theory at low heterogeneity."}
+:::
+::: {.column width="40%"}
+With little dispersal, residents have time to adapt before better competitors arrive.
+
+As dispersal increases, species sorting and then mass effects take over.
+
+::: {.credit}
+Redrawn and simplified after a figure in [Leibold & Chase 2018](https://doi.org/10.1515/9781400889068), *Metacommunity Ecology*.
+:::
+:::
+::::
+
+## A race between immigration and adaptation {.fs-30}
+
+![](figs/monopolization.png){height="305" fig-align="center" fig-alt="Fitness of a resident over time: under slow adaptation it is still below that of a pre-adapted immigrant when the latter arrives; under fast adaptation it is above."}
+
+- The same processes can structure communities at both regional and biogeographical scales
+- Monopolization is not restricted to remote islands: it occurs with up to ten dispersing individuals per generation
+- Metacommunity size and the proportion of empty patches also matter
+
+::: {.credit}
+New schematic of the idea in [Vanoverbeke, Urban & De Meester 2016](https://doi.org/10.1111/ecog.01394), *Ecography*.
+:::
+
+## Neutrality can evolve from niches {.fs-32}
+
+:::: {.columns}
+::: {.column width="46%"}
+![](figs-third-party/leibold-2019-fig2.jpg){fig-alt="Schematic of the simulation model: two species in a grid of two patch types, with disturbance, reproduction, dispersal and adaptation, iterated through time."}
+
+::: {.credit .closed}
+Fig. 2 of [Leibold et al. 2019](https://doi.org/10.1073/pnas.1808615116), *PNAS*. Published under the PNAS license, all rights reserved. Reproduced for teaching and commentary.
+:::
+:::
+::: {.column width="54%"}
+- Early colonists adapt before pre-adapted species arrive: **local priority effects**
+- Repeated over patches and time, species **converge in niche** at the regional scale
+- Coexistence shifts from niche differentiation to **neutral co-occurrence**, while local niche segregation remains strong
+
+::: {.bsl-destaque}
+Neutral patterns at the regional scale do not imply neutral processes.
+:::
+:::
+::::
+
+## Evolution is one spoke of a larger wheel {.fs-40}
+
+:::: {.columns}
+::: {.column width="54%"}
+![](figs/metacommunity-hub.png){height="570" fig-alt="Metacommunity ecology at the centre, linked to eight fields, among them adaptive evolution."}
+:::
+::: {.column width="46%"}
+Metacommunity ecology connects to many fields, and adaptive evolution is one of them.
+
+::: {.credit}
+Redrawn after a figure in [Leibold & Chase 2018](https://doi.org/10.1515/9781400889068), *Metacommunity Ecology*.
+:::
+:::
+::::
+
+# Is community ecology still a mess? {background-color="#f3eee3"}
+
+## Do we still suffer from "physics envy"? {.fs-42}
+
+> "Individual organisms, populations, species, and communities all are many orders of magnitude more variable internally than are the objects studied in physics, chemistry, or molecular biology, and the art in our science must reflect the difficulty of dealing with this variability."
+
+::: {.credit}
+Preface to Strong et al. 1984, *Ecological Communities: Conceptual Issues and the Evidence*. The question of whether community ecology is a mess was raised by [Lawton 1999](https://doi.org/10.2307/3546712), *Oikos*.
+:::
+
+## A cheering message {.fs-44}
+
+> "... it's an exciting time to be a community ecologist. We have the power to illuminate our understanding of the natural world as never before, to help conserve Earth's biodiversity, and to help provide the knowledge needed to develop a more sustainable world."
+
+::: {.credit}
+Gary Mittelbach (2012), from the closing section of *Community Ecology*. Sinauer Associates.
+:::
+
+## EvolCITY: the project behind the talk {.fs-32}
+
+:::: {.columns}
+::: {.column width="24%"}
+![](silhouettes/treefrog.png){fig-alt="Silhouette of a treefrog."}
+
+::: {.credit}
+Silhouette: *Osteopilus septentrionalis*, Caleb M. Gordon, [PhyloPic](https://www.phylopic.org), CC0.
+:::
+:::
+::: {.column width="76%"}
+**In 2020 we asked**
+
+- How do urbanization and species interactions affect the traits of frogs related to dispersal, feeding and predator avoidance?
+- Can time since urbanization change the fitness surface of those traits?
+
+**How:** morphology plus capture–mark–recapture, which allows fitness surfaces to be estimated in open populations ([Gimenez et al. 2009](https://doi.org/10.1111/j.1558-5646.2009.00783.x)), compared among cities of different ages rather than in a single one
+
+**What came later** (added in 2026): the [CNPq-funded project](../../projects.qmd) on urban eco-evolutionary dynamics, and the lab's papers on urban frogs, listed under [Publications](../../publications.qmd)
+:::
+::::
+
+## Addendum (2026): what the talk left out {#addendum .fs-30}
+
+All of these were already published in September 2020.
+
+- **Feedbacks had been shown experimentally.** Genetic variation in algae changed the period and phase of predator–prey cycles ([Yoshida et al. 2003](https://doi.org/10.1038/nature01767))
+- **The effects reach ecosystems**, in mesocosms with guppies ([Bassar et al. 2010](https://doi.org/10.1073/pnas.0908023107)) and sticklebacks ([Harmon et al. 2009](https://doi.org/10.1038/nature07974))
+- **Their size had been measured.** Adaptation in *Daphnia* changed zooplankton communities as much as adding fish or macrophytes ([Pantel et al. 2015](https://doi.org/10.1111/ele.12480)); effects of variation within species are often comparable to those of replacing or removing the species ([Des Roches et al. 2018](https://doi.org/10.1038/s41559-017-0402-5))
+- **No visible change does not mean no dynamics**: eco-evolutionary outcomes can look purely ecological ([Kinnison et al. 2015](https://doi.org/10.1111/nyas.12974))
+- **In cities, trait change is not always evolution.** In urban zooplankton, turnover in body size was driven mainly by non-genetic change within species ([Brans et al. 2017](https://doi.org/10.1098/rstb.2016.0030))
+
+## To watch {.fs-42 .airy}
+
+The talk was recorded, and the workshop's videos are on YouTube:
+
+- [Eco-evolutionary dynamics in metacommunities](https://www.youtube.com/watch?v=ZRLomP-K0o4&list=PLy2rjqiD2VP4M8K-19Whs0bs3bHQEGvwJ) (1 September 2020)

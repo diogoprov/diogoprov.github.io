@@ -1,0 +1,135 @@
+/*-- scss:defaults --*/
+
+// Paleta do site (provetelab.org / styles.css)
+$bsl-accent:      #1c6e8c;  // deep teal — water/biodiversity
+$bsl-accent-dark: #144f64;
+$bsl-muted:       #6c757d;
+$bsl-bg-page:     #faf7f0;  // warm off-white / paper cream
+$bsl-bg-soft:     #f3eee3;  // slightly deeper cream for callouts
+$bsl-bg-card:     #ffffff;
+$bsl-border:      #e3dccd;
+$bsl-ink:         #2d3748;
+// $bsl-muted sobre o fundo creme fica no limite de contraste; esta versão
+// escurecida é a usada em texto pequeno (fontes, créditos de figura).
+$bsl-muted-escuro: #59616b;
+
+$font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI",
+  "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif !default;
+
+$body-bg:    $bsl-bg-page;
+$body-color: $bsl-ink;
+
+$link-color:       $bsl-accent;
+$link-color-hover: $bsl-accent-dark;
+$selection-bg:     rgba(28, 110, 140, 0.25);
+
+$presentation-font-size-root:     32px;
+$presentation-line-height:        1.35;
+$presentation-heading-color:      $bsl-accent-dark;
+$presentation-heading-font-weight: 600;
+$presentation-h1-font-size:       1.9em;
+$presentation-h2-font-size:       1.35em;
+$presentation-h3-font-size:       1.1em;
+
+$code-block-bg:        $bsl-bg-soft;
+$code-block-border-color: $bsl-border;
+
+/*-- scss:rules --*/
+
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4 {
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+
+// h2 com a régua do site
+.reveal .slides section > h2 {
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid $bsl-border;
+  margin-bottom: 0.8rem;
+}
+
+.reveal a:hover { color: $bsl-accent-dark; text-decoration: underline; }
+
+// Slides de seção
+.reveal section.bsl-secao {
+  h1, h2 { color: $bsl-accent-dark; border: none; }
+}
+
+.reveal .slide-background.bsl-secao-bg { background-color: $bsl-bg-soft; }
+
+// Caixa "aula-meta" do site, reaproveitada como destaque
+.bsl-destaque {
+  background: $bsl-bg-soft;
+  border-left: 3px solid $bsl-accent;
+  padding: 0.55rem 0.95rem;
+  margin: 0.8rem 0 1.2rem;
+  font-size: 0.92em;
+  color: $bsl-ink;
+  border-radius: 0 4px 4px 0;
+}
+
+.bsl-destaque strong { color: $bsl-accent-dark; }
+
+// Linha de fonte / crédito
+.fonte {
+  font-size: 0.55em;
+  color: $bsl-muted-escuro;
+  line-height: 1.35;
+  margin-top: 0.7rem;
+}
+
+.fonte a { color: $bsl-muted-escuro; text-decoration: underline; }
+
+// Tables
+.reveal table { font-size: 0.86em; }
+.reveal table th { background: $bsl-bg-soft; color: $bsl-accent-dark; }
+
+// Figures and their credit line
+.reveal img { background: #ffffff; border-radius: 4px; }
+.reveal .slides section img { margin: 0.2rem 0; }
+.reveal img[src*="silhouettes/"], .reveal img[data-src*="silhouettes/"] { background: none; }
+.credit {
+  font-size: 0.55em;
+  color: $bsl-muted-escuro;
+  line-height: 1.35;
+  margin-top: 0.3rem;
+}
+.credit a { color: $bsl-muted-escuro; text-decoration: underline; }
+// Third-party figure under all rights reserved: visibly set apart
+.closed { border-left: 3px solid #b5541c; padding-left: 0.6em; }
+
+// The question is readable from the start; each click strikes one out
+.reveal .slides section .fragment.strike { opacity: 1; visibility: inherit; text-decoration: none; }
+.reveal .slides section .fragment.strike.visible { text-decoration: line-through; color: $bsl-muted-escuro; }
+
+.reveal .slide-number { background-color: transparent; color: $bsl-muted; }
+.reveal .footer { color: $bsl-muted; font-size: 0.5em; }
+
+// Body text: each slide carries the largest class (fs-26 to fs-40, or fs-44 when sparse, in px on the
+// 1280 x 760 canvas) that fits it, so short slides do not end up half empty.
+// Headings and credit lines keep one size throughout the deck.
+@for $i from 13 through 22 {
+  .reveal .slides section.fs-#{$i * 2} { font-size: #{$i * 2}px; }
+}
+.reveal .slides section > h2 { font-size: 46px; line-height: 1.15; }
+.reveal .slides section .credit { font-size: 18px; }
+.reveal .slides section li { margin-bottom: 0.4em; }
+.reveal .slides section li li { margin-bottom: 0.2em; }
+// Slides with only a few lines: spread them out instead of leaving the bottom empty
+.reveal .slides section.airy {
+  > h2 { margin-bottom: 3.4rem; }
+  li { margin-bottom: 0.9em; }
+}
+.reveal .slides section.sparse > h2 { margin-bottom: 8rem; }
+.reveal .slides section p { margin-bottom: 0.55em; }
+.reveal .slides section .credit p, .reveal .slides section li > p { margin-bottom: 0; }
+.reveal .slides section.airy > p { margin-bottom: 1.1em; }
+// Text beside a figure sits at the figure's mid-height, not at the top
+.reveal .slides section .columns { display: flex; align-items: center; gap: 1.6rem; }
+.reveal .slides section .columns > .column { min-width: 0; }
+.reveal .slides section .columns img { max-width: 100%; }
+.reveal h1 { color: $bsl-accent-dark; }
+.reveal blockquote { color: $bsl-ink; border-left: 4px solid $bsl-accent; }
