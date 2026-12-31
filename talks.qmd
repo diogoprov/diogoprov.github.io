@@ -158,6 +158,25 @@ back into one another, what eco-evolutionary dynamics are and — as importantly
 &nbsp;
 [{{< fa brands youtube >}} Watch](https://www.youtube.com/watch?v=ZRLomP-K0o4&list=PLy2rjqiD2VP4M8K-19Whs0bs3bHQEGvwJ){.btn .btn-outline-secondary}
 
+### The fundamentals of neutral theory and the evolution of ecologically equivalent species {#neutral-theory}
+
+*11 April 2018 · Workshop of Community Ecology (1st edition), UNESP/IBILCE, São
+José do Rio Preto · slides in English*
+
+Hubbell's neutral theory as thesis, antithesis and synthesis: its assumptions
+and predictions, the main criticisms, and the routes proposed to reconcile it
+with niche theory. The talk closes on how ecologically equivalent species could
+evolve, and on what ecology can learn from the neutralist–selectionist debate
+in evolutionary genetics.
+
+Web version of the original deck. Most figures from closed-licence sources were
+redrawn; those that were kept are identified slide by slide and are not covered
+by the CC BY licence.
+
+[{{< fa solid display >}} Open the slides](talks/2018-neutral-theory/index.qmd){.btn .btn-outline-primary}
+&nbsp;
+[{{< fa brands github >}} Source](https://github.com/diogoprov/diogoprov.github.io/tree/main/talks/2018-neutral-theory){.btn .btn-outline-secondary}
+
 ### Biogeography and macroevolution of anuran amphibians in the Brazilian Atlantic Forest {#swansea}
 
 *13 April 2017 · Science Club, Department of Biosciences, Swansea University,
