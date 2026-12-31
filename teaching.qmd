@@ -57,23 +57,6 @@ quem chega ao R pela primeira vez.
 
 Materiais das últimas ofertas, mantidos como referência.
 
-### Análise de dados univariados {#analise-de-dados-univariados}
-
-*Pós-graduação · [PPG Biologia Animal](https://ppgbioanimal.ufms.br) · 45 h,
-formato intensivo de uma semana · 21 a 25 de setembro de 2026*
-
-Apresenta os testes estatísticos usuais como uma única família, a do modelo
-linear, e relaxa seus pressupostos um de cada vez: a distribuição da resposta
-(GLM — verossimilhança, binomial e Poisson, diagnósticos, sobredispersão,
-inflação de zeros), a independência das observações (GLMM — por que usar
-efeitos aleatórios, implementação e abordagens bayesianas), a incerteza na
-seleção de modelos (teoria da informação) e as respostas multivariadas
-(métodos baseados em modelos e modelos conjuntos de distribuição de
-espécies). Começa com análise exploratória de dados, reprodutibilidade e
-letramento em IA.
-
-[Site e materiais da disciplina →](https://provetelab.org/analise-dados-univariados-2026-2/){.btn .btn-outline-primary}
-
 ### Comunidades de ambientes lênticos {#comunidades-lenticos}
 
 *Graduação · Ciências Biológicas · optativa · oferta em 2018*
@@ -152,6 +135,23 @@ inferência filogenética.
 
 [Site e materiais da disciplina →](https://provetelab.org/mfc/){.btn .btn-outline-primary}
 [Mapa mental dos métodos →](https://coggle.it/diagram/WhbkkxE2BAAB0R0m){.btn .btn-outline-primary}
+
+### Modelos Lineares Generalizados {#analise-de-dados-univariados}
+
+*Pós-graduação · [PPG Biologia Animal](https://ppgbioanimal.ufms.br) · 45 h,
+formato intensivo de uma semana · 21 a 25 de setembro de 2026*
+
+Apresenta os testes estatísticos usuais como uma única família, a do modelo
+linear, e relaxa seus pressupostos um de cada vez: a distribuição da resposta
+(GLM — verossimilhança, binomial e Poisson, diagnósticos, sobredispersão,
+inflação de zeros), a independência das observações (GLMM — por que usar
+efeitos aleatórios, implementação e abordagens bayesianas), a incerteza na
+seleção de modelos (teoria da informação) e as respostas multivariadas
+(métodos baseados em modelos e modelos conjuntos de distribuição de
+espécies). Começa com análise exploratória de dados, reprodutibilidade e
+letramento em IA.
+
+[Site e materiais da disciplina →](https://provetelab.org/analise-dados-univariados-2026-2/){.btn .btn-outline-primary}
 
 ## Minicursos e oficinas {#minicursos}
 
