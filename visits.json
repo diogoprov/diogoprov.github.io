@@ -1,18 +1,26 @@
 {
  "since": "2026-12-27",
- "updated": "2026-12-29T17:23:00Z",
- "total": 14,
+ "updated": "2027-01-01T17:34:25Z",
+ "total": 36,
  "countries": [
   {
    "id": "BR",
-   "visits": 11
+   "visits": 27
+  },
+  {
+   "id": "HK",
+   "visits": 3
+  },
+  {
+   "id": "US",
+   "visits": 3
   },
   {
    "id": "ES",
    "visits": 2
   },
   {
-   "id": "US",
+   "id": "JP",
    "visits": 1
   }
  ]
